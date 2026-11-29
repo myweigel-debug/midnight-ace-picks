@@ -1,6 +1,529 @@
 {
  "slates": [
   {
+   "id": "2026-11-24-sun",
+   "label": "Sunday picks",
+   "made": "2026-11-29T16:50:17Z",
+   "week": 12,
+   "note": "Week 12 Sunday, PUBLISHED LATE under a one-time owner override (the scheduled run failed on an auth error; the 7 AM PT deadline and the 60-minute modeling minimum were waived). This was a compressed run. Honest prices left almost nothing above break-even, so there are four $50 two-leg parlays (Hubbard, Cousins and Etienne props plus 49ers +7.5, Giants +3.5 and Dolphins +14.5) and two $50 five-leg bonuses. There is no WR/TE leg because none cleared the 0.97 floor. The moneyline bonus was omitted because DK's moneylines ran 2-5 pts worse than Pinnacle on every favorite, so no 5-team combo reached the -10% EV guard. Thursday review: Rams +3.5 and Lions +9.5 won tue-1; the PHI-DAL Under lost thu-2 in a 39-38 shootout.",
+   "parlays": [
+    {
+     "id": "2026-11-24-sun-1",
+     "stake": 50,
+     "prob": 0.6658,
+     "ev": -0.0233,
+     "why": "Chuba Hubbard 12+ rush attempts: Pinnacle's main line is 16.5 attempts and our fitted median is 16.8. DK's -471 is 2.5 pts cheaper than the other books (fair 82.5% after the 2-pt prop haircut, vs DK 82.5%). Giants +3.5 at Indy: the Giants are -252 road favorites (Pinnacle no-vig 68%), so +3.5 also wins on any loss by 1-3 (fair 80.7% vs DK 82.6%). Dome game. Expected cost: 1 team leg (~3%) + 1 rush-attempts prop (~10%).",
+     "legs": [
+      {
+       "ev": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+       "home": "Tampa Bay Buccaneers",
+       "away": "Carolina Panthers",
+       "t": "2026-12-01T01:15:00Z",
+       "mk": "player_rush_attempts_alternate",
+       "n": "Over",
+       "d": "Chuba Hubbard",
+       "p": 11.5,
+       "o": -471,
+       "fair": 0.825,
+       "cg": 2.51,
+       "mkt": 0.8446,
+       "nb": 6
+      },
+      {
+       "ev": "e9da808e36e1b7475698a57465ad4519",
+       "home": "Indianapolis Colts",
+       "away": "New York Giants",
+       "t": "2026-11-29T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "New York Giants",
+       "p": 3.5,
+       "o": -476,
+       "fair": 0.807,
+       "cg": 0.0,
+       "mkt": 0.8071,
+       "nb": 8
+      }
+     ]
+    },
+    {
+     "id": "2026-11-24-sun-2",
+     "stake": 50,
+     "prob": 0.6258,
+     "ev": -0.0171,
+     "why": "Kirk Cousins 18+ completions: Pinnacle's main line is 22.5 and our median is 22.2. Cousins is the only Vikings QB priced. Dome, and DK is 3.1 pts cheaper than the books (fair 81.7% vs DK 82.8%). 49ers +7.5 vs Seattle: rain chances rise from 33% to 88% through the game, with 17 mph wind. A wet, low-total game (41.5) shrinks margins, so I added +1 pt to Pinnacle's 75.6% (fair 76.6% vs DK 76.9%). DK is 2 pts cheaper than the books. Expected cost ~3% + ~8%.",
+     "legs": [
+      {
+       "ev": "6a05021bdb6bab24b9bb381ffff10f0c",
+       "home": "Minnesota Vikings",
+       "away": "Atlanta Falcons",
+       "t": "2026-11-29T18:00:00Z",
+       "mk": "player_pass_completions_alternate",
+       "n": "Over",
+       "d": "Kirk Cousins",
+       "p": 17.5,
+       "o": -481,
+       "fair": 0.817,
+       "cg": 3.08,
+       "mkt": 0.8366,
+       "nb": 4
+      },
+      {
+       "ev": "d68dced0b26726890b9c79bd19a5ffe5",
+       "home": "San Francisco 49ers",
+       "away": "Seattle Seahawks",
+       "t": "2026-11-29T21:25:00Z",
+       "mk": "alternate_spreads",
+       "n": "San Francisco 49ers",
+       "p": 7.5,
+       "o": -333,
+       "fair": 0.766,
+       "cg": 2.04,
+       "mkt": 0.7563,
+       "nb": 8
+      }
+     ]
+    },
+    {
+     "id": "2026-11-24-sun-3",
+     "stake": 50,
+     "prob": 0.5814,
+     "ev": -0.0164,
+     "why": "Travis Etienne Jr. 30+ rush yds: Saints RB CJ Donaldson is inactive, so Etienne carries the backfield. Heavy rain in Cincinnati favors the run. Pinnacle's main line is 50.5 (fair 76.0% after the haircut, vs DK 75.9%; DK 3.3 pts cheaper than the books). Dolphins +14.5 vs the Jets: dry, 80F; Pinnacle has Miami covering 14.5 at 76.5% (DK 77.9%). Expected cost ~9% + ~3%.",
+     "legs": [
+      {
+       "ev": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
+       "home": "Cincinnati Bengals",
+       "away": "New Orleans Saints",
+       "t": "2026-11-29T18:00:00Z",
+       "mk": "player_rush_yds_alternate",
+       "n": "Over",
+       "d": "Travis Etienne Jr.",
+       "p": 29.5,
+       "o": -315,
+       "fair": 0.76,
+       "cg": 3.26,
+       "mkt": 0.7804,
+       "nb": 7
+      },
+      {
+       "ev": "5ea0e3ea5944b0ad5169f21c0787b331",
+       "home": "Miami Dolphins",
+       "away": "New York Jets",
+       "t": "2026-11-29T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Miami Dolphins",
+       "p": 14.5,
+       "o": -352,
+       "fair": 0.765,
+       "cg": 0.38,
+       "mkt": 0.7648,
+       "nb": 8
+      }
+     ]
+    },
+    {
+     "id": "2026-11-24-sun-4",
+     "stake": 50,
+     "prob": 0.6182,
+     "ev": -0.0273,
+     "why": "Two team legs: 49ers +7.5 (wet, windy Levi's; fair 76.6% vs DK 76.9%) and Giants +3.5 at Indy (fair 80.7% vs DK 82.6%). These are the only team-only pair on the board that clears the 0.97 floor. It repeats two legs used above because no other team pair cleared it. Expected cost ~6%.",
+     "legs": [
+      {
+       "ev": "d68dced0b26726890b9c79bd19a5ffe5",
+       "home": "San Francisco 49ers",
+       "away": "Seattle Seahawks",
+       "t": "2026-11-29T21:25:00Z",
+       "mk": "alternate_spreads",
+       "n": "San Francisco 49ers",
+       "p": 7.5,
+       "o": -333,
+       "fair": 0.766,
+       "cg": 2.04,
+       "mkt": 0.7563,
+       "nb": 8
+      },
+      {
+       "ev": "e9da808e36e1b7475698a57465ad4519",
+       "home": "Indianapolis Colts",
+       "away": "New York Giants",
+       "t": "2026-11-29T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "New York Giants",
+       "p": 3.5,
+       "o": -476,
+       "fair": 0.807,
+       "cg": 0.0,
+       "mkt": 0.8071,
+       "nb": 8
+      }
+     ]
+    },
+    {
+     "id": "2026-11-24-sun-5",
+     "stake": 50,
+     "prob": 0.3167,
+     "ev": -0.0388,
+     "why": "Sunday 5-leg bonus: the five highest fair/price legs on the board, each in a different game. Hubbard 12+ rush att (82.5%), Etienne 30+ rush yds (76.0%; Donaldson out, rain), Cousins 18+ completions (81.7%), 49ers +7.5 in the rain (76.6%), Giants +3.5 (80.7%). Groups: RB, QB, team.",
+     "legs": [
+      {
+       "ev": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+       "home": "Tampa Bay Buccaneers",
+       "away": "Carolina Panthers",
+       "t": "2026-12-01T01:15:00Z",
+       "mk": "player_rush_attempts_alternate",
+       "n": "Over",
+       "d": "Chuba Hubbard",
+       "p": 11.5,
+       "o": -471,
+       "fair": 0.825,
+       "cg": 2.51,
+       "mkt": 0.8446,
+       "nb": 6
+      },
+      {
+       "ev": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
+       "home": "Cincinnati Bengals",
+       "away": "New Orleans Saints",
+       "t": "2026-11-29T18:00:00Z",
+       "mk": "player_rush_yds_alternate",
+       "n": "Over",
+       "d": "Travis Etienne Jr.",
+       "p": 29.5,
+       "o": -315,
+       "fair": 0.76,
+       "cg": 3.26,
+       "mkt": 0.7804,
+       "nb": 7
+      },
+      {
+       "ev": "6a05021bdb6bab24b9bb381ffff10f0c",
+       "home": "Minnesota Vikings",
+       "away": "Atlanta Falcons",
+       "t": "2026-11-29T18:00:00Z",
+       "mk": "player_pass_completions_alternate",
+       "n": "Over",
+       "d": "Kirk Cousins",
+       "p": 17.5,
+       "o": -481,
+       "fair": 0.817,
+       "cg": 3.08,
+       "mkt": 0.8366,
+       "nb": 4
+      },
+      {
+       "ev": "d68dced0b26726890b9c79bd19a5ffe5",
+       "home": "San Francisco 49ers",
+       "away": "Seattle Seahawks",
+       "t": "2026-11-29T21:25:00Z",
+       "mk": "alternate_spreads",
+       "n": "San Francisco 49ers",
+       "p": 7.5,
+       "o": -333,
+       "fair": 0.766,
+       "cg": 2.04,
+       "mkt": 0.7563,
+       "nb": 8
+      },
+      {
+       "ev": "e9da808e36e1b7475698a57465ad4519",
+       "home": "Indianapolis Colts",
+       "away": "New York Giants",
+       "t": "2026-11-29T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "New York Giants",
+       "p": 3.5,
+       "o": -476,
+       "fair": 0.807,
+       "cg": 0.0,
+       "mkt": 0.8071,
+       "nb": 8
+      }
+     ]
+    },
+    {
+     "id": "2026-11-24-sun-6",
+     "stake": 50,
+     "prob": 0.2674,
+     "ev": -0.0131,
+     "why": "Sunday 5-leg bonus: shares only Cousins and the 49ers with the other bonus. Hubbard 14+ rush att (fair 71.6% vs DK 68.7%; DK 5.2 pts cheaper than the books), Dolphins +14.5 (76.5%), Cousins 18+ completions (81.7%), 49ers +7.5 (76.6%), Chargers +10.5 vs NE in a 36.5-total game (Pinnacle 78.0% vs DK 79.6%). DK is 1.3 pts above the other books on that leg, but it is the only fifth-game leg that passes the EV guardrail.",
+     "legs": [
+      {
+       "ev": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+       "home": "Tampa Bay Buccaneers",
+       "away": "Carolina Panthers",
+       "t": "2026-12-01T01:15:00Z",
+       "mk": "player_rush_attempts_alternate",
+       "n": "Over",
+       "d": "Chuba Hubbard",
+       "p": 13.5,
+       "o": -219,
+       "fair": 0.716,
+       "cg": 5.15,
+       "mkt": 0.7357,
+       "nb": 6
+      },
+      {
+       "ev": "5ea0e3ea5944b0ad5169f21c0787b331",
+       "home": "Miami Dolphins",
+       "away": "New York Jets",
+       "t": "2026-11-29T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Miami Dolphins",
+       "p": 14.5,
+       "o": -352,
+       "fair": 0.765,
+       "cg": 0.38,
+       "mkt": 0.7648,
+       "nb": 8
+      },
+      {
+       "ev": "6a05021bdb6bab24b9bb381ffff10f0c",
+       "home": "Minnesota Vikings",
+       "away": "Atlanta Falcons",
+       "t": "2026-11-29T18:00:00Z",
+       "mk": "player_pass_completions_alternate",
+       "n": "Over",
+       "d": "Kirk Cousins",
+       "p": 17.5,
+       "o": -481,
+       "fair": 0.817,
+       "cg": 3.08,
+       "mkt": 0.8366,
+       "nb": 4
+      },
+      {
+       "ev": "d68dced0b26726890b9c79bd19a5ffe5",
+       "home": "San Francisco 49ers",
+       "away": "Seattle Seahawks",
+       "t": "2026-11-29T21:25:00Z",
+       "mk": "alternate_spreads",
+       "n": "San Francisco 49ers",
+       "p": 7.5,
+       "o": -333,
+       "fair": 0.766,
+       "cg": 2.04,
+       "mkt": 0.7563,
+       "nb": 8
+      },
+      {
+       "ev": "c64ceba13ede564e8658693e3171e7f9",
+       "home": "Los Angeles Chargers",
+       "away": "New England Patriots",
+       "t": "2026-11-29T21:05:00Z",
+       "mk": "alternate_spreads",
+       "n": "Los Angeles Chargers",
+       "p": 10.5,
+       "o": -390,
+       "fair": 0.78,
+       "cg": -1.33,
+       "mkt": 0.78,
+       "nb": 8
+      }
+     ]
+    }
+   ],
+   "pickem": [
+    {
+     "ev": "6a05021bdb6bab24b9bb381ffff10f0c",
+     "home": "Minnesota Vikings",
+     "away": "Atlanta Falcons",
+     "t": "2026-11-29T18:00:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.73,
+     "why": "Pinnacle de-vigged ML 73%; market favorite."
+    },
+    {
+     "ev": "60d0c074801985c1062795362a24200e",
+     "home": "Houston Texans",
+     "away": "Baltimore Ravens",
+     "t": "2026-11-29T18:00:00Z",
+     "w": "Houston Texans",
+     "conf": 0.72,
+     "why": "Pinnacle de-vigged ML 72%; market favorite."
+    },
+    {
+     "ev": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
+     "home": "Cincinnati Bengals",
+     "away": "New Orleans Saints",
+     "t": "2026-11-29T18:00:00Z",
+     "w": "Cincinnati Bengals",
+     "conf": 0.82,
+     "why": "Pinnacle de-vigged ML 80%; market favorite; Saints are without both starting OTs (Fuaga, Richards), TE Juwan Johnson and RB Donaldson, +2 pts despite Tee Higgins being out and the rain."
+    },
+    {
+     "ev": "e9da808e36e1b7475698a57465ad4519",
+     "home": "Indianapolis Colts",
+     "away": "New York Giants",
+     "t": "2026-11-29T18:00:00Z",
+     "w": "New York Giants",
+     "conf": 0.68,
+     "why": "Pinnacle de-vigged ML 68%; market favorite."
+    },
+    {
+     "ev": "81a8fee5b649a3ad5ad59e9528f2f376",
+     "home": "Jacksonville Jaguars",
+     "away": "Tennessee Titans",
+     "t": "2026-11-29T18:00:00Z",
+     "w": "Jacksonville Jaguars",
+     "conf": 0.87,
+     "why": "Pinnacle de-vigged ML 87%; market favorite."
+    },
+    {
+     "ev": "5ea0e3ea5944b0ad5169f21c0787b331",
+     "home": "Miami Dolphins",
+     "away": "New York Jets",
+     "t": "2026-11-29T18:00:00Z",
+     "w": "New York Jets",
+     "conf": 0.72,
+     "why": "Pinnacle de-vigged ML 72%; market favorite."
+    },
+    {
+     "ev": "c64ceba13ede564e8658693e3171e7f9",
+     "home": "Los Angeles Chargers",
+     "away": "New England Patriots",
+     "t": "2026-11-29T21:05:00Z",
+     "w": "New England Patriots",
+     "conf": 0.63,
+     "why": "Pinnacle de-vigged ML 63%; market favorite."
+    },
+    {
+     "ev": "69a1dbe9de3d3212c3a7a55be5d204ab",
+     "home": "Arizona Cardinals",
+     "away": "Washington Commanders",
+     "t": "2026-11-29T21:25:00Z",
+     "w": "Washington Commanders",
+     "conf": 0.73,
+     "why": "Pinnacle de-vigged ML 73%; market favorite."
+    },
+    {
+     "ev": "d68dced0b26726890b9c79bd19a5ffe5",
+     "home": "San Francisco 49ers",
+     "away": "Seattle Seahawks",
+     "t": "2026-11-29T21:25:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.53,
+     "why": "Pinnacle de-vigged ML 53%; market favorite in a near coin flip (rule 5b: take the favorite); rain and 17 mph wind at Levi's add variance."
+    },
+    {
+     "ev": "eaa993c3d62d6b5aeb6142cdd7862fd5",
+     "home": "Cleveland Browns",
+     "away": "Las Vegas Raiders",
+     "t": "2026-11-30T01:20:00Z",
+     "w": "Cleveland Browns",
+     "conf": 0.69,
+     "why": "Pinnacle de-vigged ML 69%; market favorite."
+    },
+    {
+     "ev": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+     "home": "Tampa Bay Buccaneers",
+     "away": "Carolina Panthers",
+     "t": "2026-12-01T01:15:00Z",
+     "w": "Tampa Bay Buccaneers",
+     "conf": 0.61,
+     "why": "Pinnacle de-vigged ML 61%; market favorite."
+    },
+    {
+     "ev": "06e52a676b516186989e3b181a37c8a7",
+     "home": "Los Angeles Rams",
+     "away": "Kansas City Chiefs",
+     "t": "2026-12-04T01:15:00Z",
+     "w": "Kansas City Chiefs",
+     "conf": 0.54,
+     "why": "Pinnacle de-vigged ML 54%; market favorite in a near coin flip (rule 5b: take the favorite)."
+    },
+    {
+     "ev": "c94419ba8fb818fc36a5b21b526aab75",
+     "home": "Atlanta Falcons",
+     "away": "Detroit Lions",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Detroit Lions",
+     "conf": 0.64,
+     "why": "DK de-vigged ML 64%; market favorite; next week's game, re-picked after news."
+    },
+    {
+     "ev": "0236f9aa68d65ea03bd1ca025b749c20",
+     "home": "Chicago Bears",
+     "away": "Jacksonville Jaguars",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Chicago Bears",
+     "conf": 0.58,
+     "why": "DK de-vigged ML 58%; market favorite; next week's game, re-picked after news."
+    },
+    {
+     "ev": "b447fab53534af892f98a74eae26c1c6",
+     "home": "Cleveland Browns",
+     "away": "Cincinnati Bengals",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Cincinnati Bengals",
+     "conf": 0.71,
+     "why": "DK de-vigged ML 69%; market favorite; Saints are without both starting OTs (Fuaga, Richards), TE Juwan Johnson and RB Donaldson, +2 pts despite Tee Higgins being out and the rain."
+    },
+    {
+     "ev": "1ccb61b811b7aae4270df22a67e6459f",
+     "home": "New Orleans Saints",
+     "away": "Green Bay Packers",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Green Bay Packers",
+     "conf": 0.67,
+     "why": "DK de-vigged ML 67%; market favorite; next week's game, re-picked after news."
+    },
+    {
+     "ev": "f8a92363386bd337975650879086cca6",
+     "home": "Tampa Bay Buccaneers",
+     "away": "Los Angeles Chargers",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Tampa Bay Buccaneers",
+     "conf": 0.69,
+     "why": "DK de-vigged ML 69%; market favorite; next week's game, re-picked after news."
+    },
+    {
+     "ev": "ae3429e95ee704c7fd001cade20072d0",
+     "home": "Tennessee Titans",
+     "away": "Washington Commanders",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Washington Commanders",
+     "conf": 0.67,
+     "why": "DK de-vigged ML 67%; market favorite; next week's game, re-picked after news."
+    },
+    {
+     "ev": "f4897f48a5351881280f7598bd826408",
+     "home": "Arizona Cardinals",
+     "away": "Philadelphia Eagles",
+     "t": "2026-12-06T21:05:00Z",
+     "w": "Philadelphia Eagles",
+     "conf": 0.6,
+     "why": "DK de-vigged ML 60%; market favorite; next week's game, re-picked after news."
+    },
+    {
+     "ev": "4116dbff75ab7957b69c2152f204b74d",
+     "home": "New England Patriots",
+     "away": "Buffalo Bills",
+     "t": "2026-12-06T21:25:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.85,
+     "why": "DK de-vigged ML 85%; market favorite; next week's game, re-picked after news."
+    },
+    {
+     "ev": "c186c605febd6370b292469c9151cfb3",
+     "home": "Minnesota Vikings",
+     "away": "Carolina Panthers",
+     "t": "2026-12-06T21:25:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.68,
+     "why": "DK de-vigged ML 68%; market favorite; next week's game, re-picked after news."
+    },
+    {
+     "ev": "0db4646c964ecdff19957373fe707546",
+     "home": "Seattle Seahawks",
+     "away": "Dallas Cowboys",
+     "t": "2026-12-08T01:15:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.7,
+     "why": "DK de-vigged ML 70%; market favorite; next week's game, re-picked after news."
+    }
+   ]
+  },
+  {
    "id": "2026-11-24-thu",
    "label": "Thursday picks",
    "made": "2026-11-26T19:59:27Z",
