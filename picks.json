@@ -83,7 +83,9 @@
        "fair": 0.766,
        "cg": 2.04,
        "mkt": 0.7563,
-       "nb": 8
+       "nb": 8,
+       "cl": -324,
+       "clp": 0.761
       }
      ]
     },
@@ -148,7 +150,9 @@
        "fair": 0.766,
        "cg": 2.04,
        "mkt": 0.7563,
-       "nb": 8
+       "nb": 8,
+       "cl": -324,
+       "clp": 0.761
       },
       {
        "ev": "e9da808e36e1b7475698a57465ad4519",
@@ -236,7 +240,9 @@
        "fair": 0.766,
        "cg": 2.04,
        "mkt": 0.7563,
-       "nb": 8
+       "nb": 8,
+       "cl": -324,
+       "clp": 0.761
       },
       {
        "ev": "e9da808e36e1b7475698a57465ad4519",
@@ -323,7 +329,9 @@
        "fair": 0.766,
        "cg": 2.04,
        "mkt": 0.7563,
-       "nb": 8
+       "nb": 8,
+       "cl": -324,
+       "clp": 0.761
       },
       {
        "ev": "c64ceba13ede564e8658693e3171e7f9",
@@ -337,7 +345,9 @@
        "fair": 0.78,
        "cg": -1.33,
        "mkt": 0.78,
-       "nb": 8
+       "nb": 8,
+       "cl": -388,
+       "clp": 0.781
       }
      ]
     }
@@ -608,7 +618,9 @@
        "fair": 0.736,
        "mkt": 0.739,
        "cg": 2.8,
-       "nb": 8
+       "nb": 8,
+       "cl": -254,
+       "clp": 0.674
       },
       {
        "ev": "ffaa06af56a7137d4b078c5c46c0b730",
@@ -1163,7 +1175,7 @@
      "stake": 50,
      "prob": 0.5096,
      "ev": -0.0259,
-     "why": "Purdy 180+ pass yds: 189-389 in his last six, 100% snaps, calm 60\u00b0F night at altitude in Mexico City; DK -583 has drifted 3 pts cheaper than a steady market (fair 85% vs DK 85%); Bucs +9.5: Detroit is a 3.5-pt favorite in a dome; the market has moved toward Tampa all week (other books 0.64 to 0.71 on this rung), and Mayfield is confirmed to play and the empirical margin table gives 74% for a 3.5-pt underdog getting 9.5 (fair 71% vs DK 72%); Bills team total over 21.5: Buffalo is a 16.5-pt favorite against Kyle McCord and a Miami DL just hit by season-ending injuries, dry 66\u00b0F in Orchard Park (fair 85% vs DK 86%). P(hit) 0.51, payout 1.91x, EV -2.6%; backtest leg cost about 14%.",
+     "why": "Purdy 180+ pass yds: 189-389 in his last six, 100% snaps, calm 60°F night at altitude in Mexico City; DK -583 has drifted 3 pts cheaper than a steady market (fair 85% vs DK 85%); Bucs +9.5: Detroit is a 3.5-pt favorite in a dome; the market has moved toward Tampa all week (other books 0.64 to 0.71 on this rung), and Mayfield is confirmed to play and the empirical margin table gives 74% for a 3.5-pt underdog getting 9.5 (fair 71% vs DK 72%); Bills team total over 21.5: Buffalo is a 16.5-pt favorite against Kyle McCord and a Miami DL just hit by season-ending injuries, dry 66°F in Orchard Park (fair 85% vs DK 86%). P(hit) 0.51, payout 1.91x, EV -2.6%; backtest leg cost about 14%.",
      "legs": [
       {
        "ev": "60e1d27b083a335b722c2c852ea85612",
@@ -1347,7 +1359,7 @@
      "stake": 100,
      "prob": 0.6142,
      "ev": -0.0031,
-     "why": "Jameson Williams 25+ rec yds: 31-102 in all six recent games, 79-84% snaps, dome; DK drifted from -500 to -447 midweek while the other books held at 0.846, then firmed to -462 this morning (fair 82% vs DK 82%); Bengals ML: Pinnacle no-vig 72.7%; Burrow fully practiced all week and my ratings have Cincinnati by 10.9 vs the 6.2 market (shade capped at +2.5), clear 50\u00b0F Monday night (fair 75% vs DK 75%). P(hit) 0.61, payout 1.62x, EV -0.3%; backtest leg cost about 8%.",
+     "why": "Jameson Williams 25+ rec yds: 31-102 in all six recent games, 79-84% snaps, dome; DK drifted from -500 to -447 midweek while the other books held at 0.846, then firmed to -462 this morning (fair 82% vs DK 82%); Bengals ML: Pinnacle no-vig 72.7%; Burrow fully practiced all week and my ratings have Cincinnati by 10.9 vs the 6.2 market (shade capped at +2.5), clear 50°F Monday night (fair 75% vs DK 75%). P(hit) 0.61, payout 1.62x, EV -0.3%; backtest leg cost about 8%.",
      "legs": [
       {
        "ev": "41e2dd69bddd65d7e823d9ed61cc2afc",
@@ -1388,7 +1400,7 @@
      "stake": 50,
      "prob": 0.4396,
      "ev": -0.0112,
-     "why": "Sunday 5-leg bonus: Breece Hall 50+ rush+rec yds (consensus moved toward it all week, 0.79 to 0.85) (fair 81% vs DK 82%); Diggs 20+ rec yds (33-83 in all six recent games, 5-10 targets) (fair 87% vs DK 87%); Cousins 180+ pass yds (207-313 in his last six starts, dome-like calm in Mexico City) (fair 82% vs DK 83%); Jaguars +6.5 (the safer cousin of the ML: they cover unless they lose by 7+) (fair 90% vs DK 88%); Bills team total over 21.5: Buffalo is a 16.5-pt favorite against Kyle McCord and a Miami DL just hit by season-ending injuries, dry 66\u00b0F in Orchard Park (fair 85% vs DK 86%). P(hit) 0.44, payout 2.25x, EV -1.1%; backtest leg cost about 32%.",
+     "why": "Sunday 5-leg bonus: Breece Hall 50+ rush+rec yds (consensus moved toward it all week, 0.79 to 0.85) (fair 81% vs DK 82%); Diggs 20+ rec yds (33-83 in all six recent games, 5-10 targets) (fair 87% vs DK 87%); Cousins 180+ pass yds (207-313 in his last six starts, dome-like calm in Mexico City) (fair 82% vs DK 83%); Jaguars +6.5 (the safer cousin of the ML: they cover unless they lose by 7+) (fair 90% vs DK 88%); Bills team total over 21.5: Buffalo is a 16.5-pt favorite against Kyle McCord and a Miami DL just hit by season-ending injuries, dry 66°F in Orchard Park (fair 85% vs DK 86%). P(hit) 0.44, payout 2.25x, EV -1.1%; backtest leg cost about 32%.",
      "legs": [
       {
        "ev": "4b20b742b6168aaca4f25d87f11b1526",
@@ -1481,7 +1493,7 @@
      "stake": 50,
      "prob": 0.4443,
      "ev": 0.0042,
-     "why": "Sunday 5-leg bonus: Bears team total under 39.5: rain (91% at kickoff) and 15-20 mph wind at Soldier Field, so 40+ needs a blowout in the slop; the 2015+ team-score residuals give 85.6% (fair 85% vs DK 84%); Pickens 40+ rec yds (18 targets last game; Ferguson and Mingo out) (fair 82% vs DK 83%); Purdy 180+ pass yds: 189-389 in his last six, 100% snaps, calm 60\u00b0F night at altitude in Mexico City; DK -583 has drifted 3 pts cheaper than a steady market (fair 85% vs DK 85%); Chiefs -3.5: a 15.5-pt favorite against 40-year-old Josh Johnson (Beck ruled out); the margin table gives 88% for winning by 4+ (fair 87% vs DK 86%); Jameson Williams 20+ rec yds (fair 87% vs DK 87%). P(hit) 0.44, payout 2.26x, EV +0.4%; backtest leg cost about 28%.",
+     "why": "Sunday 5-leg bonus: Bears team total under 39.5: rain (91% at kickoff) and 15-20 mph wind at Soldier Field, so 40+ needs a blowout in the slop; the 2015+ team-score residuals give 85.6% (fair 85% vs DK 84%); Pickens 40+ rec yds (18 targets last game; Ferguson and Mingo out) (fair 82% vs DK 83%); Purdy 180+ pass yds: 189-389 in his last six, 100% snaps, calm 60°F night at altitude in Mexico City; DK -583 has drifted 3 pts cheaper than a steady market (fair 85% vs DK 85%); Chiefs -3.5: a 15.5-pt favorite against 40-year-old Josh Johnson (Beck ruled out); the margin table gives 88% for winning by 4+ (fair 87% vs DK 86%); Jameson Williams 20+ rec yds (fair 87% vs DK 87%). P(hit) 0.44, payout 2.26x, EV +0.4%; backtest leg cost about 28%.",
      "legs": [
       {
        "ev": "3ea90704fb576633bd1e2fa5aafd9ea3",
@@ -1574,7 +1586,7 @@
      "stake": 50,
      "prob": 0.3411,
      "ev": 0.0034,
-     "why": "Sunday 5-leg moneyline bonus: Bills (93.4% vs Pinnacle 92.4%; Miami's DL lost starters for the season) (fair 93% vs DK 94%); Bears (84% vs 84%; New Orleans is without three OL starters plus S Reid and CB Emerson, in heavy rain) (fair 84% vs DK 87%); Cowboys ML: Pinnacle no-vig 76.6%, and 70-80% favorites beat their closing price by 1-2.5 pts in both halves of 2010-25 (+1 pt). My EPA ratings like Dallas more, but the 2015+ results at this spread and total say 71%, so I gave no power shade (fair 78% vs DK 77%); Jaguars ML: Pinnacle no-vig 71.9% and DK -255 is roughly at par with it; Jacksonville has the league's best net EPA/play and my ratings have them by 11.6 vs the 5.3 market (shade capped at +2.5 pts) (fair 74% vs DK 72%); Bengals ML: Pinnacle no-vig 72.7%; Burrow fully practiced all week and my ratings have Cincinnati by 10.9 vs the 6.2 market (shade capped at +2.5), clear 50\u00b0F Monday night (fair 75% vs DK 75%). P(hit) 0.34, payout 2.94x, EV +0.3%; backtest leg cost about 5%. Passed on: Chiefs (92.9%) because only one leg shorter than -700 is allowed and Arrowhead has 13-15 mph wind (favorites in 15+ mph wind trailed their line by 1-2 pts in both 2010-17 and 2018-25) with two KC OL and Kenneth Walker out; Broncos (84.9%) because DK's -660 is 1.1 pts more expensive than the other books. No underdog: none reaches 50% in my model.",
+     "why": "Sunday 5-leg moneyline bonus: Bills (93.4% vs Pinnacle 92.4%; Miami's DL lost starters for the season) (fair 93% vs DK 94%); Bears (84% vs 84%; New Orleans is without three OL starters plus S Reid and CB Emerson, in heavy rain) (fair 84% vs DK 87%); Cowboys ML: Pinnacle no-vig 76.6%, and 70-80% favorites beat their closing price by 1-2.5 pts in both halves of 2010-25 (+1 pt). My EPA ratings like Dallas more, but the 2015+ results at this spread and total say 71%, so I gave no power shade (fair 78% vs DK 77%); Jaguars ML: Pinnacle no-vig 71.9% and DK -255 is roughly at par with it; Jacksonville has the league's best net EPA/play and my ratings have them by 11.6 vs the 5.3 market (shade capped at +2.5 pts) (fair 74% vs DK 72%); Bengals ML: Pinnacle no-vig 72.7%; Burrow fully practiced all week and my ratings have Cincinnati by 10.9 vs the 6.2 market (shade capped at +2.5), clear 50°F Monday night (fair 75% vs DK 75%). P(hit) 0.34, payout 2.94x, EV +0.3%; backtest leg cost about 5%. Passed on: Chiefs (92.9%) because only one leg shorter than -700 is allowed and Arrowhead has 13-15 mph wind (favorites in 15+ mph wind trailed their line by 1-2 pts in both 2010-17 and 2018-25) with two KC OL and Kenneth Walker out; Broncos (84.9%) because DK's -660 is 1.1 pts more expensive than the other books. No underdog: none reaches 50% in my model.",
      "legs": [
       {
        "ev": "4c5b1c0843a260278e95eb93e7787576",
@@ -2463,7 +2475,7 @@
      "stake": 100,
      "prob": 0.6225,
      "ev": 0.0039,
-     "why": "Hunter Henry 20+ rec yds (fair 79.4% vs DK 78.9%; the market line rose from 35.5 to 37.5 since Thursday): he cleared it in 6 of 7 games and the market mean is about 46; Munich is dry and 48\u00b0F. Trevor Lawrence 200+ pass yds (fair 78.4% vs DK 78.7%): the market mean is about 248, he reached 182+ in every game, and Nashville is sunny with 5 mph wind.",
+     "why": "Hunter Henry 20+ rec yds (fair 79.4% vs DK 78.9%; the market line rose from 35.5 to 37.5 since Thursday): he cleared it in 6 of 7 games and the market mean is about 46; Munich is dry and 48°F. Trevor Lawrence 200+ pass yds (fair 78.4% vs DK 78.7%): the market mean is about 248, he reached 182+ in every game, and Nashville is sunny with 5 mph wind.",
      "legs": [
       {
        "ev": "b8c10fdf1e0ac4e13deee7f7c0af0b0b",
@@ -2573,7 +2585,7 @@
      "stake": 50,
      "prob": 0.5771,
      "ev": -0.0028,
-     "why": "Lions +8.5 (fair 84.1% vs DK 83.8%; Pinnacle has no market, and DK's -519 is the longest price across 7 books). Chase Brown 50+ rush+rec yds (fair 81.6%): 58+ in all 7 games, Cincinnati calm and 40\u00b0F. Panthers +11.5 (fair 84.1% vs DK 83.5%): New Orleans is only a 2.5-pt favorite. This one gets $50 because it shares the NO and DET games with other parlays and its EV is -0.3%.",
+     "why": "Lions +8.5 (fair 84.1% vs DK 83.8%; Pinnacle has no market, and DK's -519 is the longest price across 7 books). Chase Brown 50+ rush+rec yds (fair 81.6%): 58+ in all 7 games, Cincinnati calm and 40°F. Panthers +11.5 (fair 84.1% vs DK 83.5%): New Orleans is only a 2.5-pt favorite. This one gets $50 because it shares the NO and DET games with other parlays and its EV is -0.3%.",
      "legs": [
       {
        "ev": "b8c10fdf1e0ac4e13deee7f7c0af0b0b",
