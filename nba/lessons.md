@@ -6,7 +6,9 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | Week | Parlays W-L | Profit | Expected | Pick'ems | Avg CLV |
 |---|---|---|---|---|---|
 | 5 (Nov 16-22) | 6-2 | +$96.17 | -$10.00 | 18-8 (exp 17.9) | -1.45 pts (3 of 15 measurable legs positive) |
-| 6 (Nov 23-29, in progress) | 2-1 | -$17.14 | -$3.35 | 8-5 (exp 9.2) | +0.4 pts (4 of 6 legs positive) |
+| 6 (Nov 23-29) | 4-1 | +$13.85 | -$6.71 | 12-10 (exp 14.7) | -0.19 pts (4 of 9 legs positive) |
+| **Season** | **10-3** | **+$110.02** | **-$16.71** | **30-18 (exp 32.6)** | **-0.98 pts (7 of 24)** |
+| 7 (Nov 30-Dec 6, in progress) | 0-0 | $0 | | | |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -161,3 +163,23 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **LAC tail veto lifted, and tracked:** the Clippers failed the spread by 16+ in 4 of 16 games. That's within 1 SE of the league's ~17%, and the LAC +15.5 cushion vetoed on 11-21 covered anyway. With DK 3.6 points under every other book, the cushion is in. If it loses to a blowout, reinstate the veto.
 - **One short prop leg instead of a points rung:** Holiday's P+R 10+ (11+ in each of his last 12) beat his points rungs on hit rate. Points ladders trail implied in our line history.
 - **Slate:** two $50 parlays: Kings +20.5 / Holiday P+R 10+ (P 0.746, EV -2.2%) and Clippers +21.5 / Suns +23.5 (P 0.731, EV -2.8%).
+
+## 2026-11-30 (Mon, week 7): week 6 review and grading 2026-11-25-nba
+**11-25 record:** parlays 2-0. #1 ($50): Kings +24.5 ✓ (late swap; lost by 19) and Jrue Holiday P+R 10+ ✓ (17): +$14.56. #2 ($50): Clippers +21.5 ✓ (lost by 18) and Suns +23.5 ✓ (lost by 12): +$16.43. Day: **+$30.99** against an expected -$3.34. Legs 4-0. Pick'ems 4-5: missed MIA 0.51, CHA 0.57, OKC 0.52, MIL 0.53 (four coin flips) and SAS 0.58. Hit NYK 0.59, MEM 0.70, HOU 0.75, GSW 0.69.
+**CLV (11-25):** Holiday -1.9, LAC -1.6, PHX -0.7. The SAC swap was placed at the close, so it isn't counted.
+**No slates on 11-27, 11-28 or 11-29.** Games were played on all three days, but nba/picks.json has no slates for them, so the morning routine apparently didn't run. It's flagged in the weekly report.
+
+### Week 6 review (Nov 23-29; full report in nba/reports/2026-11-30-week.md)
+- **Parlays 4-1, +$13.85 against an expected -$6.71** (all $50). Legs 9-1 against a summed fair of 8.57. Team legs 8-0 (86.9% average implied; seven dog cushions and one alt-total Under). Props 1-1 (Holiday ✓, guard; Lopez ✗, big). No wing legs this week.
+- **Rest:** 2 of 10 legs were in games with a back-to-back team (CHI and IND on 11-23), and both hit.
+- **Pick'ems 12-10 against 14.66 expected.** Near coin flips went 1-5 (season 3-9 against 6.4 expected; about a 7% chance by luck). The backtest's 50-55% band won 50.2% over 502 games, so the market-favorite rule stays. This row is watched at 30+ picks.
+- **CLV:** week -0.19 (4 of 9 positive). Cushions -0.17, Under +0.9, props -0.8. Season -0.98 (7 of 24).
+- **Leg-cost tally (season):** team `cg` 3-5 9-2, 2-3 5-0, 1-2 1-0, <1 3-0; props `cg` 3-5 2-0, 2-3 1-2, 1-2 1-0. Team legs are 18-2 against about 84% implied; props are 4-2 against about 77%.
+- **Underdog/fade scorecard:** still empty.
+- **Line history:** +9,666 graded rows from the 11-25 snapshot (285 prop rungs void for DNPs). 49 games graded. Props at -150..-249: 60.8% hit vs 65.1% implied over 544 player-games, -2.09 SE, so **the prop shade stays** (now x 60.8/65.1). No other bucket passes 2 SE. Dog spread rungs 82.5% vs 76.2% implied; Over totals 61.9 vs 74.8; Under totals 76.9 vs 75.1. Picked legs 21-4 against a summed fair of 20.6.
+- **Changes:** none to the core. DK-cheap dog cushions plus at most one stable-floor prop keep working at about market price. Points rungs on low-usage bigs are avoided; high-usage scorers listed as F/C (like Davis) are judged on their own floors.
+**What shaped the 11-30 slate**
+- **A back-to-back day:** 10 of 14 teams are on the second night, and 7 hadn't filed their injury reports by 11 AM ET. No props from teams that have rested players on back-to-backs this season (DET, OKC, LAL, HOU, BOS, MIL, NOP). No Lakers or Rockets legs.
+- **The morning DK edge decayed again:** Washington's cushions went from `cg` +3.2..+3.8 to +0.7..+1.6 between 15:07 and 16:03 UTC, and so did George's 10+ (+3.1 to +1.8). This is the third time (UTA 11-20, WAS 11-22, WAS 11-30). Building from the second pull saved a bad leg again.
+- **Unknown star status handled by depth:** the DET +15.5 cushion is kept because it still prices about 86% if Cunningham sits and the line moves 3 points.
+- **Slate:** $100 Pistons +15.5 / Bucks +28.5 (P 0.772, EV -0.9%, the first parlay inside the $100 band since week 5) and $50 Anthony Davis 15+ / Nets +22.5 (P 0.725, EV -2.9%). Two parlays on four different games. No 3-leg parlay: only four games had legs that clear the floor.

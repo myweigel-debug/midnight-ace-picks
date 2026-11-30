@@ -1,6 +1,148 @@
 {
  "slates": [
   {
+   "id": "2026-11-30-nba",
+   "sport": "nba",
+   "label": "NBA picks: Mon Nov 30",
+   "made": "2026-11-30T16:05:57Z",
+   "week": 7,
+   "note": "Seven games, two 2-leg parlays on four different games: Pistons +15.5 with Bucks +28.5 ($100), and Anthony Davis 15+ points with Nets +22.5 ($50). Three DK-cheap underdog cushions plus one high-floor star prop. Ten of 14 teams are on the second night of a back-to-back, so the Lakers-Rockets game is skipped (Lakers have rested Doncic in this spot), and the Wizards cushions were dropped after DK shortened them between pulls.",
+   "parlays": [
+    {
+     "id": "2026-11-30-nba-1",
+     "stake": 100,
+     "prob": 0.772,
+     "ev": -0.009,
+     "why": "Pistons +15.5 (-890): fair 89.6% vs 89.9% DK implied (88.2% de-vigged median of FD and Hard Rock, which are 3.5 points pricier). Detroit is -2.5 at home against a Denver team on its second night of a back-to-back. Favorites of 1.5-3.5 have stayed within 15.5 in 88.7% of 390 games over two seasons, and Detroit has lost by more than 12 past the spread once in 19 games. Even if Cunningham (knee, missed the last two) sits and the line moves 3 points, the rung is still about 86%. Bucks +28.5 (-650): fair 86.2% vs 86.7% implied (84.4% market, DK 3.3 points cheaper). San Antonio is -13.5 on a back-to-back, and Milwaukee gets Herro, Kuzma and Jaquez back after resting them Sunday. Dogs of 12.5-14.5 have covered +28.5 in 84% of 126 games. Joint 77.2%, 0.991 x payout.",
+     "legs": [
+      {
+       "ev": "de9f19b83a0f6edafafcecfa5b541362",
+       "home": "Detroit Pistons",
+       "away": "Denver Nuggets",
+       "t": "2026-12-01T00:10:00Z",
+       "mk": "alternate_spreads",
+       "n": "Detroit Pistons",
+       "p": 15.5,
+       "o": -890,
+       "fair": 0.896,
+       "cg": 3.5
+      },
+      {
+       "ev": "8d7d3f1801bfae92801ef12a01683623",
+       "home": "Milwaukee Bucks",
+       "away": "San Antonio Spurs",
+       "t": "2026-12-01T01:10:00Z",
+       "mk": "alternate_spreads",
+       "n": "Milwaukee Bucks",
+       "p": 28.5,
+       "o": -650,
+       "fair": 0.862,
+       "cg": 3.3
+      }
+     ]
+    },
+    {
+     "id": "2026-11-30-nba-2",
+     "stake": 50,
+     "prob": 0.725,
+     "ev": -0.029,
+     "why": "Anthony Davis 15+ points (-770): fair 85.9% vs 88.5% implied (87.2% de-vigged across 6 books, DK 2.2 points cheaper). He has 15+ in 15 of 17 games at 30-37 minutes, Washington is rested with no questionable players, and our model has him at 92%. Nets +22.5 (-541): fair 84.4% vs 84.4% implied (83.0% market, DK 3.8 points cheaper). Oklahoma City is -8.5 on a back-to-back without Jalen Williams, Holmgren, Wallace, Topic, Jaylin Williams and Mara, and dogs of 7.5-9.5 have covered +22.5 in 91% of 244 games. This parlay only just clears the profit floor (0.971), so it's staked at $50.",
+     "legs": [
+      {
+       "ev": "162f2ba4faa79fcb40684730850ad756",
+       "home": "Charlotte Hornets",
+       "away": "Washington Wizards",
+       "t": "2026-12-01T00:10:00Z",
+       "mk": "player_points_alternate",
+       "n": "Over",
+       "d": "Anthony Davis",
+       "p": 14.5,
+       "o": -770,
+       "fair": 0.859,
+       "cg": 2.2
+      },
+      {
+       "ev": "c0731b6c03ea0b01b78ee4293d1f0b9c",
+       "home": "Brooklyn Nets",
+       "away": "Oklahoma City Thunder",
+       "t": "2026-12-01T00:40:00Z",
+       "mk": "alternate_spreads",
+       "n": "Brooklyn Nets",
+       "p": 22.5,
+       "o": -541,
+       "fair": 0.844,
+       "cg": 3.8
+      }
+     ]
+    }
+   ],
+   "pickem": [
+    {
+     "ev": "162f2ba4faa79fcb40684730850ad756",
+     "home": "Charlotte Hornets",
+     "away": "Washington Wizards",
+     "t": "2026-12-01T00:10:00Z",
+     "w": "Charlotte Hornets",
+     "conf": 0.58,
+     "why": "Pinnacle no-vig 58.5%, power model 49%: near coin flip, so the market favorite at home; Knueppel and Schroder are still out."
+    },
+    {
+     "ev": "de9f19b83a0f6edafafcecfa5b541362",
+     "home": "Detroit Pistons",
+     "away": "Denver Nuggets",
+     "t": "2026-12-01T00:10:00Z",
+     "w": "Detroit Pistons",
+     "conf": 0.53,
+     "why": "Pinnacle no-vig 52.6%, power model 60%: near coin flip, so the market favorite; Denver is on the second night of a back-to-back, and Cunningham's status (knee) isn't known yet."
+    },
+    {
+     "ev": "c0731b6c03ea0b01b78ee4293d1f0b9c",
+     "home": "Brooklyn Nets",
+     "away": "Oklahoma City Thunder",
+     "t": "2026-12-01T00:40:00Z",
+     "w": "Oklahoma City Thunder",
+     "conf": 0.73,
+     "why": "Pinnacle no-vig 73%, power model 69%: Gilgeous-Alexander's Thunder against an 8-15 Nets team, though OKC is on a back-to-back with six rotation players out."
+    },
+    {
+     "ev": "d9f21ab3a43255f67dd938ca8cb7fed9",
+     "home": "Houston Rockets",
+     "away": "Los Angeles Lakers",
+     "t": "2026-12-01T00:40:00Z",
+     "w": "Houston Rockets",
+     "conf": 0.68,
+     "why": "Pinnacle no-vig 69%, power model 64%: Houston (17-6) at home; both teams are on the second night of a back-to-back."
+    },
+    {
+     "ev": "31e81e4a50181633553a1cc4f91472de",
+     "home": "Dallas Mavericks",
+     "away": "Boston Celtics",
+     "t": "2026-12-01T01:10:00Z",
+     "w": "Boston Celtics",
+     "conf": 0.56,
+     "why": "Pinnacle no-vig 56%, power model 54%: near coin flip, so the market favorite; Dallas has Gafford questionable and Martin doubtful, while Boston is on a back-to-back."
+    },
+    {
+     "ev": "8d7d3f1801bfae92801ef12a01683623",
+     "home": "Milwaukee Bucks",
+     "away": "San Antonio Spurs",
+     "t": "2026-12-01T01:10:00Z",
+     "w": "San Antonio Spurs",
+     "conf": 0.84,
+     "why": "Pinnacle no-vig 84%, power model 84%: the top-rated Spurs (19-7) at 5-21 Milwaukee, which is without Turner."
+    },
+    {
+     "ev": "6f9f1ab05990653e8c9b6dc806d9ecae",
+     "home": "Sacramento Kings",
+     "away": "New Orleans Pelicans",
+     "t": "2026-12-01T03:10:00Z",
+     "w": "New Orleans Pelicans",
+     "conf": 0.56,
+     "why": "Pinnacle no-vig 57%, power model 51%: near coin flip, so the market favorite against a 2-22 Sacramento; both teams are on a back-to-back."
+    }
+   ]
+  },
+  {
    "id": "2026-11-25-nba",
    "sport": "nba",
    "label": "NBA picks: Wed Nov 25",
