@@ -1,6 +1,210 @@
 {
  "slates": [
   {
+   "id": "2026-12-01-tue",
+   "label": "Tuesday picks",
+   "made": "2026-12-01T18:59:03Z",
+   "week": 13,
+   "note": "Week 13 Tuesday: two 2-leg all-team parlays at $50 (Cardinals +10.5 / Lions +6.5, and Cowboys +11.5 / Chiefs team total Under 31.5). Honest pricing again leaves almost nothing above break-even: parlay 1 clears the profit floor (0.97+) and the 0.58 hit target; parlay 2 is the best game-disjoint pair left and sits under the floor (~0.945), published only because Tuesday needs two. No props or 3-leg parlay cleared the floor, so 4b variety is unmet on purpose. Week 12 went 8-2 (+$235).",
+   "parlays": [
+    {
+     "id": "2026-12-01-tue-1",
+     "stake": 50,
+     "prob": 0.6179,
+     "ev": -0.0265,
+     "why": "Cardinals +10.5 (DK -255): Pinnacle no-vig 70.4%, 2012+ games with a ~4.5-pt spread and a ~38 total land inside 10.5 about 73% of the time, and Philadelphia carries Smith/Goedert/Barkley injuries; fair 71.5%, price flat all week. Lions +6.5 (DK -760, dome): other books 0.89-0.90 implied, history 92% for a 5.5-pt favorite to not lose by 7+; fair 86.4% vs 84.3% market. Joint 61.8%, P x payout ~0.97; $50 because the legs carry no edge beyond about break-even and Beck's back is the main risk.",
+     "legs": [
+      {
+       "ev": "f4897f48a5351881280f7598bd826408",
+       "home": "Arizona Cardinals",
+       "away": "Philadelphia Eagles",
+       "t": "2026-12-06T21:05:00Z",
+       "mk": "alternate_spreads",
+       "n": "Arizona Cardinals",
+       "p": 10.5,
+       "o": -255,
+       "fair": 0.7153,
+       "cg": 1.5
+      },
+      {
+       "ev": "c94419ba8fb818fc36a5b21b526aab75",
+       "home": "Atlanta Falcons",
+       "away": "Detroit Lions",
+       "t": "2026-12-06T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Detroit Lions",
+       "p": 6.5,
+       "o": -760,
+       "fair": 0.8639,
+       "cg": 1.1
+      }
+     ]
+    },
+    {
+     "id": "2026-12-01-tue-2",
+     "stake": 50,
+     "prob": 0.5631,
+     "ev": -0.0549,
+     "why": "Cowboys +11.5 (DK -220): Pinnacle/consensus 65.8%, history 69% for a 6.5-pt dog to stay within 11; fair 67.0%, line flat. Chiefs team total Under 31.5 (DK -650, roofed SoFi): KC is implied for about 23 and the Rams defense ranks 2nd in my EPA ratings; DK drifted from -750 to -650 while the other books held at 0.89-0.90, so DK is now 2.2 pts cheaper; fair 84.0%. Joint about 0.56, P x payout ~0.945, under the 0.97 floor, published only because Tuesday requires two parlays; $50.",
+     "legs": [
+      {
+       "ev": "0db4646c964ecdff19957373fe707546",
+       "home": "Seattle Seahawks",
+       "away": "Dallas Cowboys",
+       "t": "2026-12-08T01:15:00Z",
+       "mk": "alternate_spreads",
+       "n": "Dallas Cowboys",
+       "p": 11.5,
+       "o": -220,
+       "fair": 0.6703,
+       "cg": 0.95
+      },
+      {
+       "ev": "06e52a676b516186989e3b181a37c8a7",
+       "home": "Los Angeles Rams",
+       "away": "Kansas City Chiefs",
+       "t": "2026-12-04T01:15:00Z",
+       "mk": "alternate_team_totals",
+       "n": "Under",
+       "d": "Kansas City Chiefs",
+       "p": 31.5,
+       "o": -650,
+       "fair": 0.8401,
+       "cg": 2.22
+      }
+     ]
+    }
+   ],
+   "pickem": [
+    {
+     "ev": "06e52a676b516186989e3b181a37c8a7",
+     "home": "Los Angeles Rams",
+     "away": "Kansas City Chiefs",
+     "t": "2026-12-04T01:15:00Z",
+     "w": "Kansas City Chiefs",
+     "conf": 0.55,
+     "why": "Coin flip: Pinnacle no-vig 56% for KC; the market favorite takes it (near-coin-flip rule), no fresh news to flip it."
+    },
+    {
+     "ev": "c94419ba8fb818fc36a5b21b526aab75",
+     "home": "Atlanta Falcons",
+     "away": "Detroit Lions",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Detroit Lions",
+     "conf": 0.7,
+     "why": "Pinnacle no-vig 69%; Detroit's offense (Gibbs) vs a struggling Falcons team in a dome; model agrees."
+    },
+    {
+     "ev": "0236f9aa68d65ea03bd1ca025b749c20",
+     "home": "Chicago Bears",
+     "away": "Jacksonville Jaguars",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Chicago Bears",
+     "conf": 0.63,
+     "why": "Pinnacle no-vig 63% for Chicago at home; my EPA ratings like Jacksonville, but the market gets the weight and rain (63%) favors the home side."
+    },
+    {
+     "ev": "b447fab53534af892f98a74eae26c1c6",
+     "home": "Cleveland Browns",
+     "away": "Cincinnati Bengals",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Cincinnati Bengals",
+     "conf": 0.75,
+     "why": "Pinnacle no-vig 75%; Cleveland lost Deshaun Watson (tibial fracture) and starts a backup QB."
+    },
+    {
+     "ev": "9a55467e1cd6310ae2af20d8154612e1",
+     "home": "Denver Broncos",
+     "away": "Miami Dolphins",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Denver Broncos",
+     "conf": 0.9,
+     "why": "Pinnacle no-vig 89%; Miami's QB room is depleted (Willis on IR) against Denver's defense at altitude."
+    },
+    {
+     "ev": "1ccb61b811b7aae4270df22a67e6459f",
+     "home": "New Orleans Saints",
+     "away": "Green Bay Packers",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Green Bay Packers",
+     "conf": 0.74,
+     "why": "Pinnacle no-vig 74%; Shough (NO QB) is still being evaluated, so New Orleans may start a backup."
+    },
+    {
+     "ev": "f8a92363386bd337975650879086cca6",
+     "home": "Tampa Bay Buccaneers",
+     "away": "Los Angeles Chargers",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Tampa Bay Buccaneers",
+     "conf": 0.75,
+     "why": "Pinnacle no-vig 75%; Herbert is in the concussion protocol and LAC rates worst in my EPA model."
+    },
+    {
+     "ev": "a5495c3360b3bb13da76ba23a675c9ef",
+     "home": "New York Giants",
+     "away": "San Francisco 49ers",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "San Francisco 49ers",
+     "conf": 0.72,
+     "why": "Pinnacle no-vig 72%; SF is my top-rated team even with Purdy's ankle uncertain."
+    },
+    {
+     "ev": "ae3429e95ee704c7fd001cade20072d0",
+     "home": "Tennessee Titans",
+     "away": "Washington Commanders",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Washington Commanders",
+     "conf": 0.67,
+     "why": "Pinnacle no-vig 69%, trimmed to 67% for 85% rain and 15 mph wind in Nashville, which hurts the road favorite's passing game."
+    },
+    {
+     "ev": "f4897f48a5351881280f7598bd826408",
+     "home": "Arizona Cardinals",
+     "away": "Philadelphia Eagles",
+     "t": "2026-12-06T21:05:00Z",
+     "w": "Philadelphia Eagles",
+     "conf": 0.66,
+     "why": "Pinnacle no-vig 67%; Arizona's QB (Beck back from back spasms) is uncertain, though PHI's own injuries (Smith, Goedert, Barkley) keep it from being higher."
+    },
+    {
+     "ev": "4116dbff75ab7957b69c2152f204b74d",
+     "home": "New England Patriots",
+     "away": "Buffalo Bills",
+     "t": "2026-12-06T21:25:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.79,
+     "why": "Pinnacle no-vig 79%; Drake Maye is out for New England."
+    },
+    {
+     "ev": "c186c605febd6370b292469c9151cfb3",
+     "home": "Minnesota Vikings",
+     "away": "Carolina Panthers",
+     "t": "2026-12-06T21:25:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.71,
+     "why": "Pinnacle no-vig 71% for Minnesota at home in a dome; market favorite taken."
+    },
+    {
+     "ev": "26bf8e165d2d273ed0772a355f07ab16",
+     "home": "Pittsburgh Steelers",
+     "away": "Houston Texans",
+     "t": "2026-12-07T01:20:00Z",
+     "w": "Houston Texans",
+     "conf": 0.56,
+     "why": "Near coin flip: Pinnacle no-vig 58% for Houston, trimmed to 56% for light rain at Pittsburgh (road favorite); still the market favorite."
+    },
+    {
+     "ev": "0db4646c964ecdff19957373fe707546",
+     "home": "Seattle Seahawks",
+     "away": "Dallas Cowboys",
+     "t": "2026-12-08T01:15:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.72,
+     "why": "Pinnacle no-vig 72%; Seattle at home with a top-8 defense by EPA; Dallas' defense ranks last."
+    }
+   ]
+  },
+  {
    "id": "2026-11-24-sun",
    "label": "Sunday picks",
    "made": "2026-11-29T16:50:17Z",

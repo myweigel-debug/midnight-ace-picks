@@ -309,3 +309,35 @@ These are the slates the owner's notes call "Week 9". ESPN numbers the Oct 29 - 
 3. **The moneyline bonus was omitted.** DK's favorite moneylines were 2-5 pts worse than Pinnacle on every game (r 0.950-0.979). The best 5-team combo was EV -13.8% with no fabricated shades, which fails the -10% guard. That is the fifth straight week DK MLs ran worse than Pinnacle. Flag for the owner: either relax the ML-bonus EV guard or accept skipping it on weeks like this.
 4. **Live Pinnacle props are a weak activity check.** No current-season inactive list was reachable except the ATL/MIN and NO/CIN pages. Every chosen player had a live Pinnacle prop, which books pull when a player is ruled out. Use team injury feeds next run; the ESPN team-injury endpoint returned empty bodies today.
 5. **Concentration:** 49ers +7.5 appears in 2 core parlays and both bonuses. It was the only team leg with r near 1.0 after the weather shade. Grade whether that concentration cost us.
+
+## 2026-12-01 review (Tuesday run, ESPN Week 13 slate; Week 12 fully graded)
+**Week 12 record (2026-11-24 tue/thu/sun), graded from ESPN box scores (nflverse cross-check)**
+- **Parlays: 8-2, +$235 on $500 staked.** The slates' own fair probabilities expected about -$13, so roughly +$248 was luck (every parlay was $50 at -1% to -4% EV).
+  - Tue: 2-0, +$73 (expected -$3). Thu: 1-1, -$5 (expected -$3). **Tue+Thu: 3-1, +$68.**
+  - Sun core: 4-0, +$115 (expected -$4). Sun bonus: 1-1, +$52 (expected -$3). sun-5 (P 0.32) won. sun-6 lost only on Chargers +10.5 (NE won by 25). There was no ML bonus (omitted on the -10% EV guard).
+- **Legs (unique):** Tue/Thu team 6-2 (avg implied ~0.74), no props. Sunday team 3-1 (~0.79), props 4-0 (~0.79). The two team misses were the Chargers (+7.5 Thu, +10.5 Sun, lost by 25) and the PHI-DAL Under 56.5 (77 points).
+- **Why the losses happened:** The Chargers game was a concentration error. LAC sides sat in two slates, and Herbert left early in a 35-10 blowout (he is now in the concussion protocol), so both legs died together. The Thanksgiving Under is in the 2026-11-29 review.
+- **Pick'ems: 11-5** (expected 10.9; newest pick before kickoff). Misses: DAL 0.78 (lost 38-39), DEN 0.65 (lost 5-27), SEA 0.53 (lost 17-20), CLE 0.69 (lost 13-16; Watson hurt late), TB 0.61 (lost 20-38). **Season 52-19.** Near coin flips: LAR 0.56 won, CHI 0.54 won, SEA 0.53 lost → week 2-1, running **4-4**. Underdog picks: none (every pick was the Pinnacle favorite).
+- **Stake tiers:** every Week 12 parlay was $50 (8-2, +$235). **The 3-week rule is now due.** The $150 tier went 2-2 (-$148) against a stated P(hit) of about 0.69, and nothing has been staked above $100 since Week 11. The bigger tiers did not beat their stated P(hit), so the spread shrinks toward flat: $100 is the ceiling until a parlay shows EV ≥ +2% on honest prices.
+- **Moneyline-parlay scorecard:** no Week 12 entry (the ML bonus was omitted). The running tally is unchanged: shaded/fade ML picks 1-2.
+- **CLV (14 unique Week 12 legs with `clp`):** 3 of 14 positive, average **-1.8 pts** (team -0.9 over 10 legs, props -4.0 over 4). Tue legs +0.8 (Lions +2.6, Chiefs -0.2, Browns -0.1). Thu legs -3.9 (Chargers -6.5, Jaguars -2.8, Panthers -2.5). Sunday legs -2.5; those props' `mkt` came from the compressed run's probit fit, which overstates the publish baseline. Team legs priced on the close's method are close to flat (-0.9). Props still close against us.
+- **Early-week vs Sunday (3 weeks, the owner's checkpoint):**
+  - Tue/Thu parlays: W10 2-4 (-$201), W11 3-3 (-$63), W12 3-1 (+$68) → **8-8, -$196**.
+  - Tue/Thu team legs: **15-5**. Tue/Thu props: **9-7** at ~0.83 implied (56%), none since Week 11.
+  - Sunday props: W10 10-1, W11 9-2, W12 4-0 → **23-3**.
+  - The Tue/Thu prop gap held for 3 weeks while Sunday props held up, so per the owner's rule **Tue/Thu props stay cut**. They are used only if one clears the floor on honest prices, which none has since Week 11. Money moves to Sunday by keeping Tue/Thu at the 2-parlay minimum and $50.
+- **Leg-cost check (-150..-500 bucket, picked legs):** Week 12 team legs 9-3 (~0.76 implied), props 4-0 (~0.79). Running (Weeks 11-12): team **11-8** (58% vs ~0.76 implied), props **10-5** (67% vs ~0.81). Too few legs for the 60-leg rule.
+- **News bets:** none placed in Week 12 (the tracker found nothing at its thresholds).
+
+**Line history (history/legs.csv): +33,948 graded rows** for the 16 Week 12 games across the tue/thu/sun snapshots (3,034 TD-scorer/longest rows and 572 ungradable rows, mostly DNPs such as Purdy and Rodgers, skipped). Players with snaps but no stat line now grade as 0 (nflverse snap counts).
+- **Weeks 10-12 deduped** (56k rows, 43 games):
+  - Prop Overs hit **83.2 / 75.6 / 65.6 / 56.6%** by bucket (-650+ / -400..-649 / -250..-399 / -150..-249). That's against DK implied 92.3 / 83.3 / 75.8 / 65.3 and logged no-vig `mkt` 87.2 / 80.4 / 72.7 / 64.0 (800+ player-game clusters per bucket).
+  - Prop Overs trail the no-vig market by **4-7 pts in every bucket**, for the third straight week, well beyond 2 SE.
+  - Team legs hit 91.1 / 78.8 / 71.2 / 61.4% vs `mkt` 89.7 / 79.3 / 71.8 / 62.7: within about 1.5 pts, no bucket beyond 2 SE.
+- **Picked legs: 153 graded, hit 73.2% vs stated fair 74.9%** (1.7 pts overconfident, down from 2.5). Since the hit-rate switch (Week 9 on): 115 legs, 81.7% vs 82.2%.
+- **Changes made (rule 0b.4):** the prop Over haircut goes from -2 to **-4 pts below the proportional consensus** (the measured gap is 4-7 pts; -4 keeps the total shade inside the 6-pt limit). There is no change for team legs. legs.csv is now 17.7 MB, so **start history/legs-2.csv next run** (20 MB cap).
+
+**Lessons applied this run**
+1. **Don't repeat a side across the week's slates.** The Chargers sat in Thu and Sun parlays and one 25-point loss killed both. This week no game appears in both parlays, and Thursday/Sunday must not re-use ARI, DET, DAL or the KC team total.
+2. **QB news explains the power model's biggest gaps.** NE (Maye out), MIA (Willis IR), CLE (Watson out), LAC (Herbert concussion), NO (Shough), SF (Purdy) and CIN (Burrow). The power shade is zeroed for NE/MIA and halved again for the QB-question teams. Raw gaps of 5-7 pts (JAX@CHI, CAR@MIN) get the usual capped ~1-pt treatment and nothing more.
+3. **The board was thin again.** The best team leg was -0.4% EV at DK (Cardinals +10.5). Only pairs using it cleared 0.97, so this slate has the 2-parlay minimum, no 3-leg parlay and no props. 4b variety is unmet on purpose.
