@@ -7,8 +7,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 |---|---|---|---|---|---|
 | 5 (Nov 16-22) | 6-2 | +$96.17 | -$10.00 | 18-8 (exp 17.9) | -1.45 pts (3 of 15 measurable legs positive) |
 | 6 (Nov 23-29) | 4-1 | +$13.85 | -$6.71 | 12-10 (exp 14.7) | -0.19 pts (4 of 9 legs positive) |
-| **Season** | **10-3** | **+$110.02** | **-$16.71** | **30-18 (exp 32.6)** | **-0.98 pts (7 of 24)** |
-| 7 (Nov 30-Dec 6, in progress) | 0-0 | $0 | | | |
+| **Season** | **12-3** | **+$155.31** | **-$19.06** | **36-19 (exp 37.1)** | **-0.68 pts (9 of 28)** |
+| 7 (Nov 30-Dec 6, in progress) | 2-0 | +$45.29 | -$2.35 | 6-1 (exp 4.5) | +1.15 pts (2 of 4) |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -183,3 +183,29 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **The morning DK edge decayed again:** Washington's cushions went from `cg` +3.2..+3.8 to +0.7..+1.6 between 15:07 and 16:03 UTC, and so did George's 10+ (+3.1 to +1.8). This is the third time (UTA 11-20, WAS 11-22, WAS 11-30). Building from the second pull saved a bad leg again.
 - **Unknown star status handled by depth:** the DET +15.5 cushion is kept because it still prices about 86% if Cunningham sits and the line moves 3 points.
 - **Slate:** $100 Pistons +15.5 / Bucks +28.5 (P 0.772, EV -0.9%, the first parlay inside the $100 band since week 5) and $50 Anthony Davis 15+ / Nets +22.5 (P 0.725, EV -2.9%). Two parlays on four different games. No 3-leg parlay: only four games had legs that clear the floor.
+
+## 2026-12-01 (Tue, week 7): grading 2026-11-30-nba
+**Record:** parlays 2-0. #1 ($100): Pistons +15.5 ✓ (won by 13) and Bucks +28.5 ✓ (lost by 7): +$28.35. #2 ($50): Anthony Davis 15+ ✓ (20) and Nets +22.5 ✓ (lost by 8): +$16.94. Day **+$45.29** against an expected -$2.35. Legs 4-0 (team 3-0, wing prop 1-0). Pick'ems 6-1 against 4.48 expected; the only miss was SAS 0.84 (Milwaukee won by 7 after Wembanyama, Harper and others sat on the back-to-back).
+**CLV:** DET +15.5 +2.3, MIL +28.5 +6.1, AD -1.3, BKN +22.5 -2.5. Average +1.15, 2 of 4 positive. Season 9 of 28 positive, average -0.68 (it was -0.98). Dog cushions moved toward us when the favorite rested stars (MIL), and away from us when the favorite was healthy (BKN).
+**Leg-cost tally (season):** team `cg` 3-5 now 12-2; props `cg` 2-3 2-2.
+**Line history:** +6,916 graded rows from the 11-30 snapshot (1,005 prop rungs void: a back-to-back night where Wembanyama, Harper, Murray, Gordon, Braun, Murphy, Huerter, Jaquez, LaVine, George and others sat). 56 games graded. Calibration (n / games / hit / implied):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 1857 / 55 / 62.7 / 65.8 | 3188 / 619 / 61.1 / 65.1 |
+| -250..-399 | 1550 / 55 / 74.6 / 75.8 | 1930 / 594 / 73.2 / 75.7 |
+| -400..-649 | 1316 / 55 / 81.7 / 83.1 | 1509 / 566 / 80.4 / 83.3 |
+| <=-650 | 1426 / 55 / 89.3 / 91.0 | 3124 / 601 / 89.9 / 92.4 |
+
+- **Prop shade kept:** -150..-249 props are -2.11 SE (ratio now 61.1/65.1).
+- **New prop shade:** props at -650 and shorter now hit 89.9% against 92.4% implied over 601 player-games, -2.24 SE. From today those legs also get fair = 50% model + 50% (DK implied x 89.9/92.4), within the 6-point cap. Very short prop rungs were already rare in our parlays; this makes them rarer.
+- **By family (-150..-700):** dog spread rungs 82.0% vs 76.1% implied (55 games), favorites' spread rungs 63.4 vs 70.9, Overs 63.3 vs 74.8, Unders 77.3 vs 75.1, team-total Overs 65.4 vs 73.2. Still a lean, since team buckets rest on 55 games: dog cushions and Unders, not Overs.
+- **Picked legs:** 26-4 against a summed fair of 24.1 (30 legs; the overconfidence test needs 60).
+**What shaped the 12-01 slate**
+- **One cheap game.** Only the Bulls cushions (+13.5 to +22.5) had DK 3+ points cheaper than the other books. Every other team leg cost 2-3 points (backtest -2.3%), and two of those can't clear the 0.97 floor together (0.95). So for the section 1 minimum of two parlays on an 8-game day, **both parlays use a Knicks-Bulls rung**. That breaks the week-6 "no game in two parlays" preference, which allows it only as a last resort at $50; both are $50. If the Bulls lose by 18+, both parlays lose; a 16-17 point loss splits them. The owner can say in nba/notes.md whether a single parlay is preferred on days like this.
+- **The morning DK edge decayed a fourth time:** between 15:07 and 15:51 UTC DK moved Memphis +17.5 from -620 to -660 (`cg` +2.1 to +1.4) while the other books held, which knocked it out (floor 0.978 to 0.968). DK moved Bulls +17.5 the other way (`cg` +2.7 to +3.0). Building from the last pull saved a bad leg again.
+- **Clippers cushion used despite the tail:** LAC has missed the spread by 16+ in 4 of 19 games (21%, vs about 15% implied by +21.5). With Memphis gone it was the only other leg that clears the floor. If it loses to a blowout, veto LAC cushions until the Clippers' tail rate falls back toward the league's.
+- **No prop:** the best qualifying props (Dillon Brooks 10+, McDaniels 12+, Nembhard 10+, all `cg` +3.2..+3.4) cost about 2.7% each, and none fits under the floor except next to a Bulls rung, which would mean a third use of that game. Brook Lopez P+A 10+ (-313, EV -0.9%) would clear next to a Bulls rung, but he is a 25-minute big whose points rungs have lost for us before. Variety rule 4b yields to leg cost.
+- **Odds cache:** the 15:23 pull returned the 15:07 event groups unchanged (cached), so the 15:51 pull was the real second look.
+- **Slate:** $50 Bulls +15.5 / Raptors +22.5 (P 0.641, 0.972 x payout) and $50 Bulls +17.5 / Clippers +21.5 (P 0.661, 0.976 x payout).
+
