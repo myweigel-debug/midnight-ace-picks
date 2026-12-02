@@ -1,6 +1,231 @@
 {
   "slates": [
     {
+      "id": "2026-12-02-nba",
+      "sport": "nba",
+      "label": "NBA picks: Wed Dec 2",
+      "made": "2026-12-02T15:52:18Z",
+      "week": 7,
+      "note": "Eleven games, three parlays on seven different games: PHI +23.5 with MEM +20.5 ($100), Luka Doncic 35+ PRA with SAC +24.5 ($50), and a $50 3-leg of Charlotte team total over 85.5, Nets +22.5 and Wendell Carter Jr. 8+ points. Most legs are deep underdog cushions where DK is 3+ points cheaper than the other books. They're built to absorb a 3-point line move if Philadelphia or Memphis rests players on the back-to-back. Overs on game totals are now shaded down after 63 graded games.",
+      "parlays": [
+        {
+          "id": "2026-12-02-nba-1",
+          "stake": 100,
+          "prob": 0.781,
+          "ev": -0.001,
+          "why": "76ers +23.5 (-960): fair 90.6% vs 89.1% de-vigged market (DK 3.5 points cheaper than FD and Hard Rock); dogs of 5.5-7.5 stayed within 23.5 in 87.7% of 308 games over two seasons. Philadelphia is on a back-to-back and may rest Embiid or LeBron James, but even if the line moves 3 points against them the cushion still holds about 87% of the time. Grizzlies +20.5 (-630): fair 86.2% vs 84.3% market (DK 3.2 points cheaper than FD, Caesars and Hard Rock). The line has moved toward Memphis (+7.5 to +6.5), and Detroit is without Duren with Cunningham questionable. Dogs of 5.5-7.5 stayed within 20.5 in 83.1% of 308 games, and Memphis has missed the spread by 16+ once in 26 games. Joint 78.1%, 0.999 x payout.",
+          "legs": [
+            {
+              "ev": "553f927b33101f213f02080af0b0aa8f",
+              "home": "Philadelphia 76ers",
+              "away": "Denver Nuggets",
+              "t": "2026-12-03T00:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Philadelphia 76ers",
+              "p": 23.5,
+              "o": -960,
+              "fair": 0.906,
+              "cg": 3.5
+            },
+            {
+              "ev": "3b94066b7b4f0aebb4edf86db90eedfe",
+              "home": "Detroit Pistons",
+              "away": "Memphis Grizzlies",
+              "t": "2026-12-03T00:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Memphis Grizzlies",
+              "p": 20.5,
+              "o": -630,
+              "fair": 0.862,
+              "cg": 3.2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-nba-2",
+          "stake": 50,
+          "prob": 0.761,
+          "ev": -0.02,
+          "why": "Luka Doncic 35+ PRA (-830): 35+ in 19 of 20 logged games (the miss was a 19-minute game in October), 36.7 projected minutes, model mean 49; the other books price him at -1600 to -2000 (no-vig about 94%), DK is 5.2 points cheaper. Our fair 88.0% includes the line-history shade for short prop rungs. Kings +24.5 (-670): fair 86.6% vs 84.4% market (DK 3.0 points cheaper). Phoenix is -9.5 on the second night of a back-to-back, and dogs of 8.5-10.5 stayed within 24.5 in 88.9% of 226 games. Sacramento has missed the spread by 16+ in 3 of 25 games despite its 2-23 record. Joint 76.1%, 0.980 x payout, $50 (EV -2.0%).",
+          "legs": [
+            {
+              "ev": "f2b7cc0c36071ee24feaa580d5eb84d5",
+              "home": "New Orleans Pelicans",
+              "away": "Los Angeles Lakers",
+              "t": "2026-12-03T01:10:00Z",
+              "mk": "player_points_rebounds_assists_alternate",
+              "n": "Over",
+              "d": "Luka Doncic",
+              "p": 34.5,
+              "o": -830,
+              "fair": 0.88,
+              "cg": 5.2
+            },
+            {
+              "ev": "be2d10da3652e53c2cbb8a42c29a9e3e",
+              "home": "Phoenix Suns",
+              "away": "Sacramento Kings",
+              "t": "2026-12-03T02:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Sacramento Kings",
+              "p": 24.5,
+              "o": -670,
+              "fair": 0.866,
+              "cg": 3.0
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-nba-3",
+          "stake": 50,
+          "prob": 0.515,
+          "ev": -0.024,
+          "why": "Hornets team total over 85.5 (-591): fair 84.9% vs 83.8% market (DK 3.4 points cheaper than FD). The implied total is about 96, and Charlotte has scored 85 or fewer in 3 of 23 games. Nets +22.5 (-417): fair 79.1% vs 78.4% across 6 books; dogs of 10.5-12.5 stayed within 22.5 in 79.4% of 160 games, and Brooklyn has missed the spread by 16+ in 3 of 24. Wendell Carter Jr. 8+ points (-326): 8+ in all 12 of his last 12 starts at 26-40 minutes, model mean 12.3; DK is 5.3 points cheaper than the other books (-360 to -500). Joint 51.5%, 0.976 x payout, $50.",
+          "legs": [
+            {
+              "ev": "5facc89070f97fbf6de9a946d1560265",
+              "home": "Boston Celtics",
+              "away": "Charlotte Hornets",
+              "t": "2026-12-03T00:40:00Z",
+              "mk": "alternate_team_totals",
+              "n": "Over",
+              "d": "Charlotte Hornets",
+              "p": 85.5,
+              "o": -591,
+              "fair": 0.849,
+              "cg": 3.4
+            },
+            {
+              "ev": "08eea00093454e2dd82966653810392e",
+              "home": "Oklahoma City Thunder",
+              "away": "Brooklyn Nets",
+              "t": "2026-12-03T01:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Brooklyn Nets",
+              "p": 22.5,
+              "o": -417,
+              "fair": 0.791,
+              "cg": 2.0
+            },
+            {
+              "ev": "f329f72e7960849140f1eff6f520faec",
+              "home": "Dallas Mavericks",
+              "away": "Orlando Magic",
+              "t": "2026-12-03T01:10:00Z",
+              "mk": "player_points_alternate",
+              "n": "Over",
+              "d": "Wendell Carter Jr",
+              "p": 7.5,
+              "o": -326,
+              "fair": 0.767,
+              "cg": 5.3
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "553f927b33101f213f02080af0b0aa8f",
+          "home": "Philadelphia 76ers",
+          "away": "Denver Nuggets",
+          "t": "2026-12-03T00:10:00Z",
+          "w": "Denver Nuggets",
+          "conf": 0.65,
+          "why": "Pinnacle no-vig 67% for Denver; Philadelphia is on the second night of a back-to-back, where it has rested Embiid in 3 of 4 spots."
+        },
+        {
+          "ev": "3b94066b7b4f0aebb4edf86db90eedfe",
+          "home": "Detroit Pistons",
+          "away": "Memphis Grizzlies",
+          "t": "2026-12-03T00:10:00Z",
+          "w": "Detroit Pistons",
+          "conf": 0.67,
+          "why": "Pinnacle no-vig 69% for Detroit at home; Memphis is on a back-to-back, though Duren is out and Cunningham is questionable."
+        },
+        {
+          "ev": "5facc89070f97fbf6de9a946d1560265",
+          "home": "Boston Celtics",
+          "away": "Charlotte Hornets",
+          "t": "2026-12-03T00:40:00Z",
+          "w": "Boston Celtics",
+          "conf": 0.83,
+          "why": "Pinnacle no-vig 83% and power model 84%; Charlotte is 6-17 and without Schroder and Knueppel."
+        },
+        {
+          "ev": "d89cd439ff435e1db83d44923cf86a8b",
+          "home": "Atlanta Hawks",
+          "away": "Indiana Pacers",
+          "t": "2026-12-03T01:10:00Z",
+          "w": "Atlanta Hawks",
+          "conf": 0.66,
+          "why": "Pinnacle no-vig 66% and power model 70%; Haliburton expects to sit for Indiana."
+        },
+        {
+          "ev": "08eea00093454e2dd82966653810392e",
+          "home": "Oklahoma City Thunder",
+          "away": "Brooklyn Nets",
+          "t": "2026-12-03T01:10:00Z",
+          "w": "Oklahoma City Thunder",
+          "conf": 0.8,
+          "why": "Pinnacle no-vig 81% for Oklahoma City at home against an 8-16 Brooklyn team."
+        },
+        {
+          "ev": "f329f72e7960849140f1eff6f520faec",
+          "home": "Dallas Mavericks",
+          "away": "Orlando Magic",
+          "t": "2026-12-03T01:10:00Z",
+          "w": "Dallas Mavericks",
+          "conf": 0.53,
+          "why": "Near coin flip (Pinnacle no-vig 53%), so the market favorite at home; Orlando is without Banchero."
+        },
+        {
+          "ev": "f2b7cc0c36071ee24feaa580d5eb84d5",
+          "home": "New Orleans Pelicans",
+          "away": "Los Angeles Lakers",
+          "t": "2026-12-03T01:10:00Z",
+          "w": "Los Angeles Lakers",
+          "conf": 0.75,
+          "why": "Pinnacle no-vig 76% for the Lakers; New Orleans has Jones, Mathurin and Missi questionable and Murray out."
+        },
+        {
+          "ev": "4e780cd917acc3de4a557ee4e415de25",
+          "home": "Milwaukee Bucks",
+          "away": "New York Knicks",
+          "t": "2026-12-03T01:10:00Z",
+          "w": "New York Knicks",
+          "conf": 0.71,
+          "why": "Pinnacle no-vig 72% for New York against a 6-21 Milwaukee team without Turner."
+        },
+        {
+          "ev": "f25c768a00d5a173b1e5e22a7176427c",
+          "home": "San Antonio Spurs",
+          "away": "Toronto Raptors",
+          "t": "2026-12-03T01:10:00Z",
+          "w": "San Antonio Spurs",
+          "conf": 0.83,
+          "why": "Pinnacle no-vig 84% for San Antonio at home; Toronto is on a back-to-back without Leonard and Barrett."
+        },
+        {
+          "ev": "be2d10da3652e53c2cbb8a42c29a9e3e",
+          "home": "Phoenix Suns",
+          "away": "Sacramento Kings",
+          "t": "2026-12-03T02:10:00Z",
+          "w": "Phoenix Suns",
+          "conf": 0.77,
+          "why": "Pinnacle no-vig 77% and power model 75%; Sacramento is 2-23 and without LaVine."
+        },
+        {
+          "ev": "5766d2e354a9bec31d848846edcf899e",
+          "home": "Los Angeles Clippers",
+          "away": "Minnesota Timberwolves",
+          "t": "2026-12-03T03:40:00Z",
+          "w": "Minnesota Timberwolves",
+          "conf": 0.67,
+          "why": "Pinnacle no-vig 66% for Minnesota; both teams are on the second night of a back-to-back."
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-nba",
       "sport": "nba",
       "label": "NBA picks: Tue Dec 1",

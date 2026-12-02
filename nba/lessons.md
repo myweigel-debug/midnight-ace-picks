@@ -7,8 +7,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 |---|---|---|---|---|---|
 | 5 (Nov 16-22) | 6-2 | +$96.17 | -$10.00 | 18-8 (exp 17.9) | -1.45 pts (3 of 15 measurable legs positive) |
 | 6 (Nov 23-29) | 4-1 | +$13.85 | -$6.71 | 12-10 (exp 14.7) | -0.19 pts (4 of 9 legs positive) |
-| **Season** | **12-3** | **+$155.31** | **-$19.06** | **36-19 (exp 37.1)** | **-0.68 pts (9 of 28)** |
-| 7 (Nov 30-Dec 6, in progress) | 2-0 | +$45.29 | -$2.35 | 6-1 (exp 4.5) | +1.15 pts (2 of 4) |
+| **Season** | **14-3** | **+$204.93** | **-$21.66** | **39-24 (exp 42.1)** | **-0.71 pts (9 of 32)** |
+| 7 (Nov 30-Dec 6, in progress) | 4-0 | +$94.91 | -$4.95 | 9-6 (exp 9.5) | +0.11 pts (2 of 8) |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -209,3 +209,25 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **Odds cache:** the 15:23 pull returned the 15:07 event groups unchanged (cached), so the 15:51 pull was the real second look.
 - **Slate:** $50 Bulls +15.5 / Raptors +22.5 (P 0.641, 0.972 x payout) and $50 Bulls +17.5 / Clippers +21.5 (P 0.661, 0.976 x payout).
 
+## 2026-12-02 (Wed, week 7): grading 2026-12-01-nba
+**Record:** parlays 2-0. #1 ($50): Bulls +15.5 ✓ (won outright by 6) and Raptors +22.5 ✓ (lost by 5): +$25.82. #2 ($50): Bulls +17.5 ✓ and Clippers +21.5 ✓ (won by 10): +$23.80. Day **+$49.62** against an expected -$2.60. Legs 4-0, all underdog alt-spread cushions (team `cg` 3-5: 2-0; `cg` 2-3: 2-0). The shared-game risk (both parlays on Knicks-Bulls) didn't bite because Chicago won outright.
+**Pick'ems 3-5 against 5.00 expected.** Hits: PHI 0.62, MIA 0.52, HOU 0.67. Misses: CLE 0.59 (Harden ruled out late; Pinnacle closed CLE at 52.6%, so a coin flip by tip), NYK 0.73 (Chicago by 6), PHX 0.69 (Clippers by 10 on the road), GSW 0.62 (Utah by 4), POR 0.56 (Minnesota by 9 even after Avdija played; closed 61%). All eight were market favorites, and none of the misses came from news we could have seen at 10 AM.
+**CLV (12-01):** Bulls +15.5 -0.6, Bulls +17.5 -0.9, Raptors +22.5 -1.0, Clippers +21.5 -1.2 (average -0.9, 0 of 4 positive). All four cushions drifted slightly against us while all four won by margin. Week 7: 2 of 8 positive, average +0.11. Season: 9 of 32 positive, average -0.71.
+**Leg-cost tally (season):** team `cg` 3-5 14-2, `cg` 2-3 7-0, `cg` 1-2 1-0, `cg` <1 3-0; props `cg` 3-5 2-0, `cg` 2-3 2-2, `cg` 1-2 1-0. Picked legs 30-4 against a summed fair of 27.30 (34 legs; the overconfidence test needs 60, but we are running 2.7 legs ahead of our own fair).
+**Underdog/fade scorecard:** still empty.
+**Line history:** +9,267 graded rows from the 12-01 snapshot (178 prop rungs void for DNPs). 63 games graded. Calibration (n / games / hit / implied):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 2126 / 63 / 62.3 / 65.8 | 3718 / 720 / 60.9 / 65.1 |
+| -250..-399 | 1780 / 63 / 73.9 / 75.8 | 2253 / 692 / 73.0 / 75.7 |
+| -400..-649 | 1503 / 63 / 80.8 / 83.1 | 1757 / 661 / 80.2 / 83.2 |
+| <=-650 | 1628 / 63 / 89.3 / 91.0 | 3642 / 700 / 89.8 / 92.4 |
+
+- **Prop shades:** -150..-249 stays (-2.38 SE, ratio now 60.9/65.1); <=-650 stays (-2.61 SE, 89.8/92.4). **New:** -400..-649 props now sit -2.10 SE below implied over 661 player-games, so those legs get fair = 50% shaded + 50% (DK implied x 80.2/83.2). -250..-399 is -1.67 SE (not yet).
+- **New team shade: game-total Overs.** The team families now rest on 63 distinct games, past the 60 the rule needs. Over rungs at -150..-700 hit 62.7% vs 74.8% implied (about -2.2 SE by games), and at -700..-1100 77.7% vs 89.7% (about -3.2 SE). From today every game-total Over rung gets fair = 50% shaded + 50% (DK implied x 62.7/74.8, or x 77.7/89.7 for -700 and shorter). Unders (83.7 vs 84.0 deep, 73.1 vs 70.5 mid) and dog cushions (91.7 vs 89.8 deep, 88.4 vs 84.0 mid, about +1 SE) are unshaded. Team-total Overs (64.6 vs 73.2, about -1.5 SE by games) stay a lean. Overs are 63 games of one early-season sample, so revisit at 100 games.
+**What shaped the 12-02 slate**
+- **The Over shade, applied:** before the shade, Charlotte-Boston Over 186.5 (DK 3.1-3.6 points cheaper) paired with the 76ers cushion was the second-best parlay on the board. After it, the Over costs 3.8% and drops out. A team-total Over (Hornets o85.5) still made the 3-leg, because team-total Overs are only a -1.5 SE lean. If it loses, treat team-total Overs as vetoed until the family reaches 2 SE either way.
+- **Back-to-back dogs, bought deep:** Philadelphia (Embiid sat 3 of 4 back-to-back second nights) and Memphis are both on back-to-backs with no injury report by 10:45 ET. Instead of skipping them, I used rungs deep enough that a 3-point line move still leaves them at about 87% (PHI +23.5 at a +9.5 main line) and 82% (MEM +20.5). Track whether deep B2B-dog rungs hold; they are the cheapest legs on the board today.
+- **Fifth morning DK decay:** DK cut Clippers +14.5 from -362 to -419 (`cg` +3.5 to +1.1) between 15:06 and 15:48 UTC while the other books held. Nets +24.5 lost its edge the same way (+2.2 to +0.4). The reverse happened for Memphis (+20.5 `cg` 2.0 to 3.2 after Detroit moved from -7.5 to -6.5). Always build from the second pull.
+- **Slate:** $100 76ers +23.5 / Grizzlies +20.5 (P 0.781, 0.999 x payout), $50 Luka Doncic 35+ PRA / Kings +24.5 (P 0.761, 0.980), and $50 Hornets TT o85.5 / Nets +22.5 / Wendell Carter Jr. 8+ points (P 0.515, 0.976). The 3-leg was possible because 11 games gave seven usable ones without reusing a game.
