@@ -7,8 +7,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 |---|---|---|---|---|---|
 | 5 (Nov 16-22) | 6-2 | +$96.17 | -$10.00 | 18-8 (exp 17.9) | -1.45 pts (3 of 15 measurable legs positive) |
 | 6 (Nov 23-29) | 4-1 | +$13.85 | -$6.71 | 12-10 (exp 14.7) | -0.19 pts (4 of 9 legs positive) |
-| **Season** | **14-3** | **+$204.93** | **-$21.66** | **39-24 (exp 42.1)** | **-0.71 pts (9 of 32)** |
-| 7 (Nov 30-Dec 6, in progress) | 4-0 | +$94.91 | -$4.95 | 9-6 (exp 9.5) | +0.11 pts (2 of 8) |
+| **Season** | **16-4** | **+$197.26** | **-$23.96** | **45-29 (exp 50.0)** | **-1.06 pts (10 of 39)** |
+| 7 (Nov 30-Dec 6, in progress) | 6-1 | +$87.24 | -$7.25 | 15-11 (exp 17.4) | -1.17 pts (3 of 15) |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -231,3 +231,27 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **Back-to-back dogs, bought deep:** Philadelphia (Embiid sat 3 of 4 back-to-back second nights) and Memphis are both on back-to-backs with no injury report by 10:45 ET. Instead of skipping them, I used rungs deep enough that a 3-point line move still leaves them at about 87% (PHI +23.5 at a +9.5 main line) and 82% (MEM +20.5). Track whether deep B2B-dog rungs hold; they are the cheapest legs on the board today.
 - **Fifth morning DK decay:** DK cut Clippers +14.5 from -362 to -419 (`cg` +3.5 to +1.1) between 15:06 and 15:48 UTC while the other books held. Nets +24.5 lost its edge the same way (+2.2 to +0.4). The reverse happened for Memphis (+20.5 `cg` 2.0 to 3.2 after Detroit moved from -7.5 to -6.5). Always build from the second pull.
 - **Slate:** $100 76ers +23.5 / Grizzlies +20.5 (P 0.781, 0.999 x payout), $50 Luka Doncic 35+ PRA / Kings +24.5 (P 0.761, 0.980), and $50 Hornets TT o85.5 / Nets +22.5 / Wendell Carter Jr. 8+ points (P 0.515, 0.976). The 3-leg was possible because 11 games gave seven usable ones without reusing a game.
+
+## 2026-12-03 (Thu, week 7): grading 2026-12-02-nba
+**Record:** parlays 2-1. #1 ($100): 76ers +23.5 ✓ (won outright by 16) and Grizzlies +20.5 ✓ (lost by 8): +$27.94. #2 ($50): Luka Doncic 35+ PRA ✓ (68) and Kings +24.5 ✓ (lost by 15): +$14.39. #3 ($50) ✗: Hornets TT o85.5 ✓ (99), Nets +22.5 ✓ (won by 8), Wendell Carter Jr. 8+ points ✗ (7 points in 35 minutes, 3 fouls). Day **-$7.67** against an expected -$2.30. Legs 6-1: team 5-0 (four dog cushions, one team-total Over), props 1-1 (Doncic ✓, guard; Carter ✗, big).
+**Why the miss:** Carter played his full 35 minutes, with no foul trouble and no blowout (Orlando won by 8). He simply scored 7 against an 8+ rung that was set below his 12.3 projection. It was variance, and the price was fine (DK 5.3 points cheaper). It is still the third points-rung loss by a big this season (Okongwu, Lopez, Carter): bigs' points ladders are now 0-3 for us. **Rule from today: no points rungs on centers.** Use their rebounds or rebounds+assists instead, which hit at price in the line history.
+**Pick'ems 6-5 against 7.87 expected.** Hits: DET 0.67, BOS 0.83, LAL 0.75, SAS 0.83, PHX 0.77, MIN 0.67. Misses: DEN 0.65 (Philadelphia won by 16; the market had moved to DEN -8.5), ATL 0.66 (Indiana by 8), OKC 0.80 (Brooklyn by 8 in OKC), DAL 0.53 (a coin flip), NYK 0.71 (Milwaukee by 11). All eleven were market favorites, and none of the misses traced to news available at 10 AM. The season is now 45-29 against 50.0 expected (-5.0 wins, about -1.4 SE). That's within noise, but the shortfall comes from favorites as well as coin flips, so keep watching it at the weekly review.
+**CLV (12-02):** PHI +23.5 -3.8, MEM +20.5 +2.0, Doncic -6.5 (the market probability came from a ladder fit; the other books closed near -1500), SAC +24.5 -0.9, CHA TT -2.9, BKN +22.5 -2.7, Carter -3.7. Average -2.6, 1 of 7 positive: the worst CLV day so far, yet 6 of 7 legs won. Week 7: 3 of 15 positive, -1.17. Season: 10 of 39 positive, -1.06. CLV keeps saying our legs are priced at or slightly worse than the close. The profit (+$197 on an expected -$24) is still mostly the dog cushions running hot.
+**Leg-cost tally (season):** team `cg` 3-5 18-2, `cg` 2-3 8-0, `cg` 1-2 1-0, `cg` <1 3-0; props `cg` 5+ 1-1, `cg` 3-5 2-0, `cg` 2-3 2-2, `cg` 1-2 1-0. Picked legs 36-5 against a summed fair of 33.22 (41 legs; 2.8 ahead of our own fair).
+**Line history:** +11,786 graded rows from the 12-02 snapshot (800 prop rungs void for DNPs). 74 games are now graded. Calibration (n / games or player-games / hit / implied):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 2500 / 74 / 62.2 / 65.8 | 4352 / 846 / 60.8 / 65.1 |
+| -250..-399 | 2091 / 74 / 73.6 / 75.8 | 2665 / 813 / 72.6 / 75.7 |
+| -400..-649 | 1766 / 74 / 80.5 / 83.1 | 2053 / 779 / 80.1 / 83.3 |
+| <=-650 | 1909 / 74 / 88.9 / 91.0 | 4250 / 820 / 89.7 / 92.4 |
+
+- **Prop shades kept and re-measured:** -150..-249 x 60.8/65.1 (-2.4 SE over player-games), -400..-649 x 80.1/83.3 (-2.3 SE), <=-650 x 89.7/92.4 (-2.7 SE). -250..-399 is now -2.0 SE (72.6 vs 75.7 over 813 player-games), right at the threshold. It gets the shade from the next run if it holds at 2.0+ SE.
+- **By family (-150..-700):** dog spread rungs 82.0% vs 76.2% implied (74 games, +1.3 SE by games), favorites' spread rungs 59.8 vs 70.5, game-total Overs 65.0 vs 74.8 (now -1.8 SE by games, down from -2.2; **shade kept** until the 100-game revisit, ratio now 65.0/74.8), Unders 74.7 vs 75.0, team-total Overs 65.6 vs 73.3, team-total Unders 72.3 vs 73.5. Among props, threes (64.6 vs 71.2) and steals (63.0 vs 70.3) are the worst, assists (70.9 vs 69.9) and rebounds+assists (73.4 vs 74.5) the closest to price, and rebounds (67.8 vs 72.1) have slipped since week 5.
+**What shaped the 12-03 slate**
+- **Three games, so one parlay.** Under the section 1 rule for 2-3 games and the week-6 "no game in two parlays" rule, it's one 2-leg parlay. With two legs, the 60% team rule means both are team legs, so no prop today. Giannis Antetokounmpo's P+R 35+ (-340, DK 4.2 points cheaper than the other books, 13 of his last 15 games) was the best prop on the board, and it's recorded in the report as the 4b candidate that the leg-cost rule kept out.
+- **Cleveland-Chicago has nothing cheap:** every team leg there is within 2 points of the other books (backtest cost about -3.5% or worse), and Harden is questionable. Today's only pick'em uncertainty is there.
+
+- **The morning DK edge decayed a sixth time, and this time it cost the whole slate.** At 15:06 UTC, Wizards +22.5 (`cg` +3.6) with Jazz +22.5 cleared the floor at 0.976. By 15:44, FanDuel and Fanatics had shortened the Washington cushion (`cg` +2.5) and DK had cut Utah's payout (-468 to -491), so the best pair fell to 0.955. Re-pulls at 16:26 (0.955) and 17:07 (0.959) didn't recover it. With only one parlay allowed and nothing clearing 0.97, **the slate is pick'ems only**. When the section 1 minimum (one parlay) and the profit floor conflict, I keep the floor: a 2-leg parlay expecting -4% isn't worth posting. If the owner would rather see the best available parlay at $50 on days like this, say so in nba/notes.md.
+- **On small slates, the `cg` 3-5 edge is the whole margin.** On 3-game days there's no second-best game to fall back on, so a single decay kills the slate. Track how often 2-3 game days end with no parlay.

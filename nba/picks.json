@@ -1,6 +1,44 @@
 {
   "slates": [
     {
+      "id": "2026-12-03-nba",
+      "sport": "nba",
+      "label": "NBA picks: Thu Dec 3",
+      "made": "2026-12-03T17:08:00Z",
+      "week": 7,
+      "note": "No parlays today, pick'ems only. With three games, the slate allows one 2-leg parlay. Wizards +22.5 with Jazz +22.5 cleared the profit floor at 10 AM, but DK's edge faded on the re-pulls (best pair 0.959 x payout vs the 0.97 floor), so I'm passing rather than posting a bet that expects to lose about 4%.",
+      "parlays": [],
+      "pickem": [
+        {
+          "ev": "8710b631f69438db26a552b01d05929e",
+          "home": "Miami Heat",
+          "away": "Washington Wizards",
+          "t": "2026-12-04T00:40:00Z",
+          "w": "Miami Heat",
+          "conf": 0.78,
+          "why": "Pinnacle no-vig 78% and our ratings model has Miami by 10.5, the same as the line; Giannis is listed as available and Washington is without Vukcevic."
+        },
+        {
+          "ev": "3501807d08043d51846c1b0560635af4",
+          "home": "Chicago Bulls",
+          "away": "Cleveland Cavaliers",
+          "t": "2026-12-04T01:10:00Z",
+          "w": "Cleveland Cavaliers",
+          "conf": 0.57,
+          "why": "Market favorite at 59% no-vig (our ratings lean Chicago, which isn't enough to flip a near coin flip); Harden is questionable with an illness, and Mobley is out."
+        },
+        {
+          "ev": "c2d0bca6e7481862bbe33b6af92850ed",
+          "home": "Portland Trail Blazers",
+          "away": "Utah Jazz",
+          "t": "2026-12-04T03:10:00Z",
+          "w": "Portland Trail Blazers",
+          "conf": 0.79,
+          "why": "Pinnacle no-vig 79% and our model has Portland by 10.6; Utah is 5-17 without Markkanen, Jackson, Green and Mykhailiuk, which offsets Lillard and Hansen being out."
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-nba",
       "sport": "nba",
       "label": "NBA picks: Wed Dec 2",
