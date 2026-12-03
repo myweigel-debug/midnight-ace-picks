@@ -1,6 +1,343 @@
 {
  "slates": [
   {
+   "id": "2026-12-01-thu",
+   "label": "Thursday picks",
+   "made": "2026-12-03T18:59:00Z",
+   "week": 13,
+   "note": "Week 13 Thursday: two 2-leg all-team parlays at $50 (Texans +8.5 / Jaguars +8.5, and Rams +8.5 / 49ers ML). Honest pricing again leaves nothing above break-even (best leg -1.7% EV), so this is the 2-parlay minimum: parlay 1 hits P 0.60 (P x payout 0.955) and parlay 2 P 0.57 (0.949), both just under the 0.97 floor. There are no props and no 3-leg parlay (best 0.936). Nothing from Week 13 is final yet.",
+   "parlays": [
+    {
+     "id": "2026-12-01-thu-1",
+     "stake": 50,
+     "prob": 0.6033,
+     "ev": -0.0455,
+     "why": "Two buy-down team sides in different Sunday games. Texans +8.5 at Pittsburgh (DK -522): the market has HOU a 2.5-pt favorite, so this loses only if the Rudolph-led Steelers win by 9+ in a 38.5-total rain game (99%, 14 mph). Consensus no-vig 0.808, and DK is the cheapest of 8 books (cg +2.3). Since 2012, a 2.5-pt favorite in a ~38 total covered +8.5 about 84-86% of the time across every window I tested, so fair is 0.825. Watch item: the other books drifted from 0.887 to 0.862 this week (Hunter doubtful, Montgomery and Harrison limited). Jaguars +8.5 at Chicago (DK -305): the whole market moved toward JAX this week (other books 0.712 to 0.750). The forecast is 96% rain and 15-20 mph wind, which compresses scoring, and the Bears must win by 9+. History says 72-74%; fair 0.732. Joint 0.603, payout 1.582x, P x payout 0.955 (just under the 0.97 floor); $50.",
+     "legs": [
+      {
+       "ev": "26bf8e165d2d273ed0772a355f07ab16",
+       "home": "Pittsburgh Steelers",
+       "away": "Houston Texans",
+       "t": "2026-12-07T01:20:00Z",
+       "mk": "alternate_spreads",
+       "n": "Houston Texans",
+       "p": 8.5,
+       "o": -522,
+       "fair": 0.8246,
+       "cg": 2.7
+      },
+      {
+       "ev": "0236f9aa68d65ea03bd1ca025b749c20",
+       "home": "Chicago Bears",
+       "away": "Jacksonville Jaguars",
+       "t": "2026-12-06T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Jacksonville Jaguars",
+       "p": 8.5,
+       "o": -305,
+       "fair": 0.7316,
+       "cg": 0.6
+      }
+     ]
+    },
+    {
+     "id": "2026-12-01-thu-2",
+     "stake": 50,
+     "prob": 0.5722,
+     "ev": -0.051,
+     "why": "Rams +8.5 vs Chiefs tonight (DK -392, SoFi dome): KC is a 1.5-pt favorite missing two OL starters (Trey Smith, Jaylon Moore), and Pinnacle's KC win price fell from 56% to 52% since Tuesday. The other books moved from 0.789 to 0.818 toward this leg, DK is the cheapest of 8 (cg +2.0), and history at -1.5/43.5 says 78%; fair 0.779. 49ers ML at the Giants (DK -311): Pinnacle no-vig 0.723, which drifted up from 0.704 this week. SF tops my EPA ratings, and history at a 6.5-pt spread says 73-76%; fair 0.734. Risk: Purdy must pass his markers (Mac Jones started and won in Week 12); NYG's Nabers missed Thursday practice. Note that this Rams leg overlaps Tuesday's Chiefs Under 31.5: a KC rout beats both. Joint 0.572, payout 1.659x, P x payout 0.949 (under the floor); $50.",
+     "legs": [
+      {
+       "ev": "06e52a676b516186989e3b181a37c8a7",
+       "home": "Los Angeles Rams",
+       "away": "Kansas City Chiefs",
+       "t": "2026-12-04T01:15:00Z",
+       "mk": "alternate_spreads",
+       "n": "Los Angeles Rams",
+       "p": 8.5,
+       "o": -392,
+       "fair": 0.7791,
+       "cg": 2.2
+      },
+      {
+       "ev": "a5495c3360b3bb13da76ba23a675c9ef",
+       "home": "New York Giants",
+       "away": "San Francisco 49ers",
+       "t": "2026-12-06T18:00:00Z",
+       "mk": "h2h",
+       "n": "San Francisco 49ers",
+       "o": -311,
+       "fair": 0.7344,
+       "cg": -0.7
+      }
+     ]
+    }
+   ],
+   "pickem": [
+    {
+     "ev": "06e52a676b516186989e3b181a37c8a7",
+     "home": "Los Angeles Rams",
+     "away": "Kansas City Chiefs",
+     "t": "2026-12-04T01:15:00Z",
+     "w": "Kansas City Chiefs",
+     "conf": 0.52,
+     "why": "Coin flip: Pinnacle 52% for KC (down from 56% Tuesday after Trey Smith and Jaylon Moore were ruled out); the near-coin-flip rule keeps the market favorite."
+    },
+    {
+     "ev": "c94419ba8fb818fc36a5b21b526aab75",
+     "home": "Atlanta Falcons",
+     "away": "Detroit Lions",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Detroit Lions",
+     "conf": 0.7,
+     "why": "Pinnacle no-vig 68% for Lions, blended 70%. EPA power shade +2 pt."
+    },
+    {
+     "ev": "0236f9aa68d65ea03bd1ca025b749c20",
+     "home": "Chicago Bears",
+     "away": "Jacksonville Jaguars",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Chicago Bears",
+     "conf": 0.59,
+     "why": "Pinnacle no-vig 60% for Bears, blended 59%. EPA power shade -1 pt."
+    },
+    {
+     "ev": "b447fab53534af892f98a74eae26c1c6",
+     "home": "Cleveland Browns",
+     "away": "Cincinnati Bengals",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Cincinnati Bengals",
+     "conf": 0.76,
+     "why": "Pinnacle no-vig 75% for Bengals, blended 76%. EPA power shade +1 pt."
+    },
+    {
+     "ev": "1ccb61b811b7aae4270df22a67e6459f",
+     "home": "New Orleans Saints",
+     "away": "Green Bay Packers",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Green Bay Packers",
+     "conf": 0.71,
+     "why": "Pinnacle no-vig 71% for Packers, blended 71%. EPA power ratings agree."
+    },
+    {
+     "ev": "f8a92363386bd337975650879086cca6",
+     "home": "Tampa Bay Buccaneers",
+     "away": "Los Angeles Chargers",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Tampa Bay Buccaneers",
+     "conf": 0.72,
+     "why": "Pinnacle no-vig 72% for Buccaneers, blended 72%. EPA power ratings agree."
+    },
+    {
+     "ev": "a5495c3360b3bb13da76ba23a675c9ef",
+     "home": "New York Giants",
+     "away": "San Francisco 49ers",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "San Francisco 49ers",
+     "conf": 0.72,
+     "why": "Pinnacle no-vig 71% for 49ers, blended 72%. EPA power shade +1 pt."
+    },
+    {
+     "ev": "ae3429e95ee704c7fd001cade20072d0",
+     "home": "Tennessee Titans",
+     "away": "Washington Commanders",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Washington Commanders",
+     "conf": 0.65,
+     "why": "Pinnacle no-vig 65% for WAS; trimmed for 96% thunderstorms and 20 mph wind in Nashville, which blunt Daniels' passing edge, but still Washington."
+    },
+    {
+     "ev": "f4897f48a5351881280f7598bd826408",
+     "home": "Arizona Cardinals",
+     "away": "Philadelphia Eagles",
+     "t": "2026-12-06T21:05:00Z",
+     "w": "Philadelphia Eagles",
+     "conf": 0.66,
+     "why": "Pinnacle no-vig 66% for Eagles, blended 66%. EPA power ratings agree."
+    },
+    {
+     "ev": "9a55467e1cd6310ae2af20d8154612e1",
+     "home": "Denver Broncos",
+     "away": "Miami Dolphins",
+     "t": "2026-12-06T21:05:00Z",
+     "w": "Denver Broncos",
+     "conf": 0.9,
+     "why": "Pinnacle no-vig 90% for Broncos, blended 90%. EPA power ratings agree."
+    },
+    {
+     "ev": "4116dbff75ab7957b69c2152f204b74d",
+     "home": "New England Patriots",
+     "away": "Buffalo Bills",
+     "t": "2026-12-06T21:25:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.79,
+     "why": "Pinnacle no-vig 79% for Bills, blended 79%. EPA power ratings agree."
+    },
+    {
+     "ev": "c186c605febd6370b292469c9151cfb3",
+     "home": "Minnesota Vikings",
+     "away": "Carolina Panthers",
+     "t": "2026-12-06T21:25:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.71,
+     "why": "Pinnacle no-vig 73% for Vikings, blended 71%. EPA power shade -2 pt."
+    },
+    {
+     "ev": "26bf8e165d2d273ed0772a355f07ab16",
+     "home": "Pittsburgh Steelers",
+     "away": "Houston Texans",
+     "t": "2026-12-07T01:20:00Z",
+     "w": "Houston Texans",
+     "conf": 0.53,
+     "why": "Near coin flip: Pinnacle 55% for HOU; heavy rain (99%, 14 mph) and Hunter doubtful shade toward PIT, but the market favorite takes it (near-coin-flip rule)."
+    },
+    {
+     "ev": "0db4646c964ecdff19957373fe707546",
+     "home": "Seattle Seahawks",
+     "away": "Dallas Cowboys",
+     "t": "2026-12-08T01:15:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.71,
+     "why": "Pinnacle no-vig 72% for Seahawks, blended 71%. EPA power shade -1 pt."
+    },
+    {
+     "ev": "01548e41e7ba5318bb25c9bc2a32f73d",
+     "home": "New England Patriots",
+     "away": "Minnesota Vikings",
+     "t": "2026-12-11T01:15:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.7,
+     "why": "book-consensus no-vig 70% for Vikings, blended 70%. EPA power ratings agree."
+    },
+    {
+     "ev": "f7fba6b1804e02292ee0ce4738484258",
+     "home": "Cleveland Browns",
+     "away": "Atlanta Falcons",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Cleveland Browns",
+     "conf": 0.53,
+     "why": "Near coin flip: consensus no-vig 52% for Browns; the market favorite takes it, no fresh news to flip it."
+    },
+    {
+     "ev": "bec99e2f2b4c80e345731d69ee38d831",
+     "home": "Baltimore Ravens",
+     "away": "Tampa Bay Buccaneers",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Baltimore Ravens",
+     "conf": 0.53,
+     "why": "Near coin flip: consensus no-vig 56% for Ravens; the market favorite takes it, no fresh news to flip it."
+    },
+    {
+     "ev": "dcc7b377d3b3ec990304612bbef47d3d",
+     "home": "Carolina Panthers",
+     "away": "New Orleans Saints",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Carolina Panthers",
+     "conf": 0.71,
+     "why": "book-consensus no-vig 71% for Panthers, blended 71%. EPA power ratings agree."
+    },
+    {
+     "ev": "2c6added7199a59f1e9dae8492c29da4",
+     "home": "Miami Dolphins",
+     "away": "Chicago Bears",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Chicago Bears",
+     "conf": 0.91,
+     "why": "book-consensus no-vig 91% for Bears, blended 91%. EPA power ratings agree."
+    },
+    {
+     "ev": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
+     "home": "Cincinnati Bengals",
+     "away": "Kansas City Chiefs",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Cincinnati Bengals",
+     "conf": 0.51,
+     "why": "Near coin flip: consensus no-vig 52% for Bengals; the market favorite takes it, no fresh news to flip it."
+    },
+    {
+     "ev": "5185ace33aebc87d39074147940f2fa5",
+     "home": "New York Jets",
+     "away": "Denver Broncos",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Denver Broncos",
+     "conf": 0.58,
+     "why": "book-consensus no-vig 61% for Broncos, blended 58%. EPA power shade -3 pt."
+    },
+    {
+     "ev": "a31f461ccd92e1072f23ccfae281ae9a",
+     "home": "Detroit Lions",
+     "away": "Tennessee Titans",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Detroit Lions",
+     "conf": 0.86,
+     "why": "book-consensus no-vig 86% for Lions, blended 86%. EPA power ratings agree."
+    },
+    {
+     "ev": "5dc9cb8fba610d682dc670ae4e7d59f3",
+     "home": "Washington Commanders",
+     "away": "Houston Texans",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Houston Texans",
+     "conf": 0.54,
+     "why": "Near coin flip: consensus no-vig 55% for Texans; the market favorite takes it, no fresh news to flip it."
+    },
+    {
+     "ev": "45203f985f8d1567ad19b0617dd267f8",
+     "home": "Philadelphia Eagles",
+     "away": "Indianapolis Colts",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Philadelphia Eagles",
+     "conf": 0.62,
+     "why": "book-consensus no-vig 63% for Eagles, blended 62%. EPA power shade -1 pt."
+    },
+    {
+     "ev": "484c491dc1dee090d740ba077b7d9709",
+     "home": "Las Vegas Raiders",
+     "away": "Los Angeles Chargers",
+     "t": "2026-12-13T21:05:00Z",
+     "w": "Las Vegas Raiders",
+     "conf": 0.61,
+     "why": "book-consensus no-vig 61% for Raiders, blended 61%. EPA power ratings agree."
+    },
+    {
+     "ev": "6174916c7e2df8d1b80a88cfbd259d44",
+     "home": "San Francisco 49ers",
+     "away": "Los Angeles Rams",
+     "t": "2026-12-13T21:25:00Z",
+     "w": "San Francisco 49ers",
+     "conf": 0.63,
+     "why": "book-consensus no-vig 64% for 49ers, blended 63%. EPA power shade -1 pt."
+    },
+    {
+     "ev": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+     "home": "Seattle Seahawks",
+     "away": "New York Giants",
+     "t": "2026-12-13T21:25:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.71,
+     "why": "book-consensus no-vig 74% for Seahawks, blended 71%. EPA power shade -3 pt."
+    },
+    {
+     "ev": "c4877c048defcb80e0ab37c0688f37f6",
+     "home": "Green Bay Packers",
+     "away": "Buffalo Bills",
+     "t": "2026-12-14T01:20:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.59,
+     "why": "book-consensus no-vig 59% for Bills, blended 59%. EPA power ratings agree."
+    },
+    {
+     "ev": "690e2ee2ed5f0875f7cbaecdc51373f5",
+     "home": "Jacksonville Jaguars",
+     "away": "Pittsburgh Steelers",
+     "t": "2026-12-15T01:15:00Z",
+     "w": "Jacksonville Jaguars",
+     "conf": 0.72,
+     "why": "book-consensus no-vig 72% for Jaguars, blended 72%. EPA power ratings agree."
+    }
+   ]
+  },
+  {
    "id": "2026-12-01-tue",
    "label": "Tuesday picks",
    "made": "2026-12-01T18:59:03Z",
