@@ -1,6 +1,69 @@
 {
   "slates": [
     {
+      "id": "2026-12-04-nba",
+      "sport": "nba",
+      "label": "NBA picks: Fri Dec 4",
+      "made": "2026-12-04T15:47:41Z",
+      "week": 7,
+      "note": "Two games, so one 2-leg parlay: two underdog cushions where DK is cheaper than the other books (ATL +13.5 cg +3.8, DAL +20.5 cg +2.1). It clears the profit floor at 0.973, so $50; pick'ems PHI (near coin flip, market favorite) and SAS.",
+      "parlays": [
+        {
+          "id": "2026-12-04-nba-1",
+          "stake": 50,
+          "prob": 0.677,
+          "ev": -0.026,
+          "why": "Atlanta +13.5 only loses if Philadelphia wins by 14+: fair 83.5% vs DK 83.7%, no-vig consensus of the other books 82.1%, and DK is 3.8 points cheaper than the other 3 books; this season dogs of 3 or fewer points failed their spread by 13+ only 14% of the time, and ATL has lost by 14+ once in 21 games. Dallas +20.5 vs a San Antonio -8.5 line: fair 81.1% vs DK 83.1% (market 80.2%, 5 books, DK 2.1 points cheaper); dogs of 6-11 points failed by 12+ about 17% of the time, and DAL has failed its spread by 13+ in 5 of 21 (about 24%), the main risk. Different games, so no same-game trim; joint 0.677, 0.973 x payout.",
+          "legs": [
+            {
+              "ev": "9a5909940102f54ed4492ad19236373b",
+              "home": "Atlanta Hawks",
+              "away": "Philadelphia 76ers",
+              "t": "2026-12-05T00:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Atlanta Hawks",
+              "p": 13.5,
+              "o": -515,
+              "fair": 0.835,
+              "cg": 3.8
+            },
+            {
+              "ev": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+              "home": "Dallas Mavericks",
+              "away": "San Antonio Spurs",
+              "t": "2026-12-05T02:40:00Z",
+              "mk": "alternate_spreads",
+              "n": "Dallas Mavericks",
+              "p": 20.5,
+              "o": -490,
+              "fair": 0.811,
+              "cg": 2.1
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "9a5909940102f54ed4492ad19236373b",
+          "home": "Atlanta Hawks",
+          "away": "Philadelphia 76ers",
+          "t": "2026-12-05T00:10:00Z",
+          "w": "Philadelphia 76ers",
+          "conf": 0.53,
+          "why": "Near coin flip: Pinnacle no-vig 52.6%, so the market favorite; Jaylen Brown out is priced in, and the ratings model leans ATL by 1.9, not enough to flip it."
+        },
+        {
+          "ev": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+          "home": "Dallas Mavericks",
+          "away": "San Antonio Spurs",
+          "t": "2026-12-05T02:40:00Z",
+          "w": "San Antonio Spurs",
+          "conf": 0.74,
+          "why": "Pinnacle no-vig 74.0%; the ratings model has SAS by 7.1 (market 8.5); Dallas without Lively, with Martin and Sasser doubtful."
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-nba",
       "sport": "nba",
       "label": "NBA picks: Thu Dec 3",

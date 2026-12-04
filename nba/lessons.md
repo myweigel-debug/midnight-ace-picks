@@ -7,8 +7,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 |---|---|---|---|---|---|
 | 5 (Nov 16-22) | 6-2 | +$96.17 | -$10.00 | 18-8 (exp 17.9) | -1.45 pts (3 of 15 measurable legs positive) |
 | 6 (Nov 23-29) | 4-1 | +$13.85 | -$6.71 | 12-10 (exp 14.7) | -0.19 pts (4 of 9 legs positive) |
-| **Season** | **16-4** | **+$197.26** | **-$23.96** | **45-29 (exp 50.0)** | **-1.06 pts (10 of 39)** |
-| 7 (Nov 30-Dec 6, in progress) | 6-1 | +$87.24 | -$7.25 | 15-11 (exp 17.4) | -1.17 pts (3 of 15) |
+| **Season** | **16-4** | **+$197.26** | **-$23.96** | **48-29 (exp 52.1)** | **-1.06 pts (10 of 39)** |
+| 7 (Nov 30-Dec 6, in progress) | 6-1 | +$87.24 | -$7.25 | 18-11 (exp 19.5) | -1.17 pts (3 of 15) |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -255,3 +255,25 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 
 - **The morning DK edge decayed a sixth time, and this time it cost the whole slate.** At 15:06 UTC, Wizards +22.5 (`cg` +3.6) with Jazz +22.5 cleared the floor at 0.976. By 15:44, FanDuel and Fanatics had shortened the Washington cushion (`cg` +2.5) and DK had cut Utah's payout (-468 to -491), so the best pair fell to 0.955. Re-pulls at 16:26 (0.955) and 17:07 (0.959) didn't recover it. With only one parlay allowed and nothing clearing 0.97, **the slate is pick'ems only**. When the section 1 minimum (one parlay) and the profit floor conflict, I keep the floor: a 2-leg parlay expecting -4% isn't worth posting. If the owner would rather see the best available parlay at $50 on days like this, say so in nba/notes.md.
 - **On small slates, the `cg` 3-5 edge is the whole margin.** On 3-game days there's no second-best game to fall back on, so a single decay kills the slate. Track how often 2-3 game days end with no parlay.
+
+## 2026-12-04 (Fri, week 7): grading 2026-12-03-nba
+**Record:** no parlays on 12-03 (pick'ems only, after the profit floor failed). Pick'ems 3-0 against 2.14 expected: MIA 0.78 ✓ (by 4), CLE 0.57 ✓ (by 12, with Harden cleared), POR 0.79 ✓ (by 9). The pair that missed the floor at the second pull (WAS +22.5 / UTA +22.5, 0.955-0.959) would have won: Washington lost by 4, Utah by 9. That's one result, not evidence. The floor exists for the expected loss, not for any single night.
+**CLV:** no legs on 12-03. Week 7 is still 3 of 15 positive at -1.17; season 10 of 39 at -1.06.
+**Underdog/fade scorecard:** still empty.
+**Line history:** +3,879 graded rows from the 12-03 snapshot (no void prop rungs; every listed player played). 77 games graded. Calibration (n / games or player-games / hit / implied):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 2599 / 77 / 62.4 / 65.8 | 4594 / 889 / 60.9 / 65.1 |
+| -250..-399 | 2181 / 77 / 73.8 / 75.8 | 2804 / 853 / 72.6 / 75.7 |
+| -400..-649 | 1837 / 77 / 80.8 / 83.1 | 2153 / 813 / 80.3 / 83.3 |
+| <=-650 | 1981 / 77 / 89.3 / 91.0 | 4471 / 862 / 89.7 / 92.4 |
+
+- **New prop shade, as planned:** -250..-399 props held at -2.07 SE over 853 player-games, so from today they also get fair = 50% shaded + 50% (DK implied x 72.6/75.7). Every prop bucket is now shaded. Props are consistently 2.5-4 points worse than implied at every price.
+- **By family (-150..-700, by games):** dog spread rungs 82.3% vs 76.1% implied (+1.3 SE), favorites' spread rungs 60.3 vs 70.6, game-total Overs 65.1 vs 74.7 (shade kept, ratio 65.1/74.7), Unders 74.6 vs 75.0, team-total Overs 66.1 vs 73.3, team-total Unders 72.6 vs 73.5. 1H moneylines 54.9 vs 71.1 (51 games, -2.5 SE): **new lean, no 1H/Q1 moneyline legs** until that family has 60+ games. Among props, threes (65.0 vs 71.2) and steals (63.1 vs 70.3) are worst; assists (70.4 vs 69.8) and rebounds+assists (73.5 vs 74.0) are at price.
+**What shaped the 12-04 slate**
+- **Two games, one parlay, both team legs.** The only pair on the board that clears 0.97 is a dog cushion from each game.
+- **The second pull helped this time.** Between 15:05 and 15:47 UTC, DK held ATL +13.5 while the gap to the other books grew (`cg` +3.3 to +3.8), and the other books shortened DAL +20.5 (`cg` +1.2 to +2.1). The best pair went 0.971 to 0.973 and switched from DAL +19.5 to +20.5. Of seven second pulls so far, five decayed the edge and two improved it. Keep building from the last pull.
+- **Empirical spread table, rebuilt from this season:** from 325 ESPN closing lines, the margin residual SD is 13.7, and dogs fail their spread by 12+ about 16-17% of the time (14% for dogs of 3 or fewer points). That supports deep dog cushions at about market+2-4 points, the same story as the line history.
+- **Dallas tail accepted, and tracked:** DAL failed its spread by 13+ in 5 of 21 games (24% vs a ~17% base rate, about 1 SE). If DAL +20.5 loses to a blowout, treat Dallas cushions like LAC's: veto until the tail falls back.
+- **Slate:** $50 Hawks +13.5 (-515) / Mavericks +20.5 (-490): P 0.677, 0.973 x payout. Pick'ems PHI 0.53 (coin flip, market favorite) and SAS 0.74.
