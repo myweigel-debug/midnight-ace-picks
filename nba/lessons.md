@@ -7,8 +7,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 |---|---|---|---|---|---|
 | 5 (Nov 16-22) | 6-2 | +$96.17 | -$10.00 | 18-8 (exp 17.9) | -1.45 pts (3 of 15 measurable legs positive) |
 | 6 (Nov 23-29) | 4-1 | +$13.85 | -$6.71 | 12-10 (exp 14.7) | -0.19 pts (4 of 9 legs positive) |
-| **Season** | **16-4** | **+$197.26** | **-$23.96** | **48-29 (exp 52.1)** | **-1.06 pts (10 of 39)** |
-| 7 (Nov 30-Dec 6, in progress) | 6-1 | +$87.24 | -$7.25 | 18-11 (exp 19.5) | -1.17 pts (3 of 15) |
+| **Season** | **17-4** | **+$219.15** | **-$25.31** | **49-30 (exp 53.4)** | **-1.05 pts (10 of 41)** |
+| 7 (Nov 30-Dec 6, in progress) | 7-1 | +$109.13 | -$8.60 | 19-12 (exp 20.8) | -1.13 pts (3 of 17) |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -277,3 +277,26 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **Empirical spread table, rebuilt from this season:** from 325 ESPN closing lines, the margin residual SD is 13.7, and dogs fail their spread by 12+ about 16-17% of the time (14% for dogs of 3 or fewer points). That supports deep dog cushions at about market+2-4 points, the same story as the line history.
 - **Dallas tail accepted, and tracked:** DAL failed its spread by 13+ in 5 of 21 games (24% vs a ~17% base rate, about 1 SE). If DAL +20.5 loses to a blowout, treat Dallas cushions like LAC's: veto until the tail falls back.
 - **Slate:** $50 Hawks +13.5 (-515) / Mavericks +20.5 (-490): P 0.677, 0.973 x payout. Pick'ems PHI 0.53 (coin flip, market favorite) and SAS 0.74.
+
+## 2026-12-05 (Sat, week 7): grading 2026-12-04-nba
+**Record:** parlay 1-0 ($50): Hawks +13.5 ✓ (won outright 107-98) and Mavericks +20.5 ✓ (lost by 7): **+$21.89** against an expected -$1.35. Legs 2-0, both dog cushions (team `cg` 3-5 and 2-3). Pick'ems 1-1 against 1.27 expected: SAS 0.74 ✓ (by 7), PHI 0.53 ✗ (Atlanta by 9, a near coin flip where we took the market favorite; Pinnacle closed ATL at about 48%, so no news was missed).
+**Week 7 to date (6 slates):** parlays 7-1, +$109.13 against an expected -$8.60. Pick'ems 19-12 against 20.8 expected.
+**CLV (12-04):** ATL +13.5 -0.1 (DK moved -515 to -610, but the sharp no-vig barely changed), DAL +20.5 -1.5. Week 7: 3 of 17 positive, average -1.13. Season: 10 of 41 positive, average -1.05. Unchanged story: the cushions win by margin, not by beating the close.
+**Leg-cost tally (season):** team `cg` 3-5 19-2, `cg` 2-3 9-0, `cg` 1-2 1-0, `cg` <1 3-0; props unchanged (6-3). Picked legs 38-5 against a summed fair of 34.86 (43 legs; still short of the 60 needed for the overconfidence test, and running 3.1 legs ahead of our own fair).
+**Underdog/fade scorecard:** still empty.
+**Line history:** +2,539 graded rows from the 12-04 snapshot (no void prop rungs). 79 games graded. Calibration (n / games or player-games / hit / implied):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 2666 / 79 / 62.3 / 65.8 | 4748 / 917 / 61.0 / 65.1 |
+| -250..-399 | 2240 / 79 / 73.6 / 75.8 | 2888 / 882 / 72.3 / 75.7 |
+| -400..-649 | 1882 / 79 / 80.5 / 83.1 | 2226 / 838 / 80.1 / 83.3 |
+| <=-650 | 2031 / 79 / 89.1 / 91.0 | 4620 / 889 / 89.5 / 92.4 |
+
+- **Prop shades re-measured and kept** (all four buckets now -2.3 to -3.2 SE over player-games): x 61.0/65.1, 72.3/75.7, 80.1/83.3, 89.5/92.4.
+- **By family (-150..-700, SE by games):** dog spread rungs 82.3% vs 76.2% (+1.3), favorites' spread rungs 61.0 vs 70.6 (-1.5), game-total Overs 64.8 vs 74.8 (-2.0; shade kept, ratio 64.8/74.8), Unders 74.1 vs 75.0, team-total Overs 66.0 vs 73.3 (-1.5), team-total Unders 72.1 vs 73.5. Props: threes (65.1 vs 71.2) and steals (63.0 vs 70.2) are worst; assists (70.4 vs 69.9) and rebounds+assists (73.4 vs 74.6) are at price. Points (71.4 vs 74.6) and rebounds (68.1 vs 72.1) each sit about -2.2 to -2.5 SE.
+**What shaped the 12-05 slate**
+- **Two games, one parlay, both team legs**, the same structure as 12-04. Both chosen legs sit in the team `cg` 3-5 bucket (19-2 this season), and both are dog cushions, the one family that keeps beating implied (82.3 vs 76.2).
+- **A sharp move against a chosen side.** Pinnacle went from MEM +3.5 to +4.5 (POR -171 to -185) between 15:05 and 16:01 UTC with no injury news. The fair was rebuilt on the new center, and +17.5 still clears, but this is the first time we've used a cushion on a side Pinnacle moved away from during the run. The stake drops to $50 (EV -1.2%). Watch its CLV: if leg CLV on sides the sharp book moved away from at publish is clearly negative over time, require no adverse Pinnacle move for cushions.
+- **Star-out dogs:** Detroit without Cunningham is 4-1 SU and 4-1 ATS with big covers. The line already prices his absence (BOS -5 at DET). The ratings model, which can't separate Cade games, leans DET by 0.4. The cushion relies on the empirical dog table, not on the model.
+- **Rotation check beat a stale search hit:** a web result said Memphis had ruled out Coward, Wells and Spencer against Portland. The box scores showed all three in Memphis's last three games, and they are absent from the official report, so the result was from an older season. Always verify web injury claims against the official report and recent box scores.

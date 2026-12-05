@@ -1,6 +1,69 @@
 {
   "slates": [
     {
+      "id": "2026-12-05-nba",
+      "sport": "nba",
+      "label": "NBA picks: Sat Dec 5",
+      "made": "2026-12-05T16:01:35Z",
+      "week": 7,
+      "note": "Two games, so one 2-leg parlay of underdog cushions where DK is about 3 points cheaper than the other books (Grizzlies +17.5, Pistons +19.5); it clears the profit floor at 0.988, staked $50 because EV is just under -1%. Pick'ems: Celtics and Trail Blazers, both market favorites.",
+      "parlays": [
+        {
+          "id": "2026-12-05-nba-1",
+          "stake": 50,
+          "prob": 0.742,
+          "ev": -0.012,
+          "why": "Memphis +17.5 only loses if Portland wins by 18+: fair 85.8% vs DK 86.3% (no-vig market 84.2%, DK 3.2 points cheaper than FD/CZR/HR); this season dogs of 3.5-6.5 points failed their spread by 17+ only 12% of the time, and Memphis has lost by 18+ once in 23 games, while Portland is without Lillard, Sharpe and Yang with Holiday questionable. Detroit +19.5 only loses if Boston wins by 20+ in Detroit: fair 86.5% vs DK 87.0% (market 84.6%, DK 3.0 points cheaper); the Pistons are 4-1 against the spread without Cunningham (covering by 13, 18, 15 and 13) and have lost by 20+ once all season. Different games, so no same-game trim; joint 0.742, 0.988 x payout.",
+          "legs": [
+            {
+              "ev": "c831f17ecf92e2899770e70dd077daad",
+              "home": "Portland Trail Blazers",
+              "away": "Memphis Grizzlies",
+              "t": "2026-12-06T03:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Memphis Grizzlies",
+              "p": 17.5,
+              "o": -630,
+              "fair": 0.858,
+              "cg": 3.2
+            },
+            {
+              "ev": "660e53501179ad96e6e960f9b259529e",
+              "home": "Detroit Pistons",
+              "away": "Boston Celtics",
+              "t": "2026-12-06T00:40:00Z",
+              "mk": "alternate_spreads",
+              "n": "Detroit Pistons",
+              "p": 19.5,
+              "o": -670,
+              "fair": 0.865,
+              "cg": 3.0
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "660e53501179ad96e6e960f9b259529e",
+          "home": "Detroit Pistons",
+          "away": "Boston Celtics",
+          "t": "2026-12-06T00:40:00Z",
+          "w": "Boston Celtics",
+          "conf": 0.64,
+          "why": "Pinnacle no-vig 65% with Cunningham and Duren out for Detroit; the ratings model leans DET by 0.4, but the Cade-less adjustment is already in the line."
+        },
+        {
+          "ev": "c831f17ecf92e2899770e70dd077daad",
+          "home": "Portland Trail Blazers",
+          "away": "Memphis Grizzlies",
+          "t": "2026-12-06T03:10:00Z",
+          "w": "Portland Trail Blazers",
+          "conf": 0.62,
+          "why": "Pinnacle no-vig 63% (moved from 61% this morning); ratings model POR by 1.8; Memphis without Grant, Pippen and Boozer, Portland without Lillard with Holiday questionable."
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-nba",
       "sport": "nba",
       "label": "NBA picks: Fri Dec 4",
