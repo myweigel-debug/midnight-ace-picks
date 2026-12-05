@@ -342,3 +342,4 @@
 - Bets: none. Credits remaining: 4,988,361.
 - 2026-12-05 13:40 UTC: no new events (saved odds/track/2026-12-05/1341Z.json.gz, 14 games; credits 4,987,824. Overnight ESPN Outs were OL/defense/special teams only: A. Jackson, D. Moore, Zavala, L. Taylor, Kaho, J. Jones (PHI CB), Pinion. Purdy is still Questionable.)
 - 2026-12-05 15:40 UTC: no new events (line tracking skipped, newest snapshot 1341Z is ~2h old. Since 13:40Z, ESPN has only Deshaun Watson's IR timeline (out through 2027; injury already logged, Sanders already the starter) and the Jessie Bates extension. Purdy is still Questionable.)
+- 2026-12-05 17:40 UTC: no new events (saved odds/track/2026-12-05/1740Z.json.gz, 14 games; credits 4,987,209. Since 15:40Z ESPN has only Tory Horton (SEA WR, Active, bigger role) and Marvin Harrison Jr. (HOU, Questionable, expected to play). No Saturday rulings found. Purdy is still Questionable.)
