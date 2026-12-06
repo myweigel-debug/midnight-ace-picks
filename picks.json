@@ -1,6 +1,395 @@
 {
  "slates": [
   {
+   "id": "2026-12-01-sun",
+   "label": "Sunday picks",
+   "made": "2026-12-06T13:06:43Z",
+   "week": 13,
+   "note": "Week 13 Sunday: four 2-leg all-team parlays at $50 (GB team total Under 31.5 in three of them, PIT +9.5/+10.5 in two, WAS +3.5 in two, and the WAS@TEN Under 48.5 in thunderstorms). Honest pricing again leaves nothing above break-even (best leg -0.1% EV), so this is the 4-parlay minimum; one of the four falls short of the 0.58 hit-chance target (0.55). No props cleared the floor (4b variety unmet), and all three bonus parlays are omitted: the best 5-leg prop/team build is -10% EV (guard -6%) and the best 5-favorite moneyline build is about -24% (guard -10%).",
+   "parlays": [
+    {
+     "id": "2026-12-01-sun-1",
+     "stake": 50,
+     "prob": 0.6077,
+     "ev": -0.0227,
+     "why": "P(hit) 0.608, payout 1.61x, P x payout 0.977 (EV -2.3%); backtest leg cost about 2-3% each, so about -5% before our edge. GB TT U31.5 -330 (fair 77% vs 76% no-vig; DK +3.6 pts cheaper than FD/MGM/HR, other books moved 0.765→0.81 toward the Under; Pinnacle GB TT 26.5, GB 32+ in 1/11 games, dome) + PIT +10.5 -427 (fair 79% vs 78%; whole market moved toward PIT since Monday, DK +1.7 pts cheap; rain and 30 mph gusts compress margins; HOU without Boutte and Remigio). $50: clears the 0.97 floor but EV is below -1%.",
+     "legs": [
+      {
+       "ev": "1ccb61b811b7aae4270df22a67e6459f",
+       "home": "New Orleans Saints",
+       "away": "Green Bay Packers",
+       "t": "2026-12-06T18:00:00Z",
+       "mk": "alternate_team_totals",
+       "n": "Under",
+       "d": "Green Bay Packers",
+       "p": 31.5,
+       "o": -330,
+       "fair": 0.7668,
+       "cg": 3.6
+      },
+      {
+       "ev": "26bf8e165d2d273ed0772a355f07ab16",
+       "home": "Pittsburgh Steelers",
+       "away": "Houston Texans",
+       "t": "2026-12-07T01:20:00Z",
+       "mk": "alternate_spreads",
+       "n": "Pittsburgh Steelers",
+       "p": 10.5,
+       "o": -427,
+       "fair": 0.7925,
+       "cg": 1.7
+      }
+     ]
+    },
+    {
+     "id": "2026-12-01-sun-2",
+     "stake": 50,
+     "prob": 0.5487,
+     "ev": -0.0172,
+     "why": "P(hit) 0.549, payout 1.79x, P x payout 0.983 (EV -1.7%); backtest leg cost about 2-3% each, so about -5% before our edge. GB TT U31.5 -330 (fair 77% vs 76% no-vig; DK +3.6 pts cheaper than FD/MGM/HR, other books moved 0.765→0.81 toward the Under; Pinnacle GB TT 26.5, GB 32+ in 1/11 games, dome) + WAS@TEN U48.5 -267 (fair 72% vs Pinnacle 70%; showers and thunderstorms early (87% at kickoff, easing to about 40% late), gusts near 28 mph; the market moved from -107 to -267 on this rung, 7 pts above the 41.5 total). $50: clears the 0.97 floor but EV is below -1%.",
+     "legs": [
+      {
+       "ev": "1ccb61b811b7aae4270df22a67e6459f",
+       "home": "New Orleans Saints",
+       "away": "Green Bay Packers",
+       "t": "2026-12-06T18:00:00Z",
+       "mk": "alternate_team_totals",
+       "n": "Under",
+       "d": "Green Bay Packers",
+       "p": 31.5,
+       "o": -330,
+       "fair": 0.7668,
+       "cg": 3.6
+      },
+      {
+       "ev": "ae3429e95ee704c7fd001cade20072d0",
+       "home": "Tennessee Titans",
+       "away": "Washington Commanders",
+       "t": "2026-12-06T18:00:00Z",
+       "mk": "alternate_totals",
+       "n": "Under",
+       "p": 48.5,
+       "o": -267,
+       "fair": 0.7156,
+       "cg": 0.0
+      }
+     ]
+    },
+    {
+     "id": "2026-12-01-sun-3",
+     "stake": 50,
+     "prob": 0.6007,
+     "ev": -0.0176,
+     "why": "P(hit) 0.601, payout 1.64x, P x payout 0.982 (EV -1.8%); backtest leg cost about 2-3% each, so about -5% before our edge. GB TT U31.5 -330 (fair 77% vs 76% no-vig; DK +3.6 pts cheaper than FD/MGM/HR, other books moved 0.765→0.81 toward the Under; Pinnacle GB TT 26.5, GB 32+ in 1/11 games, dome) + WAS +3.5 -392 (fair 78% vs Pinnacle 77%; storm conditions shrink margins, so a 3.5-pt favorite rarely loses by 4+; history at -3.5/41.5 74%; caution: the spread fell from about WAS -5.5 to -3.5 this week). $50: clears the 0.97 floor but EV is below -1%.",
+     "legs": [
+      {
+       "ev": "1ccb61b811b7aae4270df22a67e6459f",
+       "home": "New Orleans Saints",
+       "away": "Green Bay Packers",
+       "t": "2026-12-06T18:00:00Z",
+       "mk": "alternate_team_totals",
+       "n": "Under",
+       "d": "Green Bay Packers",
+       "p": 31.5,
+       "o": -330,
+       "fair": 0.7668,
+       "cg": 3.6
+      },
+      {
+       "ev": "ae3429e95ee704c7fd001cade20072d0",
+       "home": "Tennessee Titans",
+       "away": "Washington Commanders",
+       "t": "2026-12-06T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Washington Commanders",
+       "p": 3.5,
+       "o": -392,
+       "fair": 0.7834,
+       "cg": -0.1
+      }
+     ]
+    },
+    {
+     "id": "2026-12-01-sun-4",
+     "stake": 50,
+     "prob": 0.5997,
+     "ev": -0.0285,
+     "why": "P(hit) 0.600, payout 1.62x, P x payout 0.971 (EV -2.9%); backtest leg cost about 2-3% each, so about -5% before our edge. PIT +9.5 -344 (fair 77% vs 75%; whole market moved toward PIT since Monday, DK +2.5 pts cheap; rain and 30 mph gusts compress margins; HOU without Boutte and Remigio) + WAS +3.5 -392 (fair 78% vs Pinnacle 77%; storm conditions shrink margins, so a 3.5-pt favorite rarely loses by 4+; history at -3.5/41.5 74%; caution: the spread fell from about WAS -5.5 to -3.5 this week). $50: clears the 0.97 floor but EV is below -1%.",
+     "legs": [
+      {
+       "ev": "26bf8e165d2d273ed0772a355f07ab16",
+       "home": "Pittsburgh Steelers",
+       "away": "Houston Texans",
+       "t": "2026-12-07T01:20:00Z",
+       "mk": "alternate_spreads",
+       "n": "Pittsburgh Steelers",
+       "p": 9.5,
+       "o": -344,
+       "fair": 0.7655,
+       "cg": 2.5
+      },
+      {
+       "ev": "ae3429e95ee704c7fd001cade20072d0",
+       "home": "Tennessee Titans",
+       "away": "Washington Commanders",
+       "t": "2026-12-06T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Washington Commanders",
+       "p": 3.5,
+       "o": -392,
+       "fair": 0.7834,
+       "cg": -0.1
+      }
+     ]
+    }
+   ],
+   "pickem": [
+    {
+     "ev": "c94419ba8fb818fc36a5b21b526aab75",
+     "home": "Atlanta Falcons",
+     "away": "Detroit Lions",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Detroit Lions",
+     "conf": 0.72,
+     "why": "Pinnacle no-vig 72% for DET; Penix (back) is expected to start per 12:37Z reports, already reflected in the line."
+    },
+    {
+     "ev": "0236f9aa68d65ea03bd1ca025b749c20",
+     "home": "Chicago Bears",
+     "away": "Jacksonville Jaguars",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Chicago Bears",
+     "conf": 0.6,
+     "why": "Pinnacle no-vig 61% for CHI; power-rating shade -0.7 pts; JAX is missing Tuten, P. Washington and Strange in heavy rain."
+    },
+    {
+     "ev": "b447fab53534af892f98a74eae26c1c6",
+     "home": "Cleveland Browns",
+     "away": "Cincinnati Bengals",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Cincinnati Bengals",
+     "conf": 0.73,
+     "why": "Pinnacle no-vig 75% for CIN; trimmed to 73% because Burrow (ankle, limited) in 15-20 mph wind and rain at CLE."
+    },
+    {
+     "ev": "1ccb61b811b7aae4270df22a67e6459f",
+     "home": "New Orleans Saints",
+     "away": "Green Bay Packers",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Green Bay Packers",
+     "conf": 0.71,
+     "why": "Pinnacle no-vig 71% for GB; NO starts Rattler (Shough out)."
+    },
+    {
+     "ev": "f8a92363386bd337975650879086cca6",
+     "home": "Tampa Bay Buccaneers",
+     "away": "Los Angeles Chargers",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Tampa Bay Buccaneers",
+     "conf": 0.71,
+     "why": "Pinnacle no-vig 71% for TB; Herbert returns for LAC, already priced."
+    },
+    {
+     "ev": "a5495c3360b3bb13da76ba23a675c9ef",
+     "home": "New York Giants",
+     "away": "San Francisco 49ers",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "San Francisco 49ers",
+     "conf": 0.75,
+     "why": "Pinnacle no-vig 75% for SF; power-rating shade +0.6 pts; Purdy arrived Saturday and starts; Samuel is out."
+    },
+    {
+     "ev": "ae3429e95ee704c7fd001cade20072d0",
+     "home": "Tennessee Titans",
+     "away": "Washington Commanders",
+     "t": "2026-12-06T18:00:00Z",
+     "w": "Washington Commanders",
+     "conf": 0.65,
+     "why": "Pinnacle no-vig 64% for WAS; trimmed to 65% because thunderstorms and ~30 mph gusts in Nashville favor the home dog slightly."
+    },
+    {
+     "ev": "f4897f48a5351881280f7598bd826408",
+     "home": "Arizona Cardinals",
+     "away": "Philadelphia Eagles",
+     "t": "2026-12-06T21:05:00Z",
+     "w": "Philadelphia Eagles",
+     "conf": 0.65,
+     "why": "Pinnacle no-vig 65% for PHI; ARI starts Slovis (Beck out)."
+    },
+    {
+     "ev": "9a55467e1cd6310ae2af20d8154612e1",
+     "home": "Denver Broncos",
+     "away": "Miami Dolphins",
+     "t": "2026-12-06T21:05:00Z",
+     "w": "Denver Broncos",
+     "conf": 0.9,
+     "why": "Pinnacle no-vig 90% for DEN; MIA starts McCord and is missing A. Jackson and J. Wayne."
+    },
+    {
+     "ev": "4116dbff75ab7957b69c2152f204b74d",
+     "home": "New England Patriots",
+     "away": "Buffalo Bills",
+     "t": "2026-12-06T21:25:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.77,
+     "why": "Pinnacle no-vig 77% for BUF; NE starts DeVito with Maye out."
+    },
+    {
+     "ev": "c186c605febd6370b292469c9151cfb3",
+     "home": "Minnesota Vikings",
+     "away": "Carolina Panthers",
+     "t": "2026-12-06T21:25:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.71,
+     "why": "Pinnacle no-vig 73% for MIN; power-rating shade -1.3 pts; MIN is without Cashman and I. Rodgers."
+    },
+    {
+     "ev": "26bf8e165d2d273ed0772a355f07ab16",
+     "home": "Pittsburgh Steelers",
+     "away": "Houston Texans",
+     "t": "2026-12-07T01:20:00Z",
+     "w": "Houston Texans",
+     "conf": 0.54,
+     "why": "Near coin flip: Pinnacle no-vig 56% for HOU; the near-coin-flip rule keeps the market favorite; trimmed to 54% because rain and 30 mph gusts at PIT trim the road favorite whose edge is its QB."
+    },
+    {
+     "ev": "0db4646c964ecdff19957373fe707546",
+     "home": "Seattle Seahawks",
+     "away": "Dallas Cowboys",
+     "t": "2026-12-08T01:15:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.73,
+     "why": "Pinnacle no-vig 73% for SEA; DAL is without Ferguson and Turpin; SEA lost J. Price (Charbonnet starts)."
+    },
+    {
+     "ev": "01548e41e7ba5318bb25c9bc2a32f73d",
+     "home": "New England Patriots",
+     "away": "Minnesota Vikings",
+     "t": "2026-12-11T01:15:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.7,
+     "why": "DK no-vig 70% for MIN."
+    },
+    {
+     "ev": "f7fba6b1804e02292ee0ce4738484258",
+     "home": "Cleveland Browns",
+     "away": "Atlanta Falcons",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Cleveland Browns",
+     "conf": 0.52,
+     "why": "Near coin flip: DK no-vig 52% for CLE; the near-coin-flip rule keeps the market favorite."
+    },
+    {
+     "ev": "bec99e2f2b4c80e345731d69ee38d831",
+     "home": "Baltimore Ravens",
+     "away": "Tampa Bay Buccaneers",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Baltimore Ravens",
+     "conf": 0.53,
+     "why": "Near coin flip: DK no-vig 54% for BAL; the near-coin-flip rule keeps the market favorite; power-rating shade -1.5 pts."
+    },
+    {
+     "ev": "dcc7b377d3b3ec990304612bbef47d3d",
+     "home": "Carolina Panthers",
+     "away": "New Orleans Saints",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Carolina Panthers",
+     "conf": 0.72,
+     "why": "DK no-vig 72% for CAR."
+    },
+    {
+     "ev": "2c6added7199a59f1e9dae8492c29da4",
+     "home": "Miami Dolphins",
+     "away": "Chicago Bears",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Chicago Bears",
+     "conf": 0.89,
+     "why": "DK no-vig 89% for CHI."
+    },
+    {
+     "ev": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
+     "home": "Cincinnati Bengals",
+     "away": "Kansas City Chiefs",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Kansas City Chiefs",
+     "conf": 0.51,
+     "why": "Near coin flip: DK no-vig 50% for KC; the near-coin-flip rule keeps the market favorite; power-rating shade +0.7 pts."
+    },
+    {
+     "ev": "5185ace33aebc87d39074147940f2fa5",
+     "home": "New York Jets",
+     "away": "Denver Broncos",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Denver Broncos",
+     "conf": 0.6,
+     "why": "DK no-vig 61% for DEN; power-rating shade -1.2 pts."
+    },
+    {
+     "ev": "a31f461ccd92e1072f23ccfae281ae9a",
+     "home": "Detroit Lions",
+     "away": "Tennessee Titans",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Detroit Lions",
+     "conf": 0.87,
+     "why": "DK no-vig 86% for DET; power-rating shade +1.0 pts."
+    },
+    {
+     "ev": "5dc9cb8fba610d682dc670ae4e7d59f3",
+     "home": "Washington Commanders",
+     "away": "Houston Texans",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Houston Texans",
+     "conf": 0.54,
+     "why": "Near coin flip: DK no-vig 56% for HOU; the near-coin-flip rule keeps the market favorite; power-rating shade -1.5 pts."
+    },
+    {
+     "ev": "45203f985f8d1567ad19b0617dd267f8",
+     "home": "Philadelphia Eagles",
+     "away": "Indianapolis Colts",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Philadelphia Eagles",
+     "conf": 0.63,
+     "why": "DK no-vig 63% for PHI."
+    },
+    {
+     "ev": "484c491dc1dee090d740ba077b7d9709",
+     "home": "Las Vegas Raiders",
+     "away": "Los Angeles Chargers",
+     "t": "2026-12-13T21:05:00Z",
+     "w": "Las Vegas Raiders",
+     "conf": 0.6,
+     "why": "DK no-vig 60% for LV."
+    },
+    {
+     "ev": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+     "home": "Seattle Seahawks",
+     "away": "New York Giants",
+     "t": "2026-12-13T21:25:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.74,
+     "why": "DK no-vig 74% for SEA."
+    },
+    {
+     "ev": "c4877c048defcb80e0ab37c0688f37f6",
+     "home": "Green Bay Packers",
+     "away": "Buffalo Bills",
+     "t": "2026-12-14T01:20:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.59,
+     "why": "Near coin flip: DK no-vig 58% for BUF; the near-coin-flip rule keeps the market favorite; power-rating shade +1.4 pts."
+    },
+    {
+     "ev": "690e2ee2ed5f0875f7cbaecdc51373f5",
+     "home": "Jacksonville Jaguars",
+     "away": "Pittsburgh Steelers",
+     "t": "2026-12-15T01:15:00Z",
+     "w": "Jacksonville Jaguars",
+     "conf": 0.73,
+     "why": "DK no-vig 73% for JAX."
+    }
+   ]
+  },
+  {
    "id": "2026-12-01-thu",
    "label": "Thursday picks",
    "made": "2026-12-03T18:59:00Z",

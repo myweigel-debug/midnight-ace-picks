@@ -351,3 +351,26 @@ These are the slates the owner's notes call "Week 9". ESPN numbers the Oct 29 - 
 3. **The market moving away is a warning even when DK lags:** Texans +8.5 has the other books 0.887 → 0.862 since Monday with no single headline (Hunter doubtful, HOU skill players limited), and DK looks "cheap" (cg +2.3) only because it hasn't followed. It is kept at $50 and flagged. Track whether DK-lag legs like this close against us.
 4. **Thin-baseline props are not edges:** the only positive-EV props (Rudolph, Stroud and Williams completions; Lawrence yards) rest on 1-2 books with 6-17 pt gaps and sit in rain games. Require at least 3 books before treating a prop gap as real.
 5. **The board was thin for the fourth straight early-week slate:** the best pair was 0.960. This is the 2-parlay minimum at $50, with no props and no 3-leg parlay. The Tue/Thu tally continues in the next full review.
+
+## 2026-12-06 review (Sunday run, ESPN Week 13)
+**Week 13 so far:** only KC@LAR (Thu) is final: **Chiefs 17, Rams 10** (Mahomes 315 yds, 0 TD, 2 INT; Stafford 14/22 for 126 yds and 3 sacks; Corum 19-107).
+- **Legs: 2-0, both team legs.** Rams +8.5 (thu-2) won (lost by 7). KC team total Under 31.5 (tue-2) won (17). No parlay is settled yet: thu-2 still needs the 49ers ML today, and tue-2 needs Cowboys +11.5 on Monday.
+- **Pick'ems: 1-0.** KC at 0.52 (the newest pick, from Thursday) won. That was a near coin flip, so that row is now **5-4**. **Season 53-19.**
+- **CLV (both legs stamped):** Rams +8.5 **+0.8 pts** (`clp` 0.774 vs publish `mkt` 0.766). KC TT U31.5 **+1.4** (0.849 vs 0.835). Since the publish `mkt` moved to the close's method, team legs read Lions +2.6, Chiefs -0.2, Browns -0.1, then the Thu legs -6.5/-2.8/-2.5 and now +0.8/+1.4. Team-leg CLV is close to flat.
+- **Line history:** history/legs.csv is at 17.7 MB, so per the last review new rows go to **history/legs-2.csv** (same header). It has +2,310 graded rows for KC@LAR from the tue/thu snapshots (949 + 1,361); 453 rows were skipped (258 TD-scorer, 195 longest). In the deduped rows, every bucket hit below both implied and `mkt`: prop Overs 61/65/64/80% vs `mkt` 67/73/79/87%, team legs 56/65/76/85% vs 64/72/79/88%. That's one 27-point game, so there is no shading change. The -4 pt prop Over haircut stays.
+- **Moneyline-parlay scorecard:** no entry. The ML bonus was omitted again (see below). The running tally is unchanged (shaded/fade ML picks 1-2).
+- **News bets:** none placed this week. The tracker logged 17 events from Dec 4 to Dec 6 01:40Z, and none reached its 5-pt (props) / 3-pt (team) threshold.
+
+**Lessons applied this run**
+1. **A history window must not loosen the total when it widens for a rare spread.** For a 17-point spread (MIA@DEN), the widened window had pulled in totals up to about 44, so it showed 0.89 for Over 29.5 against a 0.76 market. Measured on a total-only window, the true figure is 0.68. Fix: when the sample is thin, only the spread window widens. Alt totals now use a total-only window (±1.5). Without the fix, MIA@DEN Over 29.5 and PHI TT Over 15.5 would have made the slate on a fake +1.5 shade.
+2. **The sensitivity sweep can veto a leg.** CAR +14.5 cleared the floor only through a +1.3 pt power shade. History at -7/44.5 sat 3-8 pts below the market in all 12 windows (0.65-0.70 vs 0.737), so it was replaced.
+3. **Whole-market weather moves are the best signals on a thin board.**
+   - The JAX@CHI and WAS@TEN Unders at 48.5-49.5 moved from about -110 to -265 at every book as the rain and wind forecasts firmed.
+   - The WAS@TEN Under made the slate. JAX@CHI U49.5 shortened again to -295 at the 13:05Z re-poll, which took it below the floor, so it was dropped.
+   - Re-poll before pushing: one late DK move flipped which legs pair above 0.97.
+4. **Concentration (disclosed):** GB TT Under 31.5 sits in 3 of the 4 parlays, and PIT +9.5/+10.5 and WAS +3.5 in 2 each; WAS@TEN appears in 3 parlays. GB and PIT were the only legs within about 1.5% of break-even, and every pair without GB or PIT falls under 0.97. One GB 32+ outing would sink three parlays. Grade whether this cost us.
+5. **Open Tue/Thu legs:** I took no same-direction side on HOU, JAX, SF, ARI, DET or DAL (all open from Tue/Thu). PIT +9.5/+10.5 against the open HOU +8.5 is a middle, not a double: all of them win unless either team wins by 9-11+.
+6. **The bonus parlays were omitted for the second straight Sunday.**
+   - The best 5-leg prop/team build was -10.4% EV against the -6% guard. Props at honest prices (with the -4 pt haircut) run -3% to -7% EV each.
+   - The best 5-favorite moneyline build was about -24% against the -10% guard. DK favorite MLs run 1-5 pts worse than Pinnacle, and the situational model found no factor that beats the close out of sample.
+   - **Flag for the owner:** as written, these guards will block the bonuses almost every week. Either loosen the guards or accept the skip.
