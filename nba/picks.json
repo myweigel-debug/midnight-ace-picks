@@ -1,6 +1,53 @@
 {
   "slates": [
     {
+      "id": "2026-12-07-nba",
+      "sport": "nba",
+      "label": "NBA picks: Mon Dec 7",
+      "made": "2026-12-07T16:17:44Z",
+      "week": 8,
+      "note": "Four games, but no parlay cleared the profit floor at any of four fresh odds pulls (15:06-16:17 UTC). The best pair, Hornets +17.5 / Pelicans +17.5, came to 0.966 x payout against the 0.97 floor. Same call as 12-03: pick'ems only, all market favorites. Pacers and Warriors are coin flips.",
+      "parlays": [],
+      "pickem": [
+        {
+          "ev": "940d19d7badf9ce2d7ed05d9a8554024",
+          "home": "Indiana Pacers",
+          "away": "Miami Heat",
+          "t": "2026-12-08T00:10:00Z",
+          "w": "Indiana Pacers",
+          "conf": 0.54,
+          "why": "Coin flip at 54% Pinnacle no-vig, so we take the home market favorite. Ratings lean Miami by 1.8 and Giannis is questionable (toe), but a model lean alone doesn't flip a coin flip."
+        },
+        {
+          "ev": "59ebce97464775b69a51777d9647b2e8",
+          "home": "Toronto Raptors",
+          "away": "Charlotte Hornets",
+          "t": "2026-12-08T00:40:00Z",
+          "w": "Toronto Raptors",
+          "conf": 0.68,
+          "why": "Pinnacle no-vig 68% (TOR -6). Ratings have Toronto by 5.7 at home, and Charlotte is without Knueppel with Coby White questionable."
+        },
+        {
+          "ev": "47d21aa0e127c074ea66dd811163731b",
+          "home": "Chicago Bulls",
+          "away": "Brooklyn Nets",
+          "t": "2026-12-08T01:10:00Z",
+          "w": "Chicago Bulls",
+          "conf": 0.59,
+          "why": "Pinnacle no-vig 59% (CHI -3). Ratings have Chicago by 3.4 at home, and Brooklyn is without Traore and Wagner."
+        },
+        {
+          "ev": "a7a7abf6dcc5b365e26e34e4205f08db",
+          "home": "New Orleans Pelicans",
+          "away": "Golden State Warriors",
+          "t": "2026-12-08T01:10:00Z",
+          "w": "Golden State Warriors",
+          "conf": 0.58,
+          "why": "Near coin flip at 58% no-vig, so we take the market favorite. Ratings have Golden State by 2.2 even with Curry questionable and Butler and Porzingis out."
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-nba",
       "sport": "nba",
       "label": "NBA picks: Sun Dec 6",

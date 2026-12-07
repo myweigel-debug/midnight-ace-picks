@@ -7,8 +7,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 |---|---|---|---|---|---|
 | 5 (Nov 16-22) | 6-2 | +$96.17 | -$10.00 | 18-8 (exp 17.9) | -1.45 pts (3 of 15 measurable legs positive) |
 | 6 (Nov 23-29) | 4-1 | +$13.85 | -$6.71 | 12-10 (exp 14.7) | -0.19 pts (4 of 9 legs positive) |
-| **Season** | **17-4** | **+$219.15** | **-$25.31** | **49-30 (exp 53.4)** | **-1.05 pts (10 of 41)** |
-| 7 (Nov 30-Dec 6, in progress) | 7-1 | +$109.13 | -$8.60 | 19-12 (exp 20.8) | -1.13 pts (3 of 17) |
+| 7 (Nov 30-Dec 6) | 10-1 | +$176.18 | -$11.90 | 24-16 (exp 26.8) | -1.16 pts (3 of 22 legs positive) |
+| **Season** | **20-4** | **+$286.20** | **-$28.61** | **54-34 (exp 59.4)** | **-1.07 pts (10 of 46)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -325,3 +325,31 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **OKC cushion veto (new team tail):** OKC has failed its spread in 9 of its last 10 games, 5 by 10+, so its +11.5..+15.5 cushions were left out even with DK 2.5-2.7 points cheap. Lift the veto when OKC's last-10 ATS failure rate falls back toward 50%.
 - **No prop again:** every qualifying prop costs about 3% (Garland, Doncic, Kuzma, Jokic combos with `cg` +3.7..+4.6), and none fits under the floor next to a team leg. That's four slates in a row with no player leg, and the weekly 4b "all three groups" aim is not being met. Raise it in tomorrow's weekly review: either accept that 4b yields to leg cost, or ask the owner whether one $50 prop parlay a day is wanted for variety.
 - **Slate:** $50 Under 247.5 (MIL@UTA) / Under 241.5 (LAL@OKC) (P 0.697, 0.973) and $50 Under 247.5 / Phoenix +17.5 (P 0.602, 0.972). Pick'ems are all market favorites.
+
+## 2026-12-07 (Mon, week 8): week 7 review and grading 2026-12-06-nba
+**12-06 record:** parlays 2-0. #1 ($50): Bucks-Jazz Under 247.5 ✓ (245) and Lakers-Thunder Under 241.5 ✓ (230): +$19.81. #2 ($50): Bucks-Jazz Under 247.5 ✓ and Phoenix +17.5 ✓ (lost by 11): +$30.66. Day **+$50.47** against an expected -$2.75. Legs 3-0 (distinct), all team legs. The shared leg cleared by only 2.5 points. Pick'ems 4-3 against 4.79 expected. Hits: HOU 0.78, UTA 0.58 (by 27), MIN 0.76 (by 1), DEN 0.87. Misses: CLE 0.50 (Orlando by 13), OKC 0.51 (Lakers by 4), both coin flips, and NYK 0.79 (Washington by 3 with Anunoby out; Ayton was also out, so it was variance). All seven were market favorites.
+**CLV (12-06):** MIL-UTA Under 247.5 -1.45, LAL-OKC Under 241.5 -0.61, PHX +17.5 -0.84 (0 of 3 positive).
+**Line history:** +8,082 graded rows from the 12-06 snapshot (175 prop rungs void for DNPs, 0 team rungs ungradable). The grader was re-checked by regrading the 12-05 snapshot: all 2,334 rows matched the stored results, stats and closing prices exactly. 88 games are now graded. legs.csv is 16.9 MB, so `legs-2.csv` starts once it passes 20 MB.
+
+### Week 7 review (Nov 30-Dec 6; full report in nba/reports/2026-12-07-week.md)
+- **Parlays 10-1, +$176.18 against an expected -$11.90.** Legs 21-1 (distinct) against a summed fair of 18.38: team 19-0 (84.4% average implied), props 2-1 (Doncic guard ✓, Davis wing ✓, Carter big ✗). All three player groups appeared, but only in the first three slates. Luck, not skill: expected profit was negative every day.
+- **Stake tiers:** $100 2-0 (+$56.29), $50 8-1 (+$119.89). Season: $100 3-0, $50 17-4. No $150/$200 yet (no parlay has reached EV >= +2%).
+- **Rest:** 6 legs in games with a back-to-back team, 6-0.
+- **Pick'ems 24-16 against 26.81 expected.** Coin flips 7-5 this week (season 10-15 against 13.5 expected, 25 picks; the check comes at 30). 0.65+ picks are 37-13 on the season against 37.9 expected: calibrated.
+- **CLV:** week -1.16 (3 of 22 positive): cushions -0.58 (16 legs), Unders -1.03, team-total Over -2.95, props -3.79. Season -1.07 (10 of 46).
+- **Three-week CLV rule triggered:** props (-4.6, -0.8, -3.8) and dog cushions (-0.9, -0.2, -0.6) have closed against us three weeks running. Props are already at the minimum. Cushions are 33-2 on the season and the line history has dog spread rungs at 81.6% against 76.1% implied, so they stay, but tighter (change 1 below).
+- **Leg-cost tally (season):** team `cg` 3-5 22-2, 2-3 11-0, 1-2 1-0, <1 3-0; props 6-3. Team legs 37-2 (94.9%) against 84.5% implied; props 66.7% against 79.3%. That's week 3 of the 4-week props test: props trail by far more.
+- **Calibration (88 games):** prop shades re-measured and kept: x 61.8/65.3 (-150..-249), 72.7/75.8, 80.5/83.4 and 89.7/92.5 (-2.3 to -3.3 SE by player-games). Team buckets still under 2 SE by games, so no shade. Game-total Over shade kept (66.2/74.7; deep 79.9/89.6; -1.8 SE, with the revisit at 100 games). 1H/Q1 moneylines 56.0% vs 69.1% over 59 games: the lean stays, and it becomes a rule at 60 games if it still holds 2 SE.
+- **Picked legs:** 43-5 against a summed fair of 38.98 (48 legs).
+
+**What changes in week 8**
+1. Dog cushions need `cg` >= +2.0 and no Pinnacle move against their side during the run.
+2. Props stay at the 4b minimum: assists, R+A or P+R floors on stable starters with `cg` >= +2. No points rungs on centers, no threes ladders.
+3. Same-leg reuse stays a last resort at $50 (the 12-06 shared Under came within 2.5 points of a 0-2 day).
+4. Variety yields to the floor. The owner can ask in nba/notes.md for a daily $50 prop parlay at about -3% EV.
+
+**What shaped the 12-07 slate: pick'ems only**
+- **Four games, a stable board, nothing clears.** Over four fresh pulls (15:06-16:17 UTC) the best pair was Hornets +17.5 / Pelicans +17.5 at 0.966 x payout (best 3-leg 0.942). Hornets +17.5 (`cg` +3.0, EV -1.1%) was the only leg better than -2.2%. Same call as 12-03: the floor beats the slate minimum. That makes two of the last six slates parlay-free.
+- **First stable board of the season:** DK's `cg` gaps barely moved in 71 minutes. The one change went against us: Pacers +13.5 went from `cg` +2.3 to +1.2 after the first pull.
+- **Questionable stars shaped the vetoes:** Giannis (MIA), Coby White (CHA), Barrett (TOR) and Curry (GSW) were all questionable, which took four of eight teams out of the prop pool. Brooklyn cushions were vetoed on team tail (failed by 12+ in 6 of 21 games).
+- **Pick'ems:** IND 0.54 and GSW 0.58 are coin flips taken with the market favorite. TOR 0.68 and CHI 0.59.
