@@ -369,3 +369,14 @@
 - 2026-12-07 13:40 UTC: no new events (saved odds/track/2026-12-07/1340Z.json.gz, 15 games; credits 4,982,029). Since 01:40Z, ESPN shows only box-score notes and in-game injuries from finished games: Dowdle (PIT RB, concussion, Questionable, not ruled out for next week) and Ersery (HOU OT). DAL@SEA (Dec 8 01:15Z) has no new Out/IR rulings. Bets: none.)
 - 2026-12-07 15:40 UTC: no new events (tracking skipped, since the 1340Z snapshot is ~2h old). Since 13:40Z, ESPN injuries show Daniels (WSH, Questionable, ankle, Week 14), Tucker (TB, Active) and Emanuel Wilson (SEA RB2 note, Active). The Wilson note follows Jadarian Price's IR move, which was already logged 2026-12-05. ESPN news is Week 14 previews. Rudolph (PIT) as starter is the status quo. DAL@SEA (Dec 8 01:15Z) has no new Out/IR rulings. Bets: none.
 - 2026-12-07 17:40 UTC: no new events (saved odds/track/2026-12-07/1741Z.json.gz, 15 games; credits 4,981,342). Since 15:40Z, ESPN injuries show only Sunday box-score notes and re-stamped Week 13 game-day inactives (WSH, TEN, TB, SF, PIT, LAR) from finished games. Ethan Evans (LAR P) is not a skill role. ESPN news has the Chargers firing OC Mike McDaniel and J.K. Dobbins signing with JAX (not injury events). DAL@SEA (Dec 8 01:15Z) has no new Out/IR rulings since the Ferguson, Mingo and Price items already logged. Bets: none.
+- 2026-12-07 19:40 UTC: 2 news events, no bets. Tracking was skipped because the 1741Z snapshot is ~2h old. Credits: 4,981,317.
+  - Events: (1) Falcons ruled QB Michael Penix Jr. (shoulder) OUT for Week 14 at CLE (ESPN 17:50Z/18:36Z). Andy Dalton is in line to start, so this is a starting QB change. (2) Penei Sewell (DET OT, knee) is OUT with a possible 6-week return (19:25Z), for TEN@DET.
+  - ATL@CLE (Dec 13 18:00Z), DK vs fair (median of 7-8 de-vigged books; + = DK cheaper):
+    - Moneyline: ATL +180 (35.7% vs 34.0%, -1.8), CLE -216 (68.4% vs 66.0%, -2.3).
+    - Spread: ATL +4.5 -111 (-2.6), CLE -4.5 -108 (-1.9).
+    - Total 36.5: O -116 (-2.8), U -103 (-1.7).
+    - ATL team total 15.5: U +100 (50.0%) vs Pinnacle de-vigged 47.9% (-2.1).
+    - DK already moved with the market (ML 181/-217 at 1741Z, now 180/-216; Pinnacle 177/-204, now 189/-219). No ATL/CLE player props are posted yet.
+  - TEN@DET (Dec 13 18:00Z): every DK board side is -0.6 to -3.4 vs fair.
+  - Not events: Gibbs (Questionable, low-ankle sprain), K. Williams (Questionable), Willis (IR return window), Thornton (IR).
+  - Bets: none, since no line met the 3-point (team market) or 5-point (prop) cheapness threshold.
