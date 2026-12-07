@@ -380,3 +380,9 @@
   - TEN@DET (Dec 13 18:00Z): every DK board side is -0.6 to -3.4 vs fair.
   - Not events: Gibbs (Questionable, low-ankle sprain), K. Williams (Questionable), Willis (IR return window), Thornton (IR).
   - Bets: none, since no line met the 3-point (team market) or 5-point (prop) cheapness threshold.
+- 2026-12-07 21:40 UTC: 2 news events, no bets (saved odds/track/2026-12-07/2140Z.json.gz, 15 games; credits 4,981,196).
+  - Events: (1) Seydou Traore (MIA TE, calf) ruled OUT for CHI@MIA (ESPN 20:33Z). (2) Barion Brown (NO WR, knee) Doubtful and expected to miss time (ESPN 20:37Z), for NO@CAR.
+  - CHI@MIA (Dec 13 18:00Z), DK vs fair (+ = DK cheaper): ML CHI -2000 (-3.6 vs Pinnacle), MIA +1040 (-0.4); spread CHI -16.5 -117 (-2.8), MIA +16.5 -103 (-1.8, median of 3 books); total 43.5 O -102 (-0.9), U -118 (-3.7); MIA team total 12.5 O -130 (-2.9), U +100 (-3.6, Pinnacle). No player props are posted yet.
+  - NO@CAR (Dec 13 18:00Z): ML CAR -258 (-3.4), NO +213 (-0.6); spread CAR -5.5 -116 (-3.7), NO +5.5 -103 (-0.7); total 45.5 O -120 (-4.5), U +100 (0.0); CAR team total 26.5 O -110 (-2.6), U -120 (-4.3). No player props are posted yet.
+  - Not events: Daniels (WSH) MRI clean, Questionable; Higgins (CIN) Out status carried over, coach non-committal (not newly ruled out); Pierce (IND), Bass and Overton (DAL) IR already logged; Skattebo (NYG) Out and Tracy (NYG) IR already logged; Richardson stays IND starter (status quo); Donaldson (NO), Gordon (MIA), Dowdle (PIT), Rousseau, Woolen, Lawrence are Questionable; Moore (MIA LB) IR; DAL practice-squad elevations for tonight. DAL@SEA (Dec 8 01:15Z) has no new Out/IR rulings for skill players.
+  - Bets: none, since no line met the 3-point (team market) or 5-point (prop) cheapness threshold.
