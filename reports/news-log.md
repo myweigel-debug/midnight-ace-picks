@@ -392,3 +392,4 @@
   - LAR@SF (Dec 13 21:25Z), DK vs fair (+ = DK cheaper, fair from Pinnacle de-vigged): ML SF -250 (-0.7), LAR +207 (-3.3); spread SF -5.5 -115 vs PX -6 -114/+101 (about 0 to -2), LAR +5.5 -105 (DK dearer); total 46.5 O -114 / U -106 vs PX 47.5 +103/-120 (O dearer, U about -1.5). Other books are at -6/-6.5 and 46.5, so they have not moved on the news.
   - Not events: LAC fired OC McDaniel (a coach, not a player); Caleb Williams finger (coach unconcerned); Hurts clot update (positive). DAL@SEA is already underway.
   - Bets: none, since no line met the 3-point (team market) threshold.
+- 2026-12-08 13:40 UTC: no new events (saved odds/track/2026-12-08/1340Z.json.gz, 15 games, credits 4,980,367; since 01:40Z only MNF DAL@SEA recap (game over), LAC OC firing and Hurts clot update already logged; Jadarian Price (SEA) season-ending injury was pre-MNF practice news for a game already played; nflverse has no Week 14 reports yet)
