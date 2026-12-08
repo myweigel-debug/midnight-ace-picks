@@ -393,3 +393,4 @@
   - Not events: LAC fired OC McDaniel (a coach, not a player); Caleb Williams finger (coach unconcerned); Hurts clot update (positive). DAL@SEA is already underway.
   - Bets: none, since no line met the 3-point (team market) threshold.
 - 2026-12-08 13:40 UTC: no new events (saved odds/track/2026-12-08/1340Z.json.gz, 15 games, credits 4,980,367; since 01:40Z only MNF DAL@SEA recap (game over), LAC OC firing and Hurts clot update already logged; Jadarian Price (SEA) season-ending injury was pre-MNF practice news for a game already played; nflverse has no Week 14 reports yet)
+- 2026-12-08 15:40 UTC: no new events (tracking skipped, last snapshot 1340Z is under 3.5h old; since 13:40Z ESPN news has only Week 14 odds, power rankings, Nabers sideline outburst (no injury), Cowboys coaching talk; no new Out/Doubtful/IR for skill players; Lamar Jackson IR already logged; nflverse still at Week 13)
