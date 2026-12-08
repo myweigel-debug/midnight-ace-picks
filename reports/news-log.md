@@ -400,3 +400,4 @@
   - Not events: ESPN news since 15:40Z is otherwise fantasy rankings, HOF voting, Cowboys coaching talk (Jones: no change), Nabers outburst (already logged), Richardson feature. No new Out/Doubtful/IR for skill players.
   - Bets: none, since no line met the 3-point (team market) threshold; every DK price is dearer than fair.
 - 2026-12-08 19:40 UTC: no new events (tracking skipped, last snapshot 1740Z is under 3.5h old; since 17:40Z ESPN news has only fantasy rankings, Super Bowl/awards odds, playoff picture, HOF voting, and a follow-up on Van Ginkel (MIN) (already logged); web search turned up no new Out/Doubtful/IR for skill players or QB changes)
+- 2026-12-08 21:40 UTC: no new events (saved odds/track/2026-12-08/2140Z.json.gz, 15 games, credits 4,979,480; since 19:40Z ESPN news has only fantasy rankings, Super Bowl/awards odds, HOF voting, Tomlin/Cowboys talk; web search turned up no new Out/Doubtful/IR for skill players or QB changes)
