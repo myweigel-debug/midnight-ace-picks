@@ -387,3 +387,8 @@
   - Not events: Daniels (WSH) MRI clean, Questionable; Higgins (CIN) Out status carried over, coach non-committal (not newly ruled out); Pierce (IND), Bass and Overton (DAL) IR already logged; Skattebo (NYG) Out and Tracy (NYG) IR already logged; Richardson stays IND starter (status quo); Donaldson (NO), Gordon (MIA), Dowdle (PIT), Rousseau, Woolen, Lawrence are Questionable; Moore (MIA LB) IR; DAL practice-squad elevations for tonight. DAL@SEA (Dec 8 01:15Z) has no new Out/IR rulings for skill players.
   - Bets: none, since no line met the 3-point (team market) or 5-point (prop) cheapness threshold.
 - 2026-12-07 23:40 UTC: no new events (tracking skipped, last snapshot 2140Z is under 3.5h old; since 21:40Z only LAC fired OC McDaniel, Caleb Williams finger (coach unconcerned), Hurts clot update, Dobbins signs with JAX; DAL@SEA inactives not yet released)
+- 2026-12-08 01:40 UTC: 1 event, no bet. Saved tracking snapshot 2026-12-08/0140Z (15 games, credits 4,980,801).
+  - Event: C.J. West (SF DT) will miss 3-4 weeks with an MCL injury (Shanahan, ~00:20Z). He was hurt in-game Dec 6. He is a rotational interior DL, so the market impact is minimal.
+  - LAR@SF (Dec 13 21:25Z), DK vs fair (+ = DK cheaper, fair from Pinnacle de-vigged): ML SF -250 (-0.7), LAR +207 (-3.3); spread SF -5.5 -115 vs PX -6 -114/+101 (about 0 to -2), LAR +5.5 -105 (DK dearer); total 46.5 O -114 / U -106 vs PX 47.5 +103/-120 (O dearer, U about -1.5). Other books are at -6/-6.5 and 46.5, so they have not moved on the news.
+  - Not events: LAC fired OC McDaniel (a coach, not a player); Caleb Williams finger (coach unconcerned); Hurts clot update (positive). DAL@SEA is already underway.
+  - Bets: none, since no line met the 3-point (team market) threshold.
