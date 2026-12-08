@@ -1,6 +1,217 @@
 {
  "slates": [
   {
+   "id": "2026-12-08-tue",
+   "label": "Tuesday picks",
+   "made": "2026-12-08T19:04:54Z",
+   "week": 14,
+   "note": "Week 14 Tuesday: two 2-leg all-team parlays at $50 (Chiefs +10.5 / Jaguars ML, and Browns +3.5 / Packers +11.5). Honest pricing leaves nothing above break-even again (best leg -1.1% EV): parlay 1 clears the profit floor (0.976) at P 0.61, while parlay 2 (P 0.62, 0.962) is the best game-disjoint pair, just under the floor. No props (Tue/Thu props stay cut), and no 3-leg parlay. After Week 13's Sunday GB loss, no leg repeats across parlays.",
+   "parlays": [
+    {
+     "id": "2026-12-08-tue-1",
+     "stake": 50,
+     "prob": 0.6142,
+     "ev": -0.024,
+     "why": "Chiefs +10.5 (-720, fair 86.7% vs 86.5% no-vig across 3 books; DK is 3.9 pts cheaper than the other books, and history at KC -2.5 gives 86-87%): KC only loses this if Cincinnati wins by 11+, and the whole market has moved toward KC since Monday (others' median 0.88 -> 0.91). Jaguars ML (-253, fair 70.9% = Pinnacle no-vig at -275; DK 3.0 pts cheaper than the consensus): home vs a Steelers team on backup Mason Rudolph, priced flat all week. P 0.614 x payout 1.589 = 0.976, which clears the profit floor; the expected leg cost is about 2 team legs x 2-3%.",
+     "legs": [
+      {
+       "ev": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
+       "home": "Cincinnati Bengals",
+       "away": "Kansas City Chiefs",
+       "t": "2026-12-13T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Kansas City Chiefs",
+       "p": 10.5,
+       "o": -720,
+       "fair": 0.8665,
+       "cg": 3.86
+      },
+      {
+       "ev": "690e2ee2ed5f0875f7cbaecdc51373f5",
+       "home": "Jacksonville Jaguars",
+       "away": "Pittsburgh Steelers",
+       "t": "2026-12-15T01:15:00Z",
+       "mk": "h2h",
+       "n": "Jacksonville Jaguars",
+       "o": -253,
+       "fair": 0.7089,
+       "cg": 3.01
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-tue-2",
+     "stake": 50,
+     "prob": 0.617,
+     "ev": -0.0376,
+     "why": "Browns +3.5 (-391, fair 78.0% = Pinnacle no-vig; market moved toward CLE all week, 0.79 -> 0.81): Atlanta starts Andy Dalton with Penix out, in a 36.5 total with light rain likely, so a 4+ point Falcons win is unlikely (history 0.78-0.81). Packers +11.5 (-413, fair 79.1% vs 79.2% no-vig over 7 books; DK is 4.1 pts cheaper than the median): a 2.5-pt home dog at Lambeau only loses this by 12+, in dry 30F weather. This is the best pair sharing no game with parlay 1. P 0.617 x payout 1.560 = 0.962, under the 0.97 floor, published only because Tuesday needs two parlays.",
+     "legs": [
+      {
+       "ev": "f7fba6b1804e02292ee0ce4738484258",
+       "home": "Cleveland Browns",
+       "away": "Atlanta Falcons",
+       "t": "2026-12-13T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Cleveland Browns",
+       "p": 3.5,
+       "o": -391,
+       "fair": 0.7804,
+       "cg": 1.14
+      },
+      {
+       "ev": "c4877c048defcb80e0ab37c0688f37f6",
+       "home": "Green Bay Packers",
+       "away": "Buffalo Bills",
+       "t": "2026-12-14T01:20:00Z",
+       "mk": "alternate_spreads",
+       "n": "Green Bay Packers",
+       "p": 11.5,
+       "o": -413,
+       "fair": 0.7907,
+       "cg": 4.11
+      }
+     ]
+    }
+   ],
+   "pickem": [
+    {
+     "ev": "01548e41e7ba5318bb25c9bc2a32f73d",
+     "home": "New England Patriots",
+     "away": "Minnesota Vikings",
+     "t": "2026-12-11T01:15:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.68,
+     "why": "de-vigged ML 68% (PX) for Vikings; the power model and history agree, with no news the line hasn't absorbed."
+    },
+    {
+     "ev": "f7fba6b1804e02292ee0ce4738484258",
+     "home": "Cleveland Browns",
+     "away": "Atlanta Falcons",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Cleveland Browns",
+     "conf": 0.67,
+     "why": "de-vigged ML 67% (PX) for Browns; the power model and history agree, with no news the line hasn't absorbed. Penix is out and Dalton starts; the line moved with the news."
+    },
+    {
+     "ev": "bec99e2f2b4c80e345731d69ee38d831",
+     "home": "Baltimore Ravens",
+     "away": "Tampa Bay Buccaneers",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Baltimore Ravens",
+     "conf": 0.56,
+     "why": "Near coin flip: de-vigged ML 56% (PX) for Ravens; the market favorite takes it (near-coin-flip rule), with no fresh news to flip it."
+    },
+    {
+     "ev": "dcc7b377d3b3ec990304612bbef47d3d",
+     "home": "Carolina Panthers",
+     "away": "New Orleans Saints",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Carolina Panthers",
+     "conf": 0.69,
+     "why": "de-vigged ML 69% (PX) for Panthers; the power model and history agree, with no news the line hasn't absorbed."
+    },
+    {
+     "ev": "2c6added7199a59f1e9dae8492c29da4",
+     "home": "Miami Dolphins",
+     "away": "Chicago Bears",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Chicago Bears",
+     "conf": 0.92,
+     "why": "de-vigged ML 92% (PX) for Bears; the power model and history agree, with no news the line hasn't absorbed."
+    },
+    {
+     "ev": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
+     "home": "Cincinnati Bengals",
+     "away": "Kansas City Chiefs",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Kansas City Chiefs",
+     "conf": 0.58,
+     "why": "Near coin flip: de-vigged ML 58% (PX) for Chiefs; the market favorite takes it (near-coin-flip rule), with no fresh news to flip it."
+    },
+    {
+     "ev": "5185ace33aebc87d39074147940f2fa5",
+     "home": "New York Jets",
+     "away": "Denver Broncos",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Denver Broncos",
+     "conf": 0.57,
+     "why": "Near coin flip: de-vigged ML 57% (PX) for Broncos; the market favorite takes it (near-coin-flip rule), with no fresh news to flip it."
+    },
+    {
+     "ev": "a31f461ccd92e1072f23ccfae281ae9a",
+     "home": "Detroit Lions",
+     "away": "Tennessee Titans",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Detroit Lions",
+     "conf": 0.78,
+     "why": "de-vigged ML 78% (PX) for Lions; the power model and history agree, with no news the line hasn't absorbed."
+    },
+    {
+     "ev": "5dc9cb8fba610d682dc670ae4e7d59f3",
+     "home": "Washington Commanders",
+     "away": "Houston Texans",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Houston Texans",
+     "conf": 0.58,
+     "why": "Near coin flip: de-vigged ML 58% (PX) for Texans; the market favorite takes it (near-coin-flip rule), with no fresh news to flip it. Daniels (Questionable) may return, but the near-coin-flip rule keeps the market favorite."
+    },
+    {
+     "ev": "45203f985f8d1567ad19b0617dd267f8",
+     "home": "Philadelphia Eagles",
+     "away": "Indianapolis Colts",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Philadelphia Eagles",
+     "conf": 0.59,
+     "why": "de-vigged ML 59% (PX) for Eagles; the power model and history agree, with no news the line hasn't absorbed."
+    },
+    {
+     "ev": "484c491dc1dee090d740ba077b7d9709",
+     "home": "Las Vegas Raiders",
+     "away": "Los Angeles Chargers",
+     "t": "2026-12-13T21:05:00Z",
+     "w": "Las Vegas Raiders",
+     "conf": 0.62,
+     "why": "de-vigged ML 62% (PX) for Raiders; the power model and history agree, with no news the line hasn't absorbed."
+    },
+    {
+     "ev": "6174916c7e2df8d1b80a88cfbd259d44",
+     "home": "San Francisco 49ers",
+     "away": "Los Angeles Rams",
+     "t": "2026-12-13T21:25:00Z",
+     "w": "San Francisco 49ers",
+     "conf": 0.71,
+     "why": "de-vigged ML 70% (PX) for 49ers; the power model and history agree, with no news the line hasn't absorbed."
+    },
+    {
+     "ev": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+     "home": "Seattle Seahawks",
+     "away": "New York Giants",
+     "t": "2026-12-13T21:25:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.74,
+     "why": "de-vigged ML 74% (consensus) for Seahawks; the power model and history agree, with no news the line hasn't absorbed."
+    },
+    {
+     "ev": "c4877c048defcb80e0ab37c0688f37f6",
+     "home": "Green Bay Packers",
+     "away": "Buffalo Bills",
+     "t": "2026-12-14T01:20:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.57,
+     "why": "Near coin flip: de-vigged ML 57% (PX) for Bills; the market favorite takes it (near-coin-flip rule), with no fresh news to flip it."
+    },
+    {
+     "ev": "690e2ee2ed5f0875f7cbaecdc51373f5",
+     "home": "Jacksonville Jaguars",
+     "away": "Pittsburgh Steelers",
+     "t": "2026-12-15T01:15:00Z",
+     "w": "Jacksonville Jaguars",
+     "conf": 0.71,
+     "why": "de-vigged ML 71% (PX) for Jaguars; the power model and history agree, with no news the line hasn't absorbed."
+    }
+   ]
+  },
+  {
    "id": "2026-12-01-sun",
    "label": "Sunday picks",
    "made": "2026-12-06T13:06:43Z",

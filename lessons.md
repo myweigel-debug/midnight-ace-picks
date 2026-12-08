@@ -374,3 +374,43 @@ These are the slates the owner's notes call "Week 9". ESPN numbers the Oct 29 - 
    - The best 5-leg prop/team build was -10.4% EV against the -6% guard. Props at honest prices (with the -4 pt haircut) run -3% to -7% EV each.
    - The best 5-favorite moneyline build was about -24% against the -10% guard. DK favorite MLs run 1-5 pts worse than Pinnacle, and the situational model found no factor that beats the close out of sample.
    - **Flag for the owner:** as written, these guards will block the bonuses almost every week. Either loosen the guards or accept the skip.
+
+## 2026-12-08 review (Tuesday run, ESPN Week 14)
+**Week 13 final:**
+- **Parlays: 2-6, -$238.30**, against **-$13.20 expected** by our own fair probabilities.
+  - Tue: 1-1 (+$28.77 / -$50).
+  - Thu: 1-1 (+$32.93 / -$50).
+  - Sun: **0-4 (-$200)**.
+- **Legs: 9-4, all team legs** (69% against about 78% implied).
+  - Misses: GB TT Under 31.5 (GB scored 33), DAL +11.5 (lost by 26), JAX +8.5 (lost by 18), WAS +3.5 (lost by 7).
+  - None of the four was a news miss. GB's 17-point 3rd quarter was variance, but a foreseeable concentration: one leg sat in 3 of the 4 Sunday parlays and cost $150 alone.
+- **Pick'ems: 9-5** (KC, MIN, DET, DEN, CHI, TB, SEA, SF and GB won), against 10.2 expected.
+  - Misses: PHI 0.65 (by 1), CIN 0.73 (CLE won 27-10), BUF 0.77 (by 2), WAS 0.65 (rain game), HOU 0.54.
+  - Season **61-24**. Near-coin-flip row **5-5**.
+- **CLV (13 unique legs):** 7 positive, average **+0.35 pts**.
+  - Tue legs +1.4/+1.8/+1.6/+1.4 (all positive).
+  - Thu -0.3/-1.2/+0.8/+2.3.
+  - Sun -3.5/+0.4/+0.1/-0.1/-0.1.
+  - Team-leg CLV stays roughly flat to slightly positive, so the losses were variance plus concentration, not bad numbers.
+- **Early-week vs Sunday:**
+  - Tue/Thu parlays W10-13: **10-10, -$184**.
+  - Tue/Thu team legs: W13 6-2, running **21-7**.
+  - Tue/Thu props: none since Week 11 (cut).
+  - Sunday W13: 0-4 (-$200); Sunday legs 3-2.
+- **Stake tiers:** everything was at $50 again, so there is no tier data.
+- **Leg-cost check (-150..-500 bucket, picked legs):** W13 team legs 8-4 (about 0.78 implied). Running (W11-13): team **19-12** (61% vs about 0.77 implied), props 10-5. Still under 60 legs.
+- **Moneyline-parlay scorecard / bonus parlays:** none placed (omitted again on Sunday).
+- **News bets:** none placed in Week 13.
+
+**Line history:**
+- +29,368 rows for the 12 Sun/Mon Week 13 games went to history/legs-2.csv (6,890 TD/longest rows and 212 DNP rows skipped).
+- Weeks 10-13 deduped:
+  - Prop Overs 83.8 / 75.1 / 66.2 / 58.2% by bucket (-650+ / -400s / -250s / -150s), against implied 92.3 / 83.3 / 75.7 / 65.2: still 4-7 pts under the no-vig market. **Keep the -4 pt Over haircut.**
+  - Team legs 91.3 / 78.8 / 72.6 / 60.4%, against implied 94.6 / 83.2 / 75.7 / 65.5, and within about 1 pt of the logged no-vig `mkt` in the -250..-649 buckets. No team shade.
+- **Picked legs: 166 graded, 72.9% hit vs 75.1% stated fair (2.2 pts overconfident**, up from 1.7). **Change:** all model shading (history + power) is now halved before it is added to the market.
+
+**Lessons applied this run**
+1. **Concentration cost the most money last week.** One leg in three parlays turned one 33-point game into -$150. Rule from now on: **no leg (or same-game same-direction leg) in more than 2 parlays of a slate**, and prefer pairs that share no game at all, even at about 0.5% less EV.
+2. **The DK-lag pattern (DK drifting cheaper while the other books move the other way) went 0-1 on CLV and results** (GB TT U -3.5 CLV, lost). This week the analogous BUF TT Under 31.5 was passed. GB +11.5 shows the same DK-lag, but it is a spread where history agrees; it is disclosed, so grade it.
+3. **Tuesday legs have beaten the close 6 of the last 8 times** (W13 all four positive). The early team number holds value, and the Tuesday losses were variance (DAL by 26), so keep the Tuesday process.
+4. **The board was thin for the fifth straight early-week slate.** One pair cleared the floor (0.972), and the second is the 2-parlay minimum at 0.965. Both are $50, with no props.
