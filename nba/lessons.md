@@ -353,3 +353,12 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **First stable board of the season:** DK's `cg` gaps barely moved in 71 minutes. The one change went against us: Pacers +13.5 went from `cg` +2.3 to +1.2 after the first pull.
 - **Questionable stars shaped the vetoes:** Giannis (MIA), Coby White (CHA), Barrett (TOR) and Curry (GSW) were all questionable, which took four of eight teams out of the prop pool. Brooklyn cushions were vetoed on team tail (failed by 12+ in 6 of 21 games).
 - **Pick'ems:** IND 0.54 and GSW 0.58 are coin flips taken with the market favorite. TOR 0.68 and CHI 0.59.
+
+## 2026-12-08 (Tue, week 8): grading 2026-12-07-nba
+**Record:** pick'ems only, 3-1 against 2.39 expected. IND 0.54 ✓, TOR 0.68 ✓, GSW 0.58 ✓ (by 1), CHI 0.59 ✗ (Brooklyn by 27). The Chicago miss came from news after publish: Giddey and Powell were ruled out, and Pinnacle closed CHI at 0.517. Coin flips 2-0 (season 12-15 over 27). Week 8 pick'ems 3-1. No parlays, so no CLV.
+**Line history:** +4,635 rows (295 void). 92 games. Prop shades re-measured and kept: 61.5/65.3, 72.3/75.8, 80.1/83.4, 89.6/92.5 (-2.5 to -3.1 SE by player-games). Team buckets -0.5 to -0.6 SE: no shade. Game-total Over shade kept (66.6/74.8, -1.7 SE). 1H/Q1 moneylines 57.3% vs 69.2% over 60 games, only -1.9 SE, so it stays a lean and doesn't become a rule. Dog spread rungs 81.3% vs 76.2%.
+**Grader check:** a rebuilt grader matched all 8,082 stored 12-06 rows by key. 54 stats differed by ESPN's later box-score correction (MIN-LAC rebounds). Normalize suffixes (Jr/Jr.) and the "LA Clippers" alias.
+**What shaped the 12-08 slate**
+- **Two games, and every qualifying pair ran through a Memphis cushion** (DK 3-4 points cheaper than six books; MEM failed its spread by 12+ only 1 of 24). Both parlays share the game (rungs +17.5 and +20.5), the same pattern as 12-01. $50 each.
+- **First prop in five slates:** Tatum 12+ R+A (wing, `cg` +3.1, 12 of his last 15). It fits the week-8 prop rule (R+A floor, stable starter, `cg` >= +2).
+- **Questionable dog starters:** Coward and Jerome (MEM) are questionable. The market should already carry that, but the CLV on these cushions will show whether taking a dog cushion before its own questionables resolve costs us. Track it alongside the 12-05 adverse-move case.
