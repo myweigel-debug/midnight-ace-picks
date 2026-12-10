@@ -414,3 +414,13 @@ These are the slates the owner's notes call "Week 9". ESPN numbers the Oct 29 - 
 2. **The DK-lag pattern (DK drifting cheaper while the other books move the other way) went 0-1 on CLV and results** (GB TT U -3.5 CLV, lost). This week the analogous BUF TT Under 31.5 was passed. GB +11.5 shows the same DK-lag, but it is a spread where history agrees; it is disclosed, so grade it.
 3. **Tuesday legs have beaten the close 6 of the last 8 times** (W13 all four positive). The early team number holds value, and the Tuesday losses were variance (DAL by 26), so keep the Tuesday process.
 4. **The board was thin for the fifth straight early-week slate.** One pair cleared the floor (0.972), and the second is the 2-parlay minimum at 0.965. Both are $50, with no props.
+
+## 2026-12-10 review (Thursday run, ESPN Week 14)
+**Week 14 so far:** no game is final (MIN@NE kicks off tonight). The record, CLV and line history are unchanged from the 2026-12-08 review, and no rows were added to history/legs-2.csv.
+
+**Lessons applied this run**
+1. **Hedge, don't stack, when two parlays share a game.** Both HOU@WAS sides (Commanders +11.5, Texans +8.5) are among the best legs on a thin board. They sit in different parlays, and their failure cases (a Houston rout vs a Washington rout) can't both happen. Sharing a game is fine when the legs point in opposite directions; the Week 13 problem was the same leg in 3 parlays.
+2. **Market direction decides between equal-EV legs.** On the HOU@WAS ladder, the other books firmed toward Houston (+8.5: 0.889 → 0.895; Pinnacle +3.5 -297 → -313) while DK stood still. The Commanders side is a DK-only drift with the others flat. Both are kept, and both are logged, so the close will tell whether "others firming, DK static" beats "DK drifting, others flat."
+3. **Check snap share before trusting a big DK discount on a prop.** Xavier Restrepo's 10+/20+ yards were 7 pts cheaper at DK than at 4 books, the biggest prop gap on the board, but he played 6-52% of snaps over the last 4 games. The discount is pricing role uncertainty, not a mistake.
+4. **Exclude Tuesday's games by home team, not by the team name in the leg.** A first-pass filter keyed on "Kansas City Chiefs" missed KC@CIN, because Cincinnati is the home team, and KC sides showed up in the search. The filter now uses the home team.
+5. **The board was thin for the sixth straight early-week slate** (best pair 0.962, best pair meeting the 0.58 target 0.957). Both parlays are $50, and both are under the floor at about 0.954.

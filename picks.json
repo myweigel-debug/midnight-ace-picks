@@ -1,6 +1,361 @@
 {
  "slates": [
   {
+   "id": "2026-12-08-thu",
+   "label": "Thursday picks",
+   "made": "2026-12-10T20:14:12Z",
+   "week": 14,
+   "note": "Week 14 Thursday: two 2-leg all-team parlays at $50 (Buccaneers +10.5 / Commanders +11.5, and Texans +8.5 / Panthers ML). The board is thin for the sixth straight early-week slate (best team leg about -1.8% EV at honest prices), so neither pair reaches the 0.97 profit floor (both 0.955); both meet the 0.58 hit target, and the two HOU@WAS legs point opposite ways so they can't both lose. No props (Tue/Thu props stay cut; none clears the floor), no 3-leg parlay, and no game from Tuesday's slate is reused.",
+   "parlays": [
+    {
+     "id": "2026-12-08-thu-1",
+     "stake": 50,
+     "prob": 0.5958,
+     "ev": -0.0454,
+     "why": "Buccaneers +10.5 (-401, fair 77.8% vs 77.9% no-vig across 6 books; DK is 2.6 pts cheaper than the other books, and 2012+ history at BAL -2.5 / 43.5 gives about 77%): Baltimore is on Jacoby Brissett with Lamar Jackson on IR, so TB only loses this to a Ravens win by 11+, in sunny 55F weather; the other books have held at about 0.83 all week. Commanders +11.5 (-354, fair 76.6% vs 76.2% no-vig over 6 books, DK 3.2 pts cheaper; history 79%): Houston is a 3-point road favorite with two tackles doubtful (Trent Brown, Aireontae Ersery) and RB Montgomery on IR, while Jayden Daniels is set for a full practice, so a 12+ point Texans win is unlikely. P 0.596 x payout 1.602 = 0.955, under the 0.97 floor; expected leg cost about 2 team legs x 3%.",
+     "legs": [
+      {
+       "ev": "bec99e2f2b4c80e345731d69ee38d831",
+       "home": "Baltimore Ravens",
+       "away": "Tampa Bay Buccaneers",
+       "t": "2026-12-13T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Tampa Bay Buccaneers",
+       "p": 10.5,
+       "o": -401,
+       "fair": 0.7783,
+       "cg": 2.64
+      },
+      {
+       "ev": "5dc9cb8fba610d682dc670ae4e7d59f3",
+       "home": "Washington Commanders",
+       "away": "Houston Texans",
+       "t": "2026-12-13T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Washington Commanders",
+       "p": 11.5,
+       "o": -354,
+       "fair": 0.7655,
+       "cg": 3.15
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-thu-2",
+     "stake": 50,
+     "prob": 0.585,
+     "ev": -0.0455,
+     "why": "Texans +8.5 (-630, fair 84.3% vs 84.3% no-vig over 6 books; DK 3.2 pts cheaper and the other books have firmed toward HOU all week, 0.88 -> 0.895; history 84-85%): Houston only loses this if Washington wins by 9+. Its failure case (a Washington rout) is the opposite of parlay 1's Commanders +13.5 failure (a Houston rout), so the two parlays can't both lose on this game. Panthers ML (-245, fair 69.4% vs 69.1% Pinnacle no-vig, DK at or better than Pinnacle's -250): home vs a Saints team on Spencer Rattler (Shough out; Rattler went 12/24 for 114 yards in last week's 33-20 loss at Green Bay); the price has been flat since Monday after an early-week opening adjustment. P 0.585 x payout 1.632 = 0.955, under the floor; same ~6% expected leg cost.",
+     "legs": [
+      {
+       "ev": "5dc9cb8fba610d682dc670ae4e7d59f3",
+       "home": "Washington Commanders",
+       "away": "Houston Texans",
+       "t": "2026-12-13T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Houston Texans",
+       "p": 8.5,
+       "o": -630,
+       "fair": 0.8433,
+       "cg": 3.17
+      },
+      {
+       "ev": "dcc7b377d3b3ec990304612bbef47d3d",
+       "home": "Carolina Panthers",
+       "away": "New Orleans Saints",
+       "t": "2026-12-13T18:00:00Z",
+       "mk": "h2h",
+       "n": "Carolina Panthers",
+       "o": -245,
+       "fair": 0.6937,
+       "cg": 0.21
+      }
+     ]
+    }
+   ],
+   "pickem": [
+    {
+     "ev": "01548e41e7ba5318bb25c9bc2a32f73d",
+     "home": "New England Patriots",
+     "away": "Minnesota Vikings",
+     "t": "2026-12-11T01:15:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.67,
+     "why": "De-vigged ML 67% (PX): Cousins vs Tommy DeVito (Maye out); Van Ginkel's season-ending injury already moved the line from -284 to -238."
+    },
+    {
+     "ev": "f7fba6b1804e02292ee0ce4738484258",
+     "home": "Cleveland Browns",
+     "away": "Atlanta Falcons",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Cleveland Browns",
+     "conf": 0.61,
+     "why": "De-vigged ML 61% (PX): Andy Dalton starts for Atlanta with Penix on IR, in an 80% light-rain forecast that favors the home defense."
+    },
+    {
+     "ev": "bec99e2f2b4c80e345731d69ee38d831",
+     "home": "Baltimore Ravens",
+     "away": "Tampa Bay Buccaneers",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Baltimore Ravens",
+     "conf": 0.57,
+     "why": "Near coin flip: de-vigged ML 57% (PX), so the market favorite; Brissett starts again with Lamar Jackson on IR."
+    },
+    {
+     "ev": "dcc7b377d3b3ec990304612bbef47d3d",
+     "home": "Carolina Panthers",
+     "away": "New Orleans Saints",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Carolina Panthers",
+     "conf": 0.69,
+     "why": "De-vigged ML 69% (PX); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "2c6added7199a59f1e9dae8492c29da4",
+     "home": "Miami Dolphins",
+     "away": "Chicago Bears",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Chicago Bears",
+     "conf": 0.91,
+     "why": "De-vigged ML 91% (PX): Miami is on Kyle McCord with Willis still limited; Chicago's market price has drifted from 0.80 to 0.75 on the -7.5 line but remains a heavy favorite."
+    },
+    {
+     "ev": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
+     "home": "Cincinnati Bengals",
+     "away": "Kansas City Chiefs",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Kansas City Chiefs",
+     "conf": 0.58,
+     "why": "Near coin flip: de-vigged ML 58% (PX), so the market favorite per the 5b rule; no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "5185ace33aebc87d39074147940f2fa5",
+     "home": "New York Jets",
+     "away": "Denver Broncos",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Denver Broncos",
+     "conf": 0.59,
+     "why": "De-vigged ML 59% (PX); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "a31f461ccd92e1072f23ccfae281ae9a",
+     "home": "Detroit Lions",
+     "away": "Tennessee Titans",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Detroit Lions",
+     "conf": 0.79,
+     "why": "De-vigged ML 79% (PX); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "5dc9cb8fba610d682dc670ae4e7d59f3",
+     "home": "Washington Commanders",
+     "away": "Houston Texans",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Houston Texans",
+     "conf": 0.6,
+     "why": "De-vigged ML 60% (PX): HOU stays the favorite even with tackles Trent Brown and Ersery doubtful and Daniels set to practice fully; Pinnacle firmed toward HOU through 17:40Z."
+    },
+    {
+     "ev": "45203f985f8d1567ad19b0617dd267f8",
+     "home": "Philadelphia Eagles",
+     "away": "Indianapolis Colts",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Philadelphia Eagles",
+     "conf": 0.59,
+     "why": "De-vigged ML 59% (PX); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "484c491dc1dee090d740ba077b7d9709",
+     "home": "Las Vegas Raiders",
+     "away": "Los Angeles Chargers",
+     "t": "2026-12-13T21:05:00Z",
+     "w": "Las Vegas Raiders",
+     "conf": 0.6,
+     "why": "De-vigged ML 61% (PX); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "6174916c7e2df8d1b80a88cfbd259d44",
+     "home": "San Francisco 49ers",
+     "away": "Los Angeles Rams",
+     "t": "2026-12-13T21:25:00Z",
+     "w": "San Francisco 49ers",
+     "conf": 0.69,
+     "why": "De-vigged ML 69% (PX); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+     "home": "Seattle Seahawks",
+     "away": "New York Giants",
+     "t": "2026-12-13T21:25:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.76,
+     "why": "De-vigged ML 76% (PX); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "c4877c048defcb80e0ab37c0688f37f6",
+     "home": "Green Bay Packers",
+     "away": "Buffalo Bills",
+     "t": "2026-12-14T01:20:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.57,
+     "why": "Near coin flip: de-vigged ML 57% (PX), so the market favorite per the 5b rule; no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "690e2ee2ed5f0875f7cbaecdc51373f5",
+     "home": "Jacksonville Jaguars",
+     "away": "Pittsburgh Steelers",
+     "t": "2026-12-15T01:15:00Z",
+     "w": "Jacksonville Jaguars",
+     "conf": 0.72,
+     "why": "De-vigged ML 72% (PX); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "790af233087803c297861901ffa271d7",
+     "home": "Los Angeles Chargers",
+     "away": "San Francisco 49ers",
+     "t": "2026-12-18T01:15:00Z",
+     "w": "San Francisco 49ers",
+     "conf": 0.88,
+     "why": "De-vigged ML 88% (cs3); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "171aba127aaad3dcbe32a02fc194eb32",
+     "home": "Philadelphia Eagles",
+     "away": "Seattle Seahawks",
+     "t": "2026-12-19T22:00:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.78,
+     "why": "De-vigged ML 78% (cs3); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "784568b1df055bf7eb8780c110d5e910",
+     "home": "Buffalo Bills",
+     "away": "Chicago Bears",
+     "t": "2026-12-20T01:20:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.54,
+     "why": "Near coin flip: de-vigged ML 53% (cs3), so the market favorite per the 5b rule; no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "5931eee49f5f2656a5344e1388a68816",
+     "home": "Washington Commanders",
+     "away": "Atlanta Falcons",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Washington Commanders",
+     "conf": 0.67,
+     "why": "De-vigged ML 67% (cs3); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "2f4b1899c1c278947920e0254b682d90",
+     "home": "Pittsburgh Steelers",
+     "away": "Baltimore Ravens",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Pittsburgh Steelers",
+     "conf": 0.58,
+     "why": "Near coin flip: de-vigged ML 58% (cs3), so the market favorite per the 5b rule; no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "000fc688beb4fc004ecdad115d9adb1c",
+     "home": "Carolina Panthers",
+     "away": "Cincinnati Bengals",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Cincinnati Bengals",
+     "conf": 0.62,
+     "why": "De-vigged ML 62% (cs3); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "1cb23c83ae4af84cffcdae6b31d06e83",
+     "home": "New York Giants",
+     "away": "Cleveland Browns",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "New York Giants",
+     "conf": 0.57,
+     "why": "Near coin flip: de-vigged ML 57% (cs3), so the market favorite per the 5b rule; no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "99719df35bc2efdcc72096f865ed8841",
+     "home": "Green Bay Packers",
+     "away": "Miami Dolphins",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Green Bay Packers",
+     "conf": 0.88,
+     "why": "De-vigged ML 88% (cs3); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "29211b6e78461220a2833184233f70e5",
+     "home": "Houston Texans",
+     "away": "Jacksonville Jaguars",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Jacksonville Jaguars",
+     "conf": 0.52,
+     "why": "Near coin flip: de-vigged ML 52% (cs3), so the market favorite per the 5b rule; no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "3b696c07ff6a1ef461d023a73db17584",
+     "home": "Tennessee Titans",
+     "away": "Indianapolis Colts",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Tennessee Titans",
+     "conf": 0.55,
+     "why": "Near coin flip: de-vigged ML 55% (cs3), so the market favorite per the 5b rule; no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "e15a91cebf3480ff0b93b4fbacb09797",
+     "home": "Tampa Bay Buccaneers",
+     "away": "New Orleans Saints",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Tampa Bay Buccaneers",
+     "conf": 0.69,
+     "why": "De-vigged ML 68% (cs3); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+     "home": "Arizona Cardinals",
+     "away": "New York Jets",
+     "t": "2026-12-20T21:05:00Z",
+     "w": "New York Jets",
+     "conf": 0.6,
+     "why": "De-vigged ML 60% (cs3); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "77396e9d565860fbfd05779028223a8a",
+     "home": "Los Angeles Rams",
+     "away": "Dallas Cowboys",
+     "t": "2026-12-20T21:25:00Z",
+     "w": "Los Angeles Rams",
+     "conf": 0.71,
+     "why": "De-vigged ML 71% (cs3); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "9f507007b9c0a7082c1471a5fa841336",
+     "home": "Las Vegas Raiders",
+     "away": "Denver Broncos",
+     "t": "2026-12-20T21:25:00Z",
+     "w": "Denver Broncos",
+     "conf": 0.66,
+     "why": "De-vigged ML 66% (cs3); market favorite, and no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "b34897a0368d570291d44e176c0c2331",
+     "home": "Minnesota Vikings",
+     "away": "Detroit Lions",
+     "t": "2026-12-21T01:20:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.56,
+     "why": "Near coin flip: de-vigged ML 56% (cs3), so the market favorite per the 5b rule; no fresh news the line hasn't absorbed."
+    },
+    {
+     "ev": "b2759105c27a25289ea1938f290c50fd",
+     "home": "Kansas City Chiefs",
+     "away": "New England Patriots",
+     "t": "2026-12-22T01:15:00Z",
+     "w": "Kansas City Chiefs",
+     "conf": 0.81,
+     "why": "De-vigged ML 81% (cs3); market favorite, and no fresh news the line hasn't absorbed."
+    }
+   ]
+  },
+  {
    "id": "2026-12-08-tue",
    "label": "Tuesday picks",
    "made": "2026-12-08T19:04:54Z",
