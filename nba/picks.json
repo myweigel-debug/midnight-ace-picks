@@ -1,6 +1,248 @@
 {
   "slates": [
     {
+      "id": "2026-12-10-nba",
+      "sport": "nba",
+      "label": "NBA picks: Thu Dec 10",
+      "made": "2026-12-10T15:45:49Z",
+      "week": 8,
+      "note": "13 games: a $100 Jazz/Bucks cushion pair, a $50 Bulls cushion with Booker 20+ points+assists, and a $50 3-leg of Clippers and Kings cushions plus Towns 12+ rebounds+assists, all on seven different games. Every cushion is 3+ points cheaper at DK than the other books, and Pinnacle didn't move against any of them this morning.",
+      "parlays": [
+        {
+          "id": "2026-12-10-nba-1",
+          "stake": 100,
+          "prob": 0.711,
+          "ev": -0.008,
+          "why": "Two deep dog cushions on teams with clean tails. Jazz +18.5: Utah has failed its spread by 12+ only twice in 24 games (8%), and the Lakers are without Doncic (ruled out this morning); fair 82.4% vs DK 83.0% implied, DK 3.2 points cheaper than five other books. Bucks +21.5: Toronto is -6.5 at Pinnacle with no move all morning; fair 86.3% vs DK 86.3%, DK 3.7 points cheaper than the other books. EV -0.7% at the app payout, the only parlay in the $100 band.",
+          "legs": [
+            {
+              "ev": "478c873076947541deaa246014de6935",
+              "home": "Los Angeles Lakers",
+              "away": "Utah Jazz",
+              "t": "2026-12-11T03:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Utah Jazz",
+              "p": 18.5,
+              "o": -489,
+              "fair": 0.824,
+              "cg": 3.2
+            },
+            {
+              "ev": "90fc937b955e4c01e41b871f73b867df",
+              "home": "Milwaukee Bucks",
+              "away": "Toronto Raptors",
+              "t": "2026-12-11T01:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Milwaukee Bucks",
+              "p": 21.5,
+              "o": -630,
+              "fair": 0.863,
+              "cg": 3.7
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-nba-2",
+          "stake": 50,
+          "prob": 0.716,
+          "ev": -0.025,
+          "why": "Bulls +19.5: Orlando -8 at Pinnacle, Giddey probable and Powell back after the short-handed 27-point loss at Brooklyn; fair 81.8% vs DK 81.9%, DK 3.7 points cheaper than five books. Devin Booker 20+ points+assists: 14 of his last 15 (only miss 19), 36.5 minutes a night, not on the injury report, in a 3.5-point game with little blowout risk; fair 87.5% vs DK 89.7%, DK 3.2 points cheaper than the other books. EV -2.5%, so $50.",
+          "legs": [
+            {
+              "ev": "08522dc3db2b639b91f104d6bfb17fc4",
+              "home": "Orlando Magic",
+              "away": "Chicago Bulls",
+              "t": "2026-12-11T00:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Chicago Bulls",
+              "p": 19.5,
+              "o": -451,
+              "fair": 0.818,
+              "cg": 3.7
+            },
+            {
+              "ev": "88c22bc043ecfdd25c812ef826078964",
+              "home": "Phoenix Suns",
+              "away": "Oklahoma City Thunder",
+              "t": "2026-12-11T02:10:00Z",
+              "mk": "player_points_assists_alternate",
+              "n": "Over",
+              "d": "Devin Booker",
+              "p": 19.5,
+              "o": -870,
+              "fair": 0.875,
+              "cg": 3.2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-nba-3",
+          "stake": 50,
+          "prob": 0.551,
+          "ev": -0.027,
+          "why": "Clippers +21.5: Houston -9 at Pinnacle; LAC have failed the spread by 12+ in 2 of 17 games as a dog; fair 81.9% vs DK 82.2%. Kings +20.5: Minnesota -9.5 without Edwards and Ball; fair 80.1% vs DK 80.9%, DK 3.7 points cheap (Sacramento has lost four of five by 13-19, the main risk). Karl-Anthony Towns 12+ rebounds+assists: 15 of his last 15 (low 13), 34 minutes, and Anunoby is doubtful, which adds rebounds; fair 84.0% vs DK 85.2%, DK 4.0 points cheap. EV -2.7%, so $50.",
+          "legs": [
+            {
+              "ev": "34ff61dda661c447d568b9cfa765c26d",
+              "home": "Los Angeles Clippers",
+              "away": "Houston Rockets",
+              "t": "2026-12-11T03:40:00Z",
+              "mk": "alternate_spreads",
+              "n": "Los Angeles Clippers",
+              "p": 21.5,
+              "o": -461,
+              "fair": 0.819,
+              "cg": 3.3
+            },
+            {
+              "ev": "ab300cf206757206cdec046fb0c4c002",
+              "home": "Sacramento Kings",
+              "away": "Minnesota Timberwolves",
+              "t": "2026-12-11T03:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Sacramento Kings",
+              "p": 20.5,
+              "o": -423,
+              "fair": 0.801,
+              "cg": 3.7
+            },
+            {
+              "ev": "9cfc9baa9752f981c0113b26b79b944b",
+              "home": "Charlotte Hornets",
+              "away": "New York Knicks",
+              "t": "2026-12-11T00:10:00Z",
+              "mk": "player_rebounds_assists_alternate",
+              "n": "Over",
+              "d": "Karl-Anthony Towns",
+              "p": 11.5,
+              "o": -575,
+              "fair": 0.84,
+              "cg": 4.0
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "9cfc9baa9752f981c0113b26b79b944b",
+          "home": "Charlotte Hornets",
+          "away": "New York Knicks",
+          "t": "2026-12-11T00:10:00Z",
+          "w": "New York Knicks",
+          "conf": 0.63,
+          "why": "Pinnacle no-vig 63% (NYK -4.5); Anunoby is doubtful and New York has lost five straight, so no stronger than the market."
+        },
+        {
+          "ev": "08522dc3db2b639b91f104d6bfb17fc4",
+          "home": "Orlando Magic",
+          "away": "Chicago Bulls",
+          "t": "2026-12-11T00:10:00Z",
+          "w": "Orlando Magic",
+          "conf": 0.73,
+          "why": "Pinnacle no-vig 73% (ORL -8); ratings have it closer (ORL by 4.7), Banchero still out."
+        },
+        {
+          "ev": "0127f11f2b5ec6f56a381eb4782930f2",
+          "home": "Philadelphia 76ers",
+          "away": "Detroit Pistons",
+          "t": "2026-12-11T00:10:00Z",
+          "w": "Philadelphia 76ers",
+          "conf": 0.64,
+          "why": "Pinnacle no-vig 64% (PHI -5); Detroit is without Cunningham and Duren, Philadelphia without Jaylen Brown."
+        },
+        {
+          "ev": "97c753cd144d320869fe16855811442c",
+          "home": "Washington Wizards",
+          "away": "Indiana Pacers",
+          "t": "2026-12-11T00:10:00Z",
+          "w": "Indiana Pacers",
+          "conf": 0.63,
+          "why": "Pinnacle no-vig 63% (IND -5); ratings have Indiana by 2.5 on the road."
+        },
+        {
+          "ev": "b7805ab7469f9b223ebcc6617187b894",
+          "home": "Brooklyn Nets",
+          "away": "New Orleans Pelicans",
+          "t": "2026-12-11T00:40:00Z",
+          "w": "New Orleans Pelicans",
+          "conf": 0.5,
+          "why": "Coin flip: Pinnacle no-vig 50.2% New Orleans (DK has Brooklyn by a hair); Wagner out for Brooklyn, Mathurin questionable."
+        },
+        {
+          "ev": "8f37fc98874409376b3906a21cdd96fe",
+          "home": "Miami Heat",
+          "away": "Cleveland Cavaliers",
+          "t": "2026-12-11T00:40:00Z",
+          "w": "Miami Heat",
+          "conf": 0.53,
+          "why": "Near coin flip: Pinnacle no-vig 53% Miami at home; Giannis and Klay Thompson are questionable, so the late swap watches it."
+        },
+        {
+          "ev": "947a00c94af0d88d060932f54c5feddc",
+          "home": "Dallas Mavericks",
+          "away": "Portland Trail Blazers",
+          "t": "2026-12-11T01:10:00Z",
+          "w": "Dallas Mavericks",
+          "conf": 0.52,
+          "why": "Near coin flip: Pinnacle no-vig 52% Dallas; Portland is without Lillard and Holiday, Dallas has P.J. Washington questionable."
+        },
+        {
+          "ev": "90fc937b955e4c01e41b871f73b867df",
+          "home": "Milwaukee Bucks",
+          "away": "Toronto Raptors",
+          "t": "2026-12-11T01:10:00Z",
+          "w": "Toronto Raptors",
+          "conf": 0.71,
+          "why": "Pinnacle no-vig 71% (TOR -6.5); Milwaukee lost its last game by 27 and is without Turner."
+        },
+        {
+          "ev": "88c22bc043ecfdd25c812ef826078964",
+          "home": "Phoenix Suns",
+          "away": "Oklahoma City Thunder",
+          "t": "2026-12-11T02:10:00Z",
+          "w": "Oklahoma City Thunder",
+          "conf": 0.6,
+          "why": "Pinnacle no-vig 60% (OKC -3.5); ratings call it even because OKC is 1-9 ATS in its last 10, but the model alone doesn't flip a pick."
+        },
+        {
+          "ev": "082229b34046755cce9df8b6652744d5",
+          "home": "Golden State Warriors",
+          "away": "Denver Nuggets",
+          "t": "2026-12-11T03:10:00Z",
+          "w": "Denver Nuggets",
+          "conf": 0.5,
+          "why": "Coin flip: Pinnacle 50/50, DK has Denver -1.5; Golden State has Payton questionable and Butler, Moody, Porzingis out."
+        },
+        {
+          "ev": "478c873076947541deaa246014de6935",
+          "home": "Los Angeles Lakers",
+          "away": "Utah Jazz",
+          "t": "2026-12-11T03:10:00Z",
+          "w": "Los Angeles Lakers",
+          "conf": 0.68,
+          "why": "Pinnacle no-vig 68% (LAL -6.5) even with Doncic out; Markkanen is questionable for Utah."
+        },
+        {
+          "ev": "ab300cf206757206cdec046fb0c4c002",
+          "home": "Sacramento Kings",
+          "away": "Minnesota Timberwolves",
+          "t": "2026-12-11T03:10:00Z",
+          "w": "Minnesota Timberwolves",
+          "conf": 0.77,
+          "why": "Pinnacle no-vig 77% (MIN -9.5); Sacramento has lost four of its last five by 13+."
+        },
+        {
+          "ev": "34ff61dda661c447d568b9cfa765c26d",
+          "home": "Los Angeles Clippers",
+          "away": "Houston Rockets",
+          "t": "2026-12-11T03:40:00Z",
+          "w": "Houston Rockets",
+          "conf": 0.77,
+          "why": "Pinnacle no-vig 77% (HOU -9); Houston has a healthy rotation."
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-nba",
       "sport": "nba",
       "label": "NBA picks: Tue Dec 8",

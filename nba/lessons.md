@@ -362,3 +362,25 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **Two games, and every qualifying pair ran through a Memphis cushion** (DK 3-4 points cheaper than six books; MEM failed its spread by 12+ only 1 of 24). Both parlays share the game (rungs +17.5 and +20.5), the same pattern as 12-01. $50 each.
 - **First prop in five slates:** Tatum 12+ R+A (wing, `cg` +3.1, 12 of his last 15). It fits the week-8 prop rule (R+A floor, stable starter, `cg` >= +2).
 - **Questionable dog starters:** Coward and Jerome (MEM) are questionable. The market should already carry that, but the CLV on these cushions will show whether taking a dog cushion before its own questionables resolve costs us. Track it alongside the 12-05 adverse-move case.
+
+## 2026-12-10 (Thu, week 8): grading 2026-12-08-nba
+**Record:** parlays 1-1, **-$32.49** against an expected -$2.05. #1 ($50) ✗: Grizzlies +17.5 ✗ (lost 109-91, missing by half a point) and Tatum 12+ R+A ✓ (13). #2 ($50) ✓: Hawks +21.5 ✓ (lost by 14) and Grizzlies +20.5 ✓: +$17.51. Legs 3-1: team 2-1, props 1-0 (Tatum, wing). Pick'ems 2-0 (BOS 0.63, SAS 0.73). No games on 12-09.
+**Why the miss:** the risk flagged at publish. Jerome sat (Coward played), Pinnacle went from SAS -8.5 to about -9.5, and the +17.5 cushion closed 3.5 points worse. Like the 12-05 adverse-move leg (-1.9), a dog cushion taken before its own questionable starters resolve closed against us. **Rule from today:** no dog cushion while the dog has a questionable rotation starter, unless that player has been out long enough that the line already assumes he sits (e.g. Markkanen today). Sharing one game across both parlays cost only one parlay this time (the +20.5 rung held).
+**CLV (12-08):** ATL +21.5 +0.9, MEM +20.5 -2.1, MEM +17.5 -3.5, Tatum -9.6 (the publish-time market came from a ladder fit; the other books closed near DK). Average -3.6, 1 of 4 positive. Season: 11 of 50 positive, average -1.27.
+**Leg-cost tally (season):** team `cg` 3-5 23-3, `cg` 2-3 12-0, `cg` 1-2 1-0, `cg` <1 3-0; props 7-3. Picked legs 46-6 against a summed fair of 42.26 (52 legs; 3.7 ahead of our own fair).
+**Week 8 to date (2 slates):** parlays 1-1, -$32.49 against an expected -$2.05. Pick'ems 5-1. Season: parlays 21-5, +$253.71 against an expected -$30.66.
+**Underdog/fade scorecard:** still empty.
+**Line history:** +2,758 graded rows from the 12-08 snapshot (84 prop rungs void). 94 games. The rebuilt grader matched all 4,635 stored 12-07 rows. legs.csv is 18.2 MB, so `legs-2.csv` starts next time it would pass 20 MB (about two more big slates). Calibration (n / games or player-games / hit / implied):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 3167 / 94 / 62.2 / 65.8 | 5834 / 1116 / 61.5 / 65.1 |
+| -250..-399 | 2662 / 94 / 73.6 / 75.8 | 3478 / 1075 / 72.0 / 75.7 |
+| -400..-649 | 2241 / 94 / 81.2 / 83.1 | 2696 / 1023 / 80.1 / 83.3 |
+| <=-650 | 2413 / 94 / 89.3 / 91.0 | 5568 / 1078 / 89.5 / 92.4 |
+
+- **Prop shades re-measured and kept:** x 61.5/65.1, 72.0/75.7, 80.1/83.3, 89.5/92.4 (-2.6 to -3.6 SE by player-games). Team buckets -0.5 to -0.7 SE by games: no shade. Game-total Over shade kept at 65.8/74.8 (-2.0 SE by games). Dog spread rungs 80.9% vs 76.2%, Unders 73.9 vs 75.1, team-total Overs 67.0 vs 73.3, favorites' spread rungs 61.8 vs 70.5.
+**What shaped the 12-10 slate**
+- **The first full 2+2+3 slate since 12-02, with no game reused.** On 13 games, five had dog cushions with DK 3+ points under the other books (MIL, CHI, LAC, SAC, UTA). The 4b rule (a 3-leg can't be all team legs) and the 60% team rule together set exactly two props: Towns (big) and Booker (guard).
+- **Second stable board in a row:** no `cg` decay on any chosen leg between 15:05 and 15:44, and Pinnacle didn't move against any chosen side. The one sharp move (CHI-ORL total +1) knocked out the Under 239.5 in favor of the Bulls cushion.
+- **Stakes:** $100 Jazz +18.5 / Bucks +21.5 (P 0.711, EV -0.8%), $50 Bulls +19.5 / Booker 20+ P+A (P 0.716), $50 Clippers +21.5 / Kings +20.5 / Towns 12+ R+A (P 0.551). Sacramento (lost four of five by 13-19) is the leg to watch. If it loses to a blowout, add a form-based cushion veto: a dog that lost its last several games by more than the cushion's margin.
