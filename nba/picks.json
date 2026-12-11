@@ -1,6 +1,26 @@
 {
   "slates": [
     {
+      "id": "2026-12-11-nba",
+      "sport": "nba",
+      "label": "NBA picks: Fri Dec 11",
+      "made": "2026-12-11T15:50:45Z",
+      "week": 8,
+      "note": "One game tonight, the NBA Cup final (Spurs vs Celtics in Indianapolis), so there are no parlays, only the pick'em. Spurs at 55% as the market favorite in a coin flip. Wembanyama is questionable (knee contusion), and the late swap will flip to Boston if he's ruled out and the line moves past even.",
+      "parlays": [],
+      "pickem": [
+        {
+          "ev": "dbacd94b21acb42d8ed42a76ed0f7a73",
+          "home": "Boston Celtics",
+          "away": "San Antonio Spurs",
+          "t": "2026-12-12T01:10:00Z",
+          "w": "San Antonio Spurs",
+          "conf": 0.55,
+          "why": "Coin flip at 54.6% Pinnacle no-vig (down from about 58% before Wembanyama was listed questionable), so we take the market favorite; ratings have the Spurs 2.4 points better at full strength."
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-nba",
       "sport": "nba",
       "label": "NBA picks: Thu Dec 10",
