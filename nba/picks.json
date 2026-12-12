@@ -1,6 +1,89 @@
 {
   "slates": [
     {
+      "id": "2026-12-12-nba",
+      "sport": "nba",
+      "label": "NBA picks: Sat Dec 12",
+      "made": "2026-12-12T15:35:44Z",
+      "week": 8,
+      "note": "Pick'ems only: across two full odds pulls the best 2-leg parlay on an 8-game board priced 0.958 x payout, under the 0.97 profit floor, because no DK leg was 3+ points cheaper than the other books today. All eight pick'ems are market favorites; six are coin flips.",
+      "parlays": [],
+      "pickem": [
+        {
+          "ev": "2bc28d93b1ed10f1fe59e33cbcff8120",
+          "home": "Memphis Grizzlies",
+          "away": "Milwaukee Bucks",
+          "t": "2026-12-12T22:10:00Z",
+          "w": "Memphis Grizzlies",
+          "conf": 0.76,
+          "why": "Pinnacle no-vig 75.7% and the ratings model has Memphis +11.5 at home; Milwaukee is without Kuzma and Turner, and Trent is questionable."
+        },
+        {
+          "ev": "60f59ebe9a78cc2431a8f7222a5c2c4b",
+          "home": "Washington Wizards",
+          "away": "Charlotte Hornets",
+          "t": "2026-12-13T00:10:00Z",
+          "w": "Charlotte Hornets",
+          "conf": 0.5,
+          "why": "Coin flip: Pinnacle has Charlotte 50.5% (-107/-103), so we take the market favorite even though ratings lean Washington by 2.6; no fresh news either way."
+        },
+        {
+          "ev": "ce52f05acc97569d227181b0b9bc145d",
+          "home": "Philadelphia 76ers",
+          "away": "Orlando Magic",
+          "t": "2026-12-13T00:40:00Z",
+          "w": "Philadelphia 76ers",
+          "conf": 0.56,
+          "why": "Coin flip at 56.1% Pinnacle no-vig (down from 57.2% this morning as Orlando money came in); Jaylen Brown and Dean Wade are out, already priced, so we take the market favorite."
+        },
+        {
+          "ev": "85fb474afed9c2bc86f25ee774cce375",
+          "home": "Cleveland Cavaliers",
+          "away": "Golden State Warriors",
+          "t": "2026-12-13T01:10:00Z",
+          "w": "Cleveland Cavaliers",
+          "conf": 0.56,
+          "why": "Coin flip at 56.4% Pinnacle no-vig; Golden State has Draymond Green, Melton and Bassey questionable, and ratings lean the Warriors (+3.4) only at full strength."
+        },
+        {
+          "ev": "107805571c077145074f4d64f1f3fc7d",
+          "home": "Miami Heat",
+          "away": "New York Knicks",
+          "t": "2026-12-13T01:40:00Z",
+          "w": "Miami Heat",
+          "conf": 0.55,
+          "why": "Coin flip at 54.4% Pinnacle no-vig at home, ratings Miami +3.4; the Knicks are without McBride and Clarkson, with Anunoby questionable."
+        },
+        {
+          "ev": "8a13fda6e93d0296138ec932e27ce4c7",
+          "home": "Phoenix Suns",
+          "away": "Minnesota Timberwolves",
+          "t": "2026-12-13T02:10:00Z",
+          "w": "Minnesota Timberwolves",
+          "conf": 0.53,
+          "why": "Coin flip at 53.1% Pinnacle no-vig with ratings Minnesota +6.0 on the road; LaMelo Ball and Edwards stay out (priced), Phoenix has Kennard doubtful."
+        },
+        {
+          "ev": "35922eac8c75252400466bad9209f15b",
+          "home": "Utah Jazz",
+          "away": "Denver Nuggets",
+          "t": "2026-12-13T02:40:00Z",
+          "w": "Denver Nuggets",
+          "conf": 0.68,
+          "why": "Pinnacle no-vig 68.1% at Utah (up from 65.7% this morning); ratings make it closer (Utah +1.8) after Denver lost four of six, but the market and Utah's questionable Nurkic keep it Denver."
+        },
+        {
+          "ev": "eb651a48ccd86464f3eb0a41dd67d465",
+          "home": "Portland Trail Blazers",
+          "away": "Atlanta Hawks",
+          "t": "2026-12-13T03:10:00Z",
+          "w": "Portland Trail Blazers",
+          "conf": 0.52,
+          "why": "Coin flip at 52.1% Pinnacle no-vig at home with ratings Portland +1.5; Holiday is out and Lillard doubtful, while Atlanta is without McCollum and Dort."
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-nba",
       "sport": "nba",
       "label": "NBA picks: Fri Dec 11",

@@ -410,3 +410,23 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 **What shaped the 12-11 slate: pick'ems only**
 - **One game, the NBA Cup final (Spurs vs Celtics at Hinkle Fieldhouse, neutral site),** so section 1 allows no parlays.
 - **Wembanyama is questionable (left knee contusion, new after he played 35 minutes in the 12-08 semi).** DK moved SAS -155 -> -130 after the news; Pinnacle has SAS 0.548. That's a coin flip, so we take the market favorite, San Antonio. The ratings model (SAS +2.4 neutral with a healthy roster) agrees only if he plays, so the late swap should flip to Boston if he's ruled out and Pinnacle moves past 50%.
+
+## 2026-12-12 (Sat, week 8): grading 2026-12-11-nba
+**Record:** pick'ems only, **0-1** against 0.55 expected. San Antonio 0.55 ✗: Boston won the Cup final 94-84. Wembanyama played (39 min, 30 pts) and the close moved toward the Spurs (Pinnacle 0.546 -> 0.561, DK -130 -> -142), so this miss came from neither news nor price. It was a coin flip that landed on the other side. No parlays, so no CLV.
+- Coin flips: season 14-18 over 32 picks against 17.3 expected (-1.2 SE). That's still inside noise, and the backtest says the 50-55% band is a true coin flip (50.2%). The market-favorite rule stays.
+- Week 8 pick'ems 11-9. Season 65-43 against 72.0 expected. 0.65+ picks are still calibrated (41-16 against 43.0).
+- Week 8 parlays (4 slates): 4-1, +$63.48 against an expected -$5.45. Season: parlays 24-5, +$349.68 against an expected -$34.06.
+**Line history:** +1,207 graded rows from the 12-11 snapshot (0 void, 0 ungradable) went into `legs-2.csv`. The grader was rebuilt again and re-checked against the stored 12-10 rows: 15,269 of 15,269 matched by key, stat, result and close. 108 games are graded. Calibration (n / games or player-games / hit / implied / SE):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 3640 / 108 / 61.6 / 65.8 / -0.9 | 6792 / 1297 / 61.2 / 65.1 / -3.0 |
+| -250..-399 | 3056 / 108 / 73.1 / 75.8 / -0.7 | 4075 / 1251 / 71.9 / 75.7 / -3.2 |
+| -400..-649 | 2573 / 108 / 80.7 / 83.1 / -0.7 | 3124 / 1187 / 79.8 / 83.3 / -3.2 |
+| <=-650 | 2767 / 108 / 88.7 / 91.0 / -0.8 | 6480 / 1252 / 89.2 / 92.4 / -4.3 |
+
+- **Prop shades re-measured and kept** (x 61.2/65.1, 71.9/75.7, 79.8/83.3, 89.2/92.4). Team buckets are still under 2 SE by games, so there's no team shade.
+**What shaped the 12-12 slate: pick'ems only (8 games)**
+- **No DK leg was 3+ points cheaper than the other books.** Team rungs topped out at `cg` +2.0 to +2.9 (the backtest's -2.3% bucket), so the best pair was 0.958 x at 15:05 and 0.953 x at 15:35. Three of the last seven slates have now gone parlay-free on the floor. That's what the floor is for: the slates that did publish were built on `cg` 3-5 legs (28-3 this season).
+- The top prop, Clingan 12+ R+A (-1.4%), lost its `cg` edge between pulls (+2.1 -> +1.9). That's the third time a prop's DK edge has decayed within an hour.
+- Six of eight pick'ems are coin flips, all market favorites. The ratings model leaned against the market in two of them (WAS +2.6, GSW +3.4 at full strength), but without fresh news, as the rule requires.
