@@ -453,3 +453,4 @@
   - Nothing reached the 5-point (prop) or 3-point (team) threshold.
   - Not events: Davon Booth (IND RB) elevated; Dobbins (JAX) to be active; Tuten and P. Washington (JAX) Questionable; nflverse Week 14 (30 teams) Out/Doubtful skill players all already logged (incl. Antonio Williams, Luke McCaffrey); ESPN news since 15:40Z only rankings and the Aiyuk report.
   - Bets: none.
+- 2026-12-12 19:40 UTC: no new events (tracking skipped, last snapshot 1740Z under 3.5h old). ESPN injuries since 17:40Z only practice-squad elevations (Josh Kelly, Jawhar Jordan HOU; Harrison Bryant IND; K.J. Osborn TEN) and Questionable tags (DeAndre Carter DET, Tuten JAX); ESPN news since 17:40Z only fantasy rankings; nflverse Week 14 (30 teams) Out/Doubtful skill players all already logged; web search found nothing new.
