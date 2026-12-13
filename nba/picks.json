@@ -103,9 +103,9 @@
           "home": "Indiana Pacers",
           "away": "Detroit Pistons",
           "t": "2026-12-13T22:10:00Z",
-          "w": "Indiana Pacers",
-          "conf": 0.52,
-          "why": "Coin flip at 53.2% Pinnacle no-vig (up from 51.8% this morning); Detroit is without Cunningham and Duren, Haliburton is questionable, so we take the market favorite."
+          "w": "Detroit Pistons",
+          "conf": 0.53,
+          "why": "Flipped at the 4:25 PM ET late swap: Haliburton (calf) was ruled out on the 3:30 PM official report and Pinnacle moved from Indiana 53.2% to Detroit 52.6% no-vig (-117/+106), so we take the new market favorite in a coin flip. Detroit is still without Cunningham and Duren; Indiana also loses Furphy."
         },
         {
           "ev": "668bd6ef9185b18eeb7e2c05a9e32f55",
