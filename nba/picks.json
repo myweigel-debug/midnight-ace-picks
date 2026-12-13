@@ -1,6 +1,138 @@
 {
   "slates": [
     {
+      "id": "2026-12-13-nba",
+      "sport": "nba",
+      "label": "NBA picks: Sun Dec 13",
+      "made": "2026-12-13T15:37:55Z",
+      "week": 8,
+      "note": "Two team-leg parlays. DK is 3.4 points cheaper than the other books on the Raptors-Thunder Under 237.5 and Clippers +21.5, and 2.6 cheaper on Bulls +22.5. Only three games had legs that clear the profit floor, so both parlays share the Under (flagged; #2 is $50). No player prop cleared the floor next to a team leg. Brooklyn cushions were skipped because the Murphy/Poole-for-Porter trade is still pending.",
+      "parlays": [
+        {
+          "id": "2026-12-13-nba-1",
+          "stake": 100,
+          "prob": 0.7,
+          "ev": -0.008,
+          "why": "Raptors-Thunder Under 237.5 (-464): the main total is 221 at Pinnacle and both teams are short-handed (no Kawhi, Holmgren, J. Williams or Wallace), so it needs a game 16+ over the number; fair 82.0% vs 80.4% no-vig, DK 3.4 points cheaper than the 3 other books. Clippers +21.5 (-600): Pinnacle has SAS -7.5 with Fox out and Wembanyama and Harper questionable; LA has failed the spread by 12+ only 2 of 18 times as a dog; fair 85.3% vs 83.9%, DK 3.4 points cheaper. Joint 0.700 at 1.418x (0.992 of break-even).",
+          "legs": [
+            {
+              "ev": "61b7d7b7751ca34c201d398804342eea",
+              "home": "Oklahoma City Thunder",
+              "away": "Toronto Raptors",
+              "t": "2026-12-13T20:40:00Z",
+              "mk": "alternate_totals",
+              "n": "Under",
+              "p": 237.5,
+              "o": -464,
+              "fair": 0.82,
+              "cg": 3.4
+            },
+            {
+              "ev": "ad23131e87eabaccf5cc629e9f93d8e3",
+              "home": "San Antonio Spurs",
+              "away": "Los Angeles Clippers",
+              "t": "2026-12-14T00:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Los Angeles Clippers",
+              "p": 21.5,
+              "o": -600,
+              "fair": 0.853,
+              "cg": 3.4
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-nba-2",
+          "stake": 50,
+          "prob": 0.655,
+          "ev": -0.027,
+          "why": "Same Under 237.5 (fair 82.0%) paired with Bulls +22.5 (-448): Pinnacle has HOU -10.5 and the line didn't move between pulls; Chicago has lost by 23+ in 4 of 23 games, close to the modeled 20%; fair 79.8% vs 79.1% no-vig, DK 2.6 points cheaper than 6 books. Joint 0.655 at 1.487x (0.973). $50 because it reuses the Under to reach the two-parlay minimum.",
+          "legs": [
+            {
+              "ev": "61b7d7b7751ca34c201d398804342eea",
+              "home": "Oklahoma City Thunder",
+              "away": "Toronto Raptors",
+              "t": "2026-12-13T20:40:00Z",
+              "mk": "alternate_totals",
+              "n": "Under",
+              "p": 237.5,
+              "o": -464,
+              "fair": 0.82,
+              "cg": 3.4
+            },
+            {
+              "ev": "668bd6ef9185b18eeb7e2c05a9e32f55",
+              "home": "Chicago Bulls",
+              "away": "Houston Rockets",
+              "t": "2026-12-13T23:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Chicago Bulls",
+              "p": 22.5,
+              "o": -448,
+              "fair": 0.798,
+              "cg": 2.6
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "e7d2881a1bd0c61f732933569147c0e1",
+          "home": "Brooklyn Nets",
+          "away": "Boston Celtics",
+          "t": "2026-12-13T20:10:00Z",
+          "w": "Boston Celtics",
+          "conf": 0.73,
+          "why": "Pinnacle no-vig 73.1% and ratings Boston +10 on the road; even with George and Queta questionable to rest, Brooklyn is mid-trade (Porter Jr. and Mann gone, Murphy III and Poole pending)."
+        },
+        {
+          "ev": "61b7d7b7751ca34c201d398804342eea",
+          "home": "Oklahoma City Thunder",
+          "away": "Toronto Raptors",
+          "t": "2026-12-13T20:40:00Z",
+          "w": "Oklahoma City Thunder",
+          "conf": 0.62,
+          "why": "Pinnacle no-vig 63.1% at home; ratings only OKC +1.6 without Holmgren and J. Williams, but Toronto is without Kawhi Leonard."
+        },
+        {
+          "ev": "da1f721bc9aa6db90dd73d1f7796417b",
+          "home": "Indiana Pacers",
+          "away": "Detroit Pistons",
+          "t": "2026-12-13T22:10:00Z",
+          "w": "Indiana Pacers",
+          "conf": 0.52,
+          "why": "Coin flip at 53.2% Pinnacle no-vig (up from 51.8% this morning); Detroit is without Cunningham and Duren, Haliburton is questionable, so we take the market favorite."
+        },
+        {
+          "ev": "668bd6ef9185b18eeb7e2c05a9e32f55",
+          "home": "Chicago Bulls",
+          "away": "Houston Rockets",
+          "t": "2026-12-13T23:10:00Z",
+          "w": "Houston Rockets",
+          "conf": 0.78,
+          "why": "Pinnacle no-vig 77.6% and ratings Houston +10.7 on the road; Chicago is without Powell and Wilson, and Houston has nobody on the injury report."
+        },
+        {
+          "ev": "ad23131e87eabaccf5cc629e9f93d8e3",
+          "home": "San Antonio Spurs",
+          "away": "Los Angeles Clippers",
+          "t": "2026-12-14T00:10:00Z",
+          "w": "San Antonio Spurs",
+          "conf": 0.72,
+          "why": "Pinnacle no-vig 71.3% and ratings SAS +12.7; Fox is out and Wembanyama questionable (hip), which keeps the line at only -7.5 against a 5-18 Clippers team."
+        },
+        {
+          "ev": "06790e6c20f16ac2be8cda9f8a0f53a5",
+          "home": "Sacramento Kings",
+          "away": "New Orleans Pelicans",
+          "t": "2026-12-14T02:10:00Z",
+          "w": "New Orleans Pelicans",
+          "conf": 0.61,
+          "why": "Pinnacle no-vig 61.3% on the road; Sacramento is 3-20 with Keegan Murray questionable, and the Pelicans add Porter Jr. and Mann from the Brooklyn trade."
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-nba",
       "sport": "nba",
       "label": "NBA picks: Sat Dec 12",

@@ -430,3 +430,24 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **No DK leg was 3+ points cheaper than the other books.** Team rungs topped out at `cg` +2.0 to +2.9 (the backtest's -2.3% bucket), so the best pair was 0.958 x at 15:05 and 0.953 x at 15:35. Three of the last seven slates have now gone parlay-free on the floor. That's what the floor is for: the slates that did publish were built on `cg` 3-5 legs (28-3 this season).
 - The top prop, Clingan 12+ R+A (-1.4%), lost its `cg` edge between pulls (+2.1 -> +1.9). That's the third time a prop's DK edge has decayed within an hour.
 - Six of eight pick'ems are coin flips, all market favorites. The ratings model leaned against the market in two of them (WAS +2.6, GSW +3.4 at full strength), but without fresh news, as the rule requires.
+
+## 2026-12-13 (Sun, week 8): grading 2026-12-12-nba
+**Record:** pick'ems only, **5-3** against 4.66 expected. Hits: MEM 0.76 (by 33), CHA 0.50 (by 6), MIA 0.55 (by 6), MIN 0.53 (by 12), DEN 0.68 (by 14). Misses: PHI 0.56 (Orlando by 18; Pinnacle had already drifted to 0.533 at close as Orlando money came in, so the market saw some of it but still had PHI favored), CLE 0.56 (Golden State by 10 even with Green ruled out late, which helped Cleveland; variance), POR 0.52 (Atlanta by 7; closed 0.522, a pure coin flip). All eight were market favorites, and no miss came from news we had and ignored. No parlays, so no CLV.
+- Coin flips 3-3 tonight; season **17-21 over 38** against about 20.5 expected (-1.1 SE). Still noise, and the backtest says the 50-55% band is 50.2%. The market-favorite rule stays.
+- 0.65+ picks 2-0; season 43-16 against 44.4 expected (calibrated).
+- **Week 8 is complete (Dec 7-13, 6 slates before today's):** parlays 4-1, +$63.48 against an expected -$5.45; pick'ems 16-12. The full weekly review is tomorrow's Monday run. Season: parlays 24-5, +$349.68; pick'ems 70-46 against 76.7 expected.
+**Line history:** +9,399 graded rows from the 12-12 snapshot went into `legs-2.csv` (207 prop rungs void for DNPs, 0 team rungs ungradable). The grader was rebuilt again and re-checked: 1,207 of 1,207 stored 12-11 rows matched exactly; on 12-10, 15,191 of 15,269 matched and the 78 differences are all ESPN box-score stat corrections (assists reassigned, e.g. Anthony Davis P+A 22 -> 21), not grader errors. 117 games are graded. Calibration (n / games or player-games / hit / implied / SE):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 3902 / 116 / 61.3 / 65.8 / -1.0 | 7346 / 1397 / 61.1 / 65.2 / -3.2 |
+| -250..-399 | 3278 / 116 / 72.5 / 75.8 / -0.8 | 4409 / 1346 / 71.7 / 75.7 / -3.4 |
+| -400..-649 | 2763 / 116 / 80.3 / 83.1 / -0.8 | 3375 / 1277 / 79.4 / 83.3 / -3.7 |
+| <=-650 | 2972 / 116 / 88.3 / 91.0 / -1.0 | 7011 / 1353 / 88.9 / 92.4 / -4.9 |
+
+- **Prop shades re-measured and updated** to x 61.1/65.2, 71.7/75.7, 79.4/83.3, 88.9/92.4. Team buckets are still under 2 SE by games: no team shade. Picked legs unchanged at 53-6 (59 legs) against a summed fair of 48.10.
+**What shaped the 12-13 slate (6 games, two team-leg parlays)**
+- **Only three games had legs that clear the floor:** the Raptors-Thunder Under ladder (`cg` +3.0..+3.4), the Clippers dog cushions (+3.0..+3.5) and Bulls +22.5 (+2.6). Every pair that clears 0.97 uses two of those three games, so the two parlays share one leg (the Under 237.5), which is the 12-06 pattern again. The 3-leg (Under + LAC + CHI, 0.98 x) is all team legs, which 4b forbids, and no prop fits under the floor (best was LaVine at -3.2%, vetoed anyway for Keegan Murray Q).
+- **Trade veto (new):** Brooklyn's cushions (+18.5..+20.5, `cg` +3.1..+3.4) were the other cheap legs, but the Nets sent Porter Jr. (their 38-minute starter) and Mann to New Orleans on 12-11. Murphy III and Poole are listed "available, trade pending". A dog whose rotation depends on a pending trade is the same risk as a questionable starter, so no cushions on BKN (and nothing from NOP either). Lift this once the new rotation has played a game.
+- **Stable board for the third straight run:** between 15:06 and 15:36 no chosen leg's `cg` decayed (Clippers +21.5 went +3.0 -> +3.4), Pinnacle moved toward the Clippers (+7.5 -101 -> +101), and the TOR-OKC total held at 221. The 10:30 AM injury report had no changes from 10:00.
+- **Stakes:** #1 at $100 (EV -0.8%, P 0.700, no own-team questionables on either leg). #2 at $50 (EV -2.7%, reuses the Under). If the Under fails, the day is 0-2.
