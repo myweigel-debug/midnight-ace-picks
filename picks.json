@@ -1,6 +1,419 @@
 {
  "slates": [
   {
+   "id": "2026-12-08-sun",
+   "label": "Sunday picks",
+   "made": "2026-12-13T12:06:25Z",
+   "week": 14,
+   "note": "Week 14 Sunday: four 2-leg parlays at $50. Honest pricing is thin again: only the two pairs built on Kenyon Sadiq Under 2.5 receptions (DK -178, the cheapest book, vs a sharp move to -223 at Pinnacle) clear the 0.97 profit floor (0.992 and 0.986); the other two (0.961, 0.954) are the Sunday minimum. All three bonus parlays are omitted on their EV guards (best 5-leg -7.5%, best moneyline 5-leg -10.25%), and no QB or RB leg came close to the floor.",
+   "parlays": [
+    {
+     "id": "2026-12-08-sun-1",
+     "stake": 50,
+     "prob": 0.6003,
+     "ev": -0.0079,
+     "why": "Bears ML (CHI@MIA) fair 0.919 = Pinnacle no-vig, DK -1720 at the re-poll; the market firmed toward Chicago all week (Pinnacle -1784 to -1960), Miami starts McCord with Willis only just back from IR, 18 mph wind hurts the weaker passing team. Kenyon Sadiq Under 2.5 receptions (DEN@NYJ) fair 0.653 = Pinnacle no-vig at -223/+173; DK -178 is the cheapest of 7 books (others -190 to -200, cg +2.0) and Pinnacle moved from -194 to -223 toward the Under this week; Sadiq has 2 or fewer catches in 8 of 12 games on 35-58% snaps and WR Omar Cooper Jr. returns. P x payout 0.992; expected cost about 3% team + ~0 for an Under priced at the sharp number.",
+     "legs": [
+      {
+       "ev": "2c6added7199a59f1e9dae8492c29da4",
+       "home": "Miami Dolphins",
+       "away": "Chicago Bears",
+       "t": "2026-12-13T18:00:00Z",
+       "mk": "h2h",
+       "n": "Chicago Bears",
+       "o": -1720,
+       "fair": 0.9188,
+       "cg": 0.7
+      },
+      {
+       "ev": "5185ace33aebc87d39074147940f2fa5",
+       "home": "New York Jets",
+       "away": "Denver Broncos",
+       "t": "2026-12-13T18:00:00Z",
+       "mk": "player_receptions",
+       "n": "Under",
+       "d": "Kenyon Sadiq",
+       "p": 2.5,
+       "o": -178,
+       "fair": 0.6534,
+       "cg": 2.0
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-sun-2",
+     "stake": 50,
+     "prob": 0.582,
+     "ev": -0.014,
+     "why": "49ers +8.5 (LAR@SF) fair 0.891 vs 0.889 consensus (5 books, cg +2.6); history at -5.5 puts it at 0.885-0.902 in every window, and the market moved toward SF all week (ML -207 to -250). Kenyon Sadiq Under 2.5 receptions as in parlay 1 (fair 0.653, DK -178 vs Pinnacle -223). P x payout 0.986; Sadiq sits in two parlays, the 2-parlay cap.",
+     "legs": [
+      {
+       "ev": "6174916c7e2df8d1b80a88cfbd259d44",
+       "home": "San Francisco 49ers",
+       "away": "Los Angeles Rams",
+       "t": "2026-12-13T21:25:00Z",
+       "mk": "alternate_spreads",
+       "n": "San Francisco 49ers",
+       "p": 8.5,
+       "o": -1180,
+       "fair": 0.8908,
+       "cg": 2.0
+      },
+      {
+       "ev": "5185ace33aebc87d39074147940f2fa5",
+       "home": "New York Jets",
+       "away": "Denver Broncos",
+       "t": "2026-12-13T18:00:00Z",
+       "mk": "player_receptions",
+       "n": "Under",
+       "d": "Kenyon Sadiq",
+       "p": 2.5,
+       "o": -178,
+       "fair": 0.6534,
+       "cg": 2.0
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-sun-3",
+     "stake": 50,
+     "prob": 0.5912,
+     "ev": -0.0392,
+     "why": "Ravens +8.5 (TB@BAL) fair 0.825 vs 0.820 consensus (7 books, DK 2.6 pts cheaper); history 0.83-0.86. It is the opposite side of Thursday's Buccaneers +10.5, so the two form a middle, not a double. Eagles +3.5 (IND@PHI) fair 0.717 vs Pinnacle 0.715; Richardson starts for Indy, but Philadelphia is missing three corners, and the line moved away from PHI early in the week before going flat, so this is the weaker leg. P x payout 0.961: under the 0.97 floor, published as the Sunday 4-parlay minimum at $50.",
+     "legs": [
+      {
+       "ev": "bec99e2f2b4c80e345731d69ee38d831",
+       "home": "Baltimore Ravens",
+       "away": "Tampa Bay Buccaneers",
+       "t": "2026-12-13T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Baltimore Ravens",
+       "p": 8.5,
+       "o": -528,
+       "fair": 0.8248,
+       "cg": 2.6
+      },
+      {
+       "ev": "45203f985f8d1567ad19b0617dd267f8",
+       "home": "Philadelphia Eagles",
+       "away": "Indianapolis Colts",
+       "t": "2026-12-13T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Philadelphia Eagles",
+       "p": 3.5,
+       "o": -273,
+       "fair": 0.7168,
+       "cg": 0.8
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-sun-4",
+     "stake": 50,
+     "prob": 0.7578,
+     "ev": -0.0463,
+     "why": "Bears ML (CHI@MIA, fair 0.919 = Pinnacle no-vig) with Ravens +8.5 (TB@BAL, fair 0.825 vs 0.820 consensus, DK 2.6 pts cheaper; the middle against Thursday's Buccaneers +10.5). At the 12:05Z re-poll this pair (P 0.758, P x payout 0.954) beat Bears ML / Bills +3.5 (0.942). Under the 0.97 floor, published only as the Sunday 4-parlay minimum at $50; both legs appear in one other parlay (the 2-parlay cap).",
+     "legs": [
+      {
+       "ev": "2c6added7199a59f1e9dae8492c29da4",
+       "home": "Miami Dolphins",
+       "away": "Chicago Bears",
+       "t": "2026-12-13T18:00:00Z",
+       "mk": "h2h",
+       "n": "Chicago Bears",
+       "o": -1720,
+       "fair": 0.9188,
+       "cg": 0.7
+      },
+      {
+       "ev": "bec99e2f2b4c80e345731d69ee38d831",
+       "home": "Baltimore Ravens",
+       "away": "Tampa Bay Buccaneers",
+       "t": "2026-12-13T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Baltimore Ravens",
+       "p": 8.5,
+       "o": -528,
+       "fair": 0.8248,
+       "cg": 2.6
+      }
+     ]
+    }
+   ],
+   "pickem": [
+    {
+     "ev": "f7fba6b1804e02292ee0ce4738484258",
+     "home": "Cleveland Browns",
+     "away": "Atlanta Falcons",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Cleveland Browns",
+     "conf": 0.61,
+     "why": "Market favorite: Pinnacle no-vig 61%, history-shaded 61%."
+    },
+    {
+     "ev": "bec99e2f2b4c80e345731d69ee38d831",
+     "home": "Baltimore Ravens",
+     "away": "Tampa Bay Buccaneers",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Baltimore Ravens",
+     "conf": 0.56,
+     "why": "Near coin flip; market favorite: Pinnacle no-vig 55%, history-shaded 56%."
+    },
+    {
+     "ev": "dcc7b377d3b3ec990304612bbef47d3d",
+     "home": "Carolina Panthers",
+     "away": "New Orleans Saints",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Carolina Panthers",
+     "conf": 0.7,
+     "why": "Market favorite: Pinnacle no-vig 69%."
+    },
+    {
+     "ev": "2c6added7199a59f1e9dae8492c29da4",
+     "home": "Miami Dolphins",
+     "away": "Chicago Bears",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Chicago Bears",
+     "conf": 0.92,
+     "why": "Market favorite: Pinnacle no-vig 92%."
+    },
+    {
+     "ev": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
+     "home": "Cincinnati Bengals",
+     "away": "Kansas City Chiefs",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Kansas City Chiefs",
+     "conf": 0.57,
+     "why": "Near coin flip; market favorite: Pinnacle no-vig 57%, history-shaded 57%."
+    },
+    {
+     "ev": "5185ace33aebc87d39074147940f2fa5",
+     "home": "New York Jets",
+     "away": "Denver Broncos",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Denver Broncos",
+     "conf": 0.6,
+     "why": "Market favorite: Pinnacle no-vig 60%, history-shaded 60%."
+    },
+    {
+     "ev": "a31f461ccd92e1072f23ccfae281ae9a",
+     "home": "Detroit Lions",
+     "away": "Tennessee Titans",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Detroit Lions",
+     "conf": 0.79,
+     "why": "Market favorite: Pinnacle no-vig 79%."
+    },
+    {
+     "ev": "5dc9cb8fba610d682dc670ae4e7d59f3",
+     "home": "Washington Commanders",
+     "away": "Houston Texans",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Houston Texans",
+     "conf": 0.6,
+     "why": "Market favorite: Pinnacle no-vig 60%, history-shaded 60%."
+    },
+    {
+     "ev": "45203f985f8d1567ad19b0617dd267f8",
+     "home": "Philadelphia Eagles",
+     "away": "Indianapolis Colts",
+     "t": "2026-12-13T18:00:00Z",
+     "w": "Philadelphia Eagles",
+     "conf": 0.59,
+     "why": "Market favorite: Pinnacle no-vig 58%, history-shaded 59%."
+    },
+    {
+     "ev": "484c491dc1dee090d740ba077b7d9709",
+     "home": "Las Vegas Raiders",
+     "away": "Los Angeles Chargers",
+     "t": "2026-12-13T21:05:00Z",
+     "w": "Las Vegas Raiders",
+     "conf": 0.61,
+     "why": "Market favorite: Pinnacle no-vig 61%."
+    },
+    {
+     "ev": "6174916c7e2df8d1b80a88cfbd259d44",
+     "home": "San Francisco 49ers",
+     "away": "Los Angeles Rams",
+     "t": "2026-12-13T21:25:00Z",
+     "w": "San Francisco 49ers",
+     "conf": 0.69,
+     "why": "Market favorite: Pinnacle no-vig 69%."
+    },
+    {
+     "ev": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+     "home": "Seattle Seahawks",
+     "away": "New York Giants",
+     "t": "2026-12-13T21:25:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.79,
+     "why": "Market favorite: Pinnacle no-vig 78%, history-shaded 79%."
+    },
+    {
+     "ev": "c4877c048defcb80e0ab37c0688f37f6",
+     "home": "Green Bay Packers",
+     "away": "Buffalo Bills",
+     "t": "2026-12-14T01:20:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.58,
+     "why": "Near coin flip; market favorite: Pinnacle no-vig 57%, history-shaded 58%."
+    },
+    {
+     "ev": "690e2ee2ed5f0875f7cbaecdc51373f5",
+     "home": "Jacksonville Jaguars",
+     "away": "Pittsburgh Steelers",
+     "t": "2026-12-15T01:15:00Z",
+     "w": "Jacksonville Jaguars",
+     "conf": 0.71,
+     "why": "Market favorite: Pinnacle no-vig 72%."
+    },
+    {
+     "ev": "790af233087803c297861901ffa271d7",
+     "home": "Los Angeles Chargers",
+     "away": "San Francisco 49ers",
+     "t": "2026-12-18T01:15:00Z",
+     "w": "San Francisco 49ers",
+     "conf": 0.88,
+     "why": "Market favorite: 3-book consensus no-vig 88%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "171aba127aaad3dcbe32a02fc194eb32",
+     "home": "Philadelphia Eagles",
+     "away": "Seattle Seahawks",
+     "t": "2026-12-19T22:00:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.78,
+     "why": "Market favorite: 3-book consensus no-vig 78%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "784568b1df055bf7eb8780c110d5e910",
+     "home": "Buffalo Bills",
+     "away": "Chicago Bears",
+     "t": "2026-12-20T01:20:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.53,
+     "why": "Near coin flip; market favorite: 3-book consensus no-vig 53%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "5931eee49f5f2656a5344e1388a68816",
+     "home": "Washington Commanders",
+     "away": "Atlanta Falcons",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Washington Commanders",
+     "conf": 0.67,
+     "why": "Market favorite: 3-book consensus no-vig 67%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "2f4b1899c1c278947920e0254b682d90",
+     "home": "Pittsburgh Steelers",
+     "away": "Baltimore Ravens",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Pittsburgh Steelers",
+     "conf": 0.58,
+     "why": "Near coin flip; market favorite: 3-book consensus no-vig 58%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "000fc688beb4fc004ecdad115d9adb1c",
+     "home": "Carolina Panthers",
+     "away": "Cincinnati Bengals",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Cincinnati Bengals",
+     "conf": 0.62,
+     "why": "Market favorite: 3-book consensus no-vig 62%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "1cb23c83ae4af84cffcdae6b31d06e83",
+     "home": "New York Giants",
+     "away": "Cleveland Browns",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "New York Giants",
+     "conf": 0.57,
+     "why": "Near coin flip; market favorite: 3-book consensus no-vig 57%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "99719df35bc2efdcc72096f865ed8841",
+     "home": "Green Bay Packers",
+     "away": "Miami Dolphins",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Green Bay Packers",
+     "conf": 0.88,
+     "why": "Market favorite: 3-book consensus no-vig 88%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "29211b6e78461220a2833184233f70e5",
+     "home": "Houston Texans",
+     "away": "Jacksonville Jaguars",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Jacksonville Jaguars",
+     "conf": 0.52,
+     "why": "Near coin flip; market favorite: 3-book consensus no-vig 52%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "3b696c07ff6a1ef461d023a73db17584",
+     "home": "Tennessee Titans",
+     "away": "Indianapolis Colts",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Tennessee Titans",
+     "conf": 0.55,
+     "why": "Near coin flip; market favorite: 3-book consensus no-vig 55%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "e15a91cebf3480ff0b93b4fbacb09797",
+     "home": "Tampa Bay Buccaneers",
+     "away": "New Orleans Saints",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Tampa Bay Buccaneers",
+     "conf": 0.69,
+     "why": "Market favorite: 3-book consensus no-vig 69%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+     "home": "Arizona Cardinals",
+     "away": "New York Jets",
+     "t": "2026-12-20T21:05:00Z",
+     "w": "New York Jets",
+     "conf": 0.6,
+     "why": "Market favorite: 3-book consensus no-vig 60%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "77396e9d565860fbfd05779028223a8a",
+     "home": "Los Angeles Rams",
+     "away": "Dallas Cowboys",
+     "t": "2026-12-20T21:25:00Z",
+     "w": "Los Angeles Rams",
+     "conf": 0.71,
+     "why": "Market favorite: 3-book consensus no-vig 71%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "9f507007b9c0a7082c1471a5fa841336",
+     "home": "Las Vegas Raiders",
+     "away": "Denver Broncos",
+     "t": "2026-12-20T21:25:00Z",
+     "w": "Denver Broncos",
+     "conf": 0.66,
+     "why": "Market favorite: 3-book consensus no-vig 66%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "b34897a0368d570291d44e176c0c2331",
+     "home": "Minnesota Vikings",
+     "away": "Detroit Lions",
+     "t": "2026-12-21T01:20:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.55,
+     "why": "Near coin flip; market favorite: 2-book consensus no-vig 55%; Week 15 line, will be re-picked."
+    },
+    {
+     "ev": "b2759105c27a25289ea1938f290c50fd",
+     "home": "Kansas City Chiefs",
+     "away": "New England Patriots",
+     "t": "2026-12-22T01:15:00Z",
+     "w": "Kansas City Chiefs",
+     "conf": 0.81,
+     "why": "Market favorite: 2-book consensus no-vig 81%; Week 15 line, will be re-picked."
+    }
+   ]
+  },
+  {
    "id": "2026-12-08-thu",
    "label": "Thursday picks",
    "made": "2026-12-10T20:14:12Z",

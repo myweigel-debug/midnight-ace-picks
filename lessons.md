@@ -424,3 +424,20 @@ These are the slates the owner's notes call "Week 9". ESPN numbers the Oct 29 - 
 3. **Check snap share before trusting a big DK discount on a prop.** Xavier Restrepo's 10+/20+ yards were 7 pts cheaper at DK than at 4 books, the biggest prop gap on the board, but he played 6-52% of snaps over the last 4 games. The discount is pricing role uncertainty, not a mistake.
 4. **Exclude Tuesday's games by home team, not by the team name in the leg.** A first-pass filter keyed on "Kansas City Chiefs" missed KC@CIN, because Cincinnati is the home team, and KC sides showed up in the search. The filter now uses the home team.
 5. **The board was thin for the sixth straight early-week slate** (best pair 0.962, best pair meeting the 0.58 target 0.957). Both parlays are $50, and both are under the floor at about 0.954.
+
+## 2026-12-13 review (Sunday run, ESPN Week 14)
+**Week 14 so far:** only MIN@NE (Thu) is final: **Vikings 10, Patriots 9** (Cousins 266 yds on 38 attempts; DeVito 163 on 33).
+- **Parlays and legs:** none of the Tue/Thu legs were in that game, so nothing is settled. Open: tue-1 (Chiefs +10.5, Jaguars ML), tue-2 (Browns +3.5, Packers +11.5), thu-1 (Buccaneers +10.5, Commanders +11.5), thu-2 (Texans +8.5, Panthers ML).
+- **Pick'ems: 1-0.** MIN at 0.67 (Thursday's pick, the newest before kickoff) won by 1. **Season 62-24.** The near-coin-flip row stays 5-5.
+- **Interim line movement on the open Tue/Thu legs (DK at publish → DK this morning, not CLV):** toward us: Chiefs +10.5 (-720 → -910), Jaguars ML (-253 → -302), Buccaneers +10.5 (-401 → -415), Packers +11.5 (-413 → -453), Panthers ML (-245 → -257). Flat: Commanders +11.5. Away: Texans +8.5 (-630 → -589) and **Browns +3.5 (-391 → -298; no-vig 0.780 → 0.736)** after Quinshon Judkins was ruled out (concussion) on Thursday. That is the news risk the Tue/Thu rules exist for, on a team leg this time.
+- **CLV:** no new stamped legs. **News bets:** none placed in Week 14.
+
+**Line history:** +2,036 graded rows for MIN@NE from the 2026-12-08 tue/thu snapshots went to history/legs-2.csv (434 TD/longest/ungradable rows skipped; halves graded from nflverse play-by-play quarter scores).
+- In this one 10-9 game, team legs hit far under implied (-650+ 76% vs 94%, -400s 68% vs 84%; every Over and every big favorite-side rung lost). Prop Overs ran about 1-6 pts under implied, in line with the running -4 pt haircut. One correlated low-scoring game, so no shading change.
+- **Prop Unders checked for the first time** (Weeks 10-13, deduped): 0.50-0.65 no-vig Unders hit 52.6% against a 52.8% market (846 rungs, 332 player-games). The Over haircut does not mirror onto Unders; Unders are priced at the no-vig market with no bonus.
+
+**Lessons applied this run**
+1. **A whole-market move with DK lagging is the cleanest prop edge on a thin board.** Kenyon Sadiq Under 2.5 receptions: Pinnacle went -194 → -223 and five other books sit at -190 to -200, while DK is still -178. Priced at Pinnacle's no-vig (no model shade), it is the only leg on the board above +1% EV, and it carries the two parlays that clear the floor. It is capped at 2 parlays. Grade whether "sharp book moved, DK didn't" legs beat their fair.
+2. **Open Tue/Thu exposure now covers 7 of 14 Sunday games** (CLE, KC, JAX, GB, TB, HOU/WAS, CAR). Same-direction sides there were excluded; opposite sides (Ravens +8.5 vs Buccaneers +10.5, Bills +3.5 vs Packers +11.5) were allowed because they form middles. The best team leg on the board (Browns +3.5, -0.9% EV) was passed for this reason. Two early-week slates that both lean on many games leave Sunday with a thinner pool.
+3. **Rain filter extended to team-total Overs** (Seahawks TT Over 17.5 was in the first pair list for a 47F light-rain game).
+4. **Bonus parlays omitted for the third straight Sunday** (best 5-leg prop/team build -7.5% vs the -6% guard; best moneyline build -10.25% vs -10%, with P(hit) only 0.08-0.13 against the 0.22 aim). The owner has not changed the guards, so the skip stands.
