@@ -8,7 +8,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 5 (Nov 16-22) | 6-2 | +$96.17 | -$10.00 | 18-8 (exp 17.9) | -1.45 pts (3 of 15 measurable legs positive) |
 | 6 (Nov 23-29) | 4-1 | +$13.85 | -$6.71 | 12-10 (exp 14.7) | -0.19 pts (4 of 9 legs positive) |
 | 7 (Nov 30-Dec 6) | 10-1 | +$176.18 | -$11.90 | 24-16 (exp 26.8) | -1.16 pts (3 of 22 legs positive) |
-| **Season** | **20-4** | **+$286.20** | **-$28.61** | **54-34 (exp 59.4)** | **-1.07 pts (10 of 46)** |
+| 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
+| **Season** | **26-5** | **+$415.83** | **-$36.21** | **74-48 (exp 80.6)** | **-1.55 pts (12 of 60)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -451,3 +452,26 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **Trade veto (new):** Brooklyn's cushions (+18.5..+20.5, `cg` +3.1..+3.4) were the other cheap legs, but the Nets sent Porter Jr. (their 38-minute starter) and Mann to New Orleans on 12-11. Murphy III and Poole are listed "available, trade pending". A dog whose rotation depends on a pending trade is the same risk as a questionable starter, so no cushions on BKN (and nothing from NOP either). Lift this once the new rotation has played a game.
 - **Stable board for the third straight run:** between 15:06 and 15:36 no chosen leg's `cg` decayed (Clippers +21.5 went +3.0 -> +3.4), Pinnacle moved toward the Clippers (+7.5 -101 -> +101), and the TOR-OKC total held at 221. The 10:30 AM injury report had no changes from 10:00.
 - **Stakes:** #1 at $100 (EV -0.8%, P 0.700, no own-team questionables on either leg). #2 at $50 (EV -2.7%, reuses the Under). If the Under fails, the day is 0-2.
+
+## 2026-12-14 (Mon, week 9): week 8 review and grading 2026-12-13-nba
+**12-13 record:** parlays **2-0, +$66.15** against an expected -$2.15. #1 ($100): Raptors-Thunder Under 237.5 ✓ (226) and Clippers +21.5 ✓ (lost by 5 in OT): +$41.81. #2 ($50): the same Under ✓ and Bulls +22.5 ✓ (won by 8): +$24.34. Legs 3-0 (distinct), all team legs. Pick'ems 4-2 against 3.99 expected: BOS 0.73 ✓, OKC 0.62 ✓, SAS 0.72 ✓, NOP 0.61 ✓; misses DET 0.53 (the late-swap coin flip after Haliburton was ruled out; Indiana won by 14) and HOU 0.78 (Chicago by 8; the close moved further toward Houston, Pinnacle -375, so a plain upset).
+**CLV (12-13):** Under 237.5 -1.2, Bulls +22.5 -0.1, Clippers +21.5 -5.0 (Wembanyama played and Pinnacle went from SAS -7.5 to about -9.5). 0 of 3 positive.
+**Line history:** +6,172 graded rows from the 12-13 snapshot went into `legs-2.csv` (474 prop rungs void for DNPs, 0 team rungs ungradable). The rebuilt grader matched 9,351 of 9,399 stored 12-12 rows; the 48 differences are ESPN stat corrections (e.g. Giannis P+R 39 -> 40). 122 games are graded.
+
+### Week 8 review (Dec 7-13; full report in nba/reports/2026-12-14-week.md)
+- **Parlays 6-1, +$129.63 against an expected -$7.60.** Legs 13-1 (distinct) against a summed fair of 11.6: team 10-1 (83.0% average implied), props 3-0 (Booker guard, Tatum wing, Towns big, all R+A/P+A floors). The one loss was the Memphis +17.5 cushion taken while Jerome was questionable (which led to the 12-08 rule). Luck, not skill: expected profit was negative every day.
+- **Stake tiers:** $100 2-0 (+$81.37), $50 4-1 (+$48.26). Season: $100 5-0 (+$197.96), $50 21-5 (+$217.88). Still nothing at $150/$200.
+- **Rest:** no picked leg was in a game with a team on the second night of a back-to-back.
+- **Pick'ems 20-14 against 21.16 expected.** Coin flips 6-7 this week; season 17-22 over 39. 0.65+ picks season 45-17 against 46.1 expected (calibrated). Market-favorite rule stays.
+- **CLV:** week -3.12 (2 of 14 positive); team legs -1.73, dog cushions -1.79 (10 legs), props about -8 (method artifact). Season -1.55 (12 of 60).
+- **Four-week props test is done:** season team legs 47-3 (94.0%) against 84.1% implied; props 9-3 (75.0%) against 80.9%. Props trail, so **props are now formally at the 4b minimum** (only where a 3-leg needs one and still clears 0.97).
+- **Dog cushions: four straight weeks of negative CLV** (-0.9, -0.2, -0.6, -1.8). They stay because results (43-3) and the line history (dog spread rungs 84.3% vs 83.0% implied over 122 games) both say they're fairly priced or better, but the two biggest adverse closes both came from questionables resolving, so check both teams' questionables, not just the dog's.
+- **Calibration (122 games):** prop shades updated to x 61.1/65.2, 72.0/75.7, 79.5/83.3, 88.9/92.5 (-3.3 to -5.1 SE). Team buckets still under 2 SE. **1H moneylines now cross the rule** (75 games, 57.3% vs 70.5% implied, -2.5 SE): their fair is shaded x 57.3/70.5 from today. Picked legs 56-6 against a summed fair of 50.57 (62 legs): our fair runs below the actual rate, so not overconfident, but negative CLV keeps us from loosening anything.
+
+**What shaped the 12-14 slate (11 games, two 2-leg team parlays)**
+- **Pinnacle posted nothing for any game by 11 AM ET**, so every market baseline is the de-vigged `cs` median (5-8 books for mains, 2-5 for alt ladders). That makes the deep alt-total rungs thinly priced: say so, and weight the cushion/team-tail checks more.
+- **Vetoes:** Washington cushions (Kyshawn George, a 33-38 minute starter, is questionable) and Milwaukee cushions (Kuzma questionable), the two cheapest dog groups on the board. Minnesota-Utah Unders lost their DK edge between pulls (`cg` +3.9 -> +2.6 at 240.5, DK moved -435 -> -447): the fourth time a `cg` edge decayed within an hour, so it was dropped. Brooklyn cushions were passed on team tail (lost by 12+ against the spread in 6 of 24, double the modeled rate), not on the trade.
+- **Seven teams are on the second night of a back-to-back** (BKN, DET, TOR, BOS, CHI, HOU, NOP). Props on all of them were vetoed under the rest rule (each has rested a starter in that spot). Toronto's back-to-back helps the Raptors-Hornets Under.
+- **No prop fit:** the best qualifying prop (Bane 15+ points, `cg` +4.9) priced at -4.0%, which takes any parlay under 0.97. The 3-leg (which 4b says must include a player leg) was dropped, as the rules allow.
+- **Edge decay struck at the final pull, again:** the Celtics-Wizards Under 232.5 (planned for a $100 parlay) went `cg` +3.3 -> +1.9 between 16:05 and 16:32 UTC as FanDuel and Hard Rock moved toward the Over. That's the fifth decay this season and the second today. The final re-pull of every chosen leg is the step that catches these; keep it.
+- **Stakes:** both $50. #1 Bulls +19.5 + Grizzlies +17.5 (P 0.720, EV -2.8%); #2 Raptors-Hornets Under 224.5 + Grizzlies +17.5 (P 0.685, EV -2.9%). With only three usable games, the two parlays share Memphis (best tail in the league, no questionables), so a Warriors blowout makes the day 0-2.

@@ -1,6 +1,183 @@
 {
   "slates": [
     {
+      "id": "2026-12-14-nba",
+      "sport": "nba",
+      "label": "NBA picks: Mon Dec 14",
+      "made": "2026-12-14T16:33:33Z",
+      "week": 9,
+      "note": "Two $50 team-leg parlays that share Grizzlies +17.5 (DK 2.4 points cheaper than the other books; Memphis has failed the spread by 10+ only once all season), paired with Bulls +19.5 and the Raptors-Hornets Under 224.5 (DK 3.2-3.8 points cheaper). Pinnacle hadn't posted lines, so everything is priced off the other books. The Celtics-Wizards Under was dropped when its edge vanished on the final pull, and no prop cleared the profit floor, so there's no 3-leg.",
+      "parlays": [
+        {
+          "id": "2026-12-14-nba-1",
+          "stake": 50,
+          "prob": 0.72,
+          "ev": -0.028,
+          "why": "Bulls +19.5 (-468) against MIA -8.5: Chicago has failed the spread by 10+ in 4 of 24 (17%, about the modeled 18%) and beat Houston at home yesterday without Powell; fair 82.0% vs 80.9% no-vig, DK 3.8 points cheaper than 5 books. Grizzlies +17.5 (-890) in a near pick'em (GSW -1.5): Memphis has failed the spread by 10+ only once in 26 games and has no questionable starters; fair 87.8% vs 87.4%, DK 2.4 points cheaper. Joint 0.720 at 1.350x (0.972 of break-even). $50: EV below -1%, and it shares the Memphis leg.",
+          "legs": [
+            {
+              "ev": "c4840ea749393e514e5c22fa27b3ee75",
+              "home": "Chicago Bulls",
+              "away": "Miami Heat",
+              "t": "2026-12-15T01:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Chicago Bulls",
+              "p": 19.5,
+              "o": -468,
+              "fair": 0.82,
+              "cg": 3.8
+            },
+            {
+              "ev": "288428111619a0d62ffbfe45224bf9f9",
+              "home": "Memphis Grizzlies",
+              "away": "Golden State Warriors",
+              "t": "2026-12-15T01:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Memphis Grizzlies",
+              "p": 17.5,
+              "o": -890,
+              "fair": 0.878,
+              "cg": 2.4
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-nba-2",
+          "stake": 50,
+          "prob": 0.685,
+          "ev": -0.029,
+          "why": "Raptors-Hornets Under 224.5 (-364): the main total is 212.5 and Toronto is on the second night of a back-to-back, where it has rested starters before; fair 78.0% vs 76.8% no-vig, DK 3.2 points cheaper than 4 books. Same Grizzlies +17.5 (fair 87.8%). Joint 0.685 at 1.418x (0.971). $50, and it reuses Memphis to reach the two-parlay minimum: only three games had legs that clear the floor after the Celtics-Wizards Under lost its DK edge on the final pull.",
+          "legs": [
+            {
+              "ev": "a3ab4b705b9367f188a0e2d2d6f99258",
+              "home": "Charlotte Hornets",
+              "away": "Toronto Raptors",
+              "t": "2026-12-15T00:10:00Z",
+              "mk": "alternate_totals",
+              "n": "Under",
+              "p": 224.5,
+              "o": -364,
+              "fair": 0.78,
+              "cg": 3.2
+            },
+            {
+              "ev": "288428111619a0d62ffbfe45224bf9f9",
+              "home": "Memphis Grizzlies",
+              "away": "Golden State Warriors",
+              "t": "2026-12-15T01:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Memphis Grizzlies",
+              "p": 17.5,
+              "o": -890,
+              "fair": 0.878,
+              "cg": 2.4
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "f4d948ed327d7ce30cc713731b47fee0",
+          "home": "Detroit Pistons",
+          "away": "Brooklyn Nets",
+          "t": "2026-12-15T00:10:00Z",
+          "w": "Detroit Pistons",
+          "conf": 0.73,
+          "why": "Market 73.3% no-vig across 8 books and ratings 72.8%; Cunningham is out, but Brooklyn is on a back-to-back with a new post-trade rotation."
+        },
+        {
+          "ev": "a3ab4b705b9367f188a0e2d2d6f99258",
+          "home": "Charlotte Hornets",
+          "away": "Toronto Raptors",
+          "t": "2026-12-15T00:10:00Z",
+          "w": "Toronto Raptors",
+          "conf": 0.52,
+          "why": "Coin flip: Toronto 51.0% no-vig is the market favorite even on the second night of a back-to-back; no fresh news to flip it."
+        },
+        {
+          "ev": "8c46b2e825f00219fbdec92b9216d252",
+          "home": "Orlando Magic",
+          "away": "Philadelphia 76ers",
+          "t": "2026-12-15T00:10:00Z",
+          "w": "Philadelphia 76ers",
+          "conf": 0.53,
+          "why": "Coin flip: Philadelphia 54.3% no-vig without Jaylen Brown; Orlando just lost Franz Wagner (7-10 days) on top of Banchero."
+        },
+        {
+          "ev": "d046e964a12354295244efb4fedeff55",
+          "home": "Boston Celtics",
+          "away": "Washington Wizards",
+          "t": "2026-12-15T00:40:00Z",
+          "w": "Boston Celtics",
+          "conf": 0.77,
+          "why": "Market 76.5% no-vig, ratings 83.5% at home; Washington's Kyshawn George is questionable."
+        },
+        {
+          "ev": "c4840ea749393e514e5c22fa27b3ee75",
+          "home": "Chicago Bulls",
+          "away": "Miami Heat",
+          "t": "2026-12-15T01:10:00Z",
+          "w": "Miami Heat",
+          "conf": 0.72,
+          "why": "Market 72.4% no-vig; Chicago is on a back-to-back and was without Powell yesterday."
+        },
+        {
+          "ev": "c1a10c3775ac149135effcb2e95d48e8",
+          "home": "Dallas Mavericks",
+          "away": "Milwaukee Bucks",
+          "t": "2026-12-15T01:10:00Z",
+          "w": "Dallas Mavericks",
+          "conf": 0.71,
+          "why": "Market 70.4% no-vig and ratings 77.9%; Irving is doubtful, Milwaukee's Kuzma questionable."
+        },
+        {
+          "ev": "288428111619a0d62ffbfe45224bf9f9",
+          "home": "Memphis Grizzlies",
+          "away": "Golden State Warriors",
+          "t": "2026-12-15T01:10:00Z",
+          "w": "Golden State Warriors",
+          "conf": 0.51,
+          "why": "Coin flip: Golden State 52.0% no-vig is the market favorite; ratings lean Memphis (66.5%) but there's no fresh news, and Green and Payton are questionable."
+        },
+        {
+          "ev": "ed41f375a2f17a48806f9238016f5ff9",
+          "home": "Houston Rockets",
+          "away": "New York Knicks",
+          "t": "2026-12-15T01:40:00Z",
+          "w": "Houston Rockets",
+          "conf": 0.62,
+          "why": "Market 61.5% no-vig, ratings 69.9%; Brunson is questionable for New York."
+        },
+        {
+          "ev": "18b48d840f42cf5c005542fcfa5aa5d3",
+          "home": "Phoenix Suns",
+          "away": "Atlanta Hawks",
+          "t": "2026-12-15T02:10:00Z",
+          "w": "Phoenix Suns",
+          "conf": 0.52,
+          "why": "Coin flip: Phoenix 53.2% no-vig; Atlanta is without Jalen Johnson and Dort is questionable."
+        },
+        {
+          "ev": "522e09623b9c203304b3d3d82d727fd4",
+          "home": "Utah Jazz",
+          "away": "Minnesota Timberwolves",
+          "t": "2026-12-15T02:10:00Z",
+          "w": "Minnesota Timberwolves",
+          "conf": 0.64,
+          "why": "Market 63.8% no-vig; Ball is trending toward playing and Jackson Jr. is questionable for Utah."
+        },
+        {
+          "ev": "d14b3874b13c4a8222d11b881936eb0f",
+          "home": "Los Angeles Lakers",
+          "away": "New Orleans Pelicans",
+          "t": "2026-12-15T03:10:00Z",
+          "w": "Los Angeles Lakers",
+          "conf": 0.7,
+          "why": "Market 69.9% no-vig even with Doncic out; New Orleans is on the second night of a back-to-back."
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-nba",
       "sport": "nba",
       "label": "NBA picks: Sun Dec 13",
