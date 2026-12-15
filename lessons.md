@@ -441,3 +441,28 @@ These are the slates the owner's notes call "Week 9". ESPN numbers the Oct 29 - 
 2. **Open Tue/Thu exposure now covers 7 of 14 Sunday games** (CLE, KC, JAX, GB, TB, HOU/WAS, CAR). Same-direction sides there were excluded; opposite sides (Ravens +8.5 vs Buccaneers +10.5, Bills +3.5 vs Packers +11.5) were allowed because they form middles. The best team leg on the board (Browns +3.5, -0.9% EV) was passed for this reason. Two early-week slates that both lean on many games leave Sunday with a thinner pool.
 3. **Rain filter extended to team-total Overs** (Seahawks TT Over 17.5 was in the first pair list for a 47F light-rain game).
 4. **Bonus parlays omitted for the third straight Sunday** (best 5-leg prop/team build -7.5% vs the -6% guard; best moneyline build -10.25% vs -10%, with P(hit) only 0.08-0.13 against the 0.22 aim). The owner has not changed the guards, so the skip stands.
+
+## 2026-12-15 review (Tuesday run, ESPN Week 15 slate; Week 14 fully graded)
+**Week 14 record (2026-12-08 tue/thu/sun), graded from ESPN box scores (nflverse cross-check: 245 receiving lines, 0 mismatches)**
+- **Parlays: 7-1, +$149.41 on $400**, against **-$12.99 expected** by our own fair probabilities. So about +$162 was luck.
+  - Tue: 2-0, +$57.44 (expected -$3.08). Thu: 2-0, +$61.70 (expected -$4.54). **Tue+Thu: 4-0, +$119.14.**
+  - Sun core: 3-1, +$30.27 (expected -$5.37). sun-3 lost on Eagles +3.5 (IND won 27-0). No bonus parlays (omitted).
+- **Legs (unique): 12-1.** Tue/Thu team 8-0 (avg implied ~0.79). Sunday team 3-1, props 1-0 (Sadiq U2.5 receptions: 2).
+  - The one miss, Eagles +3.5, was not close: PHI was shut out at home with Milton/McKee splitting snaps. The QB note was in the price; no foreseeable edge was missed.
+  - Bad-beat watch: Chiefs +10.5 covered by exactly half a point (lost by 10), Packers +11.5 and Texans +8.5 both lost by 3, Ravens +8.5 lost by 1. Big buy-downs did their job.
+- **Pick'ems: 10-5** (expected 10.0). Misses: BAL 0.56 (lost by 1), KC 0.57, HOU 0.60, PHI 0.59, LV 0.61. **Season 71-29.** Near coin flips (0.50-0.58): BAL L, KC L, BUF W → week 1-2, running **6-7**. Underdog picks: none. The near-coin-flip row is now at 46% over 13 picks, against about 55% stated: consistent with the backtest (50-60% favorites win about their rate), too few to act on.
+- **CLV (13 unique legs, `clp` vs publish `mkt`):** 5 positive, 2 flat, 6 negative, average **-0.5 pts**. Tue legs -1.9 (Browns -3.7 after Judkins was ruled out, Chiefs -1.6, Jaguars -1.2, Packers -1.0); Thu +0.2; Sun +0.1. Team-leg CLV since the method fix stays near zero.
+- **Early-week vs Sunday (running):** Tue/Thu parlays W10-14 **14-10, -$64.86**. Tue/Thu team legs **29-7** (81% vs ~0.78 implied). Tue/Thu props: none since Week 11 (cut). Sunday W14 core 3-1 (+$30.27); Sunday props 1-0.
+- **Leg-cost check (-150..-500 bucket, picked legs):** W14 team 6-1, props 1-0. Running (W11-14): team **25-13** (66% vs ~0.77 implied), props **11-5**. Team legs are 38 of the 60 needed for the rule.
+- **Stake tiers:** all $50 again; no tier data. **ML scorecard / bonus parlays:** none placed. **News bets:** none placed in Week 14 (no event reached the thresholds).
+
+**Line history:** +32,899 graded rows for the 15 Sun/Mon Week 14 games (tue/thu/sun snapshots) went to history/legs-2.csv (7,034 TD/longest rows and 416 ungradable rows skipped).
+- Week 14 alone: prop Overs hit 89.1 / 85.5 / 76.5 / 66.7% by bucket (-650+ / -400s / -250s / -150s) against DK implied 92.4 / 83.4 / 75.6 / 65.1. That is the first week the prop Overs ran at or above implied in three of four buckets. Team legs 87.9 / 77.7 / 69.2 / 64.3% vs implied 93.8 / 83.2 / 75.7 / 65.5 (one shoot-out week: CAR 52, TB 33, BUF 40).
+- Weeks 10-14 deduped: prop Overs 84.9 / 77.1 / 68.2 / 59.8% vs implied 92.3 / 83.3 / 75.7 / 65.2: still 5-7 pts under implied. **The -4 pt Over haircut stays.** Team legs 90.5 / 78.4 / 71.9 / 60.9% vs implied 94.5 / 83.2 / 75.6 / 65.5, within about 1 pt of logged `mkt` in the -250..-649 buckets: no team shade.
+- **Picked legs: 179 graded, 74.3% hit vs 75.3% stated fair** (1.0 pt overconfident, down from 2.2). The halved model shading stays.
+
+**Lessons applied this run**
+1. **DK's alt-spread discount finally cleared the floor on a Tuesday.** On all four chosen legs DK is the cheapest of 4-7 books by 2.2-3.7 pts at the exact rung, and both parlays reach 0.976. It came from the same place as the Week 13-14 Tuesday wins: buy-down dog/short-favorite sides at the cheapest book, not from model edges (every shade is under 1.2 pts).
+2. **Market moves checked leg by leg (3b).** Since Sunday the whole market moved half a point toward CIN (3 → 3.5), MIN (3 → 3.5/4) and BAL (PIT -3 → -2.5), and 3 points toward IND (TEN -2 → IND -1 at Pinnacle). Each move has a named reason (Lloyd out, three DET tackles out, Rudolph vs Brissett with a wind/snow forecast, Indy's 27-0 win). The chosen alt rungs are 5-10 pts beyond the moved main lines, the history sweep agrees with or beats the market in every window, and DK is still the cheapest book. Colts +8.5 is the only leg where the market moved toward us; grade whether the "moved away by half a point, alt still cheap" legs close against us.
+3. **One leg shorter than -700 (Steelers +12.5 -940) was taken for hit rate.** It ties Steelers +9.5 on EV (0.9764 vs 0.9762) but raises P(hit) from 0.582 to 0.614. Low total (39), a weather-suppressed game and a 2.5-pt spread make a 13+ Ravens win rare (history 86-91%). Track whether the -700+ leg rule should allow this "equal EV, higher P" case.
+4. **No game is shared between the two parlays**, and no leg touches Thursday's or Saturday's games, so Thursday's slate keeps SF@LAC, SEA@PHI and CHI@BUF fully open.

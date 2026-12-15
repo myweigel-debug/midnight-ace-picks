@@ -1,6 +1,227 @@
 {
  "slates": [
   {
+   "id": "2026-12-15-tue",
+   "label": "Tuesday picks",
+   "made": "2026-12-15T19:05:18Z",
+   "week": 15,
+   "note": "Week 15 Tuesday: two 2-leg all-team parlays at $50 (Steelers +12.5 / Panthers +8.5, and Colts +8.5 / Lions +10.5), each leg in a different Sunday game. Both clear the 0.97 profit floor (0.978 and 0.972) for the first time in seven early-week slates, because DK is 2.1-3.7 pts cheaper than the other books on all four alt spreads; no props (Tue/Thu prop cut) and no 3-leg parlay (best 0.959).",
+   "parlays": [
+    {
+     "id": "2026-12-15-tue-1",
+     "stake": 50,
+     "prob": 0.611,
+     "ev": -0.0225,
+     "why": "Steelers +12.5 (-880): Pittsburgh is a 2.5-pt home favorite with a 39 total and a cold, windy, possible-snow forecast, so a Ravens win by 13+ is rare: fair 88.4% vs 88.2% no-vig (3 books), games.csv 86-91% across 9 windows, DK 3.5 pts cheaper than the books. Panthers +8.5 (-229): Carolina +3.5 at home vs CIN (Burrow healthy, LB Lloyd out); fair 69.1% vs 68.0% no-vig (5 books), history 72-84%, DK the cheapest book by 3.7 pts. Legs in different games, P 0.611, payout +60, EV -2.3%; the one leg shorter than -700 is kept because it lifts P(hit) about 2 pts over Steelers +10.5 at nearly the same EV.",
+     "legs": [
+      {
+       "ev": "2f4b1899c1c278947920e0254b682d90",
+       "home": "Pittsburgh Steelers",
+       "away": "Baltimore Ravens",
+       "t": "2026-12-20T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Pittsburgh Steelers",
+       "p": 12.5,
+       "o": -880,
+       "fair": 0.8837,
+       "cg": 3.54
+      },
+      {
+       "ev": "000fc688beb4fc004ecdad115d9adb1c",
+       "home": "Carolina Panthers",
+       "away": "Cincinnati Bengals",
+       "t": "2026-12-20T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Carolina Panthers",
+       "p": 8.5,
+       "o": -229,
+       "fair": 0.6914,
+       "cg": 3.73
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-tue-2",
+     "stake": 50,
+     "prob": 0.5854,
+     "ev": -0.0283,
+     "why": "Colts +8.5 (-427): IND@TEN is a pick'em at Pinnacle (IND -1 after a 3-pt move toward Indy since Sunday) while DK still hangs TEN -1.5, so IND alt lines are cheap: fair 79.2% vs 79.1% no-vig (5 books), history 78-81%, DK 2.9 pts cheaper. Lions +10.5 (-290): Detroit +3.5 at MIN with Gibbs expected back; fair 73.9% vs Pinnacle's 73.6% (Pinnacle itself -331), history 73-79%, DK 2.1 pts cheaper. Different games, P 0.585, payout +66, EV -2.8%; risk: three Lions OTs are out and the market moved half a point toward MIN.",
+     "legs": [
+      {
+       "ev": "3b696c07ff6a1ef461d023a73db17584",
+       "home": "Tennessee Titans",
+       "away": "Indianapolis Colts",
+       "t": "2026-12-20T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Indianapolis Colts",
+       "p": 8.5,
+       "o": -427,
+       "fair": 0.7923,
+       "cg": 2.85
+      },
+      {
+       "ev": "b34897a0368d570291d44e176c0c2331",
+       "home": "Minnesota Vikings",
+       "away": "Detroit Lions",
+       "t": "2026-12-21T01:20:00Z",
+       "mk": "alternate_spreads",
+       "n": "Detroit Lions",
+       "p": 10.5,
+       "o": -290,
+       "fair": 0.7389,
+       "cg": 2.11
+      }
+     ]
+    }
+   ],
+   "pickem": [
+    {
+     "ev": "790af233087803c297861901ffa271d7",
+     "home": "Los Angeles Chargers",
+     "away": "San Francisco 49ers",
+     "t": "2026-12-18T01:15:00Z",
+     "w": "San Francisco 49ers",
+     "conf": 0.84,
+     "why": "Pinnacle no-vig 85% (SF -670); 49ers top our EPA ratings and LAC is missing Vidal, so the market favorite."
+    },
+    {
+     "ev": "171aba127aaad3dcbe32a02fc194eb32",
+     "home": "Philadelphia Eagles",
+     "away": "Seattle Seahawks",
+     "t": "2026-12-19T22:00:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.83,
+     "why": "Pinnacle no-vig 82%; line grew from SEA -7 to -11.5 after Philadelphia was shut out 27-0 by Indianapolis."
+    },
+    {
+     "ev": "784568b1df055bf7eb8780c110d5e910",
+     "home": "Buffalo Bills",
+     "away": "Chicago Bears",
+     "t": "2026-12-20T01:20:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.58,
+     "why": "Near coin flip: Pinnacle 58%, so the market favorite; cold (31F) but light wind, Alford (nickel CB) lost for the season."
+    },
+    {
+     "ev": "5931eee49f5f2656a5344e1388a68816",
+     "home": "Washington Commanders",
+     "away": "Atlanta Falcons",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Washington Commanders",
+     "conf": 0.7,
+     "why": "Pinnacle 69.5%, history 73% at -5.5; Atlanta is on Dalton, Washington without Dyami Brown."
+    },
+    {
+     "ev": "2f4b1899c1c278947920e0254b682d90",
+     "home": "Pittsburgh Steelers",
+     "away": "Baltimore Ravens",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Pittsburgh Steelers",
+     "conf": 0.57,
+     "why": "Near coin flip: Pinnacle 57% (Rudolph vs Brissett), so the market favorite; 14 mph wind and snow chance keep it low-scoring."
+    },
+    {
+     "ev": "000fc688beb4fc004ecdad115d9adb1c",
+     "home": "Carolina Panthers",
+     "away": "Cincinnati Bengals",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Cincinnati Bengals",
+     "conf": 0.62,
+     "why": "Pinnacle 63.5% (CIN -3.5); Burrow healthy and Carolina loses LB Devin Lloyd ~2 weeks."
+    },
+    {
+     "ev": "1cb23c83ae4af84cffcdae6b31d06e83",
+     "home": "New York Giants",
+     "away": "Cleveland Browns",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "New York Giants",
+     "conf": 0.59,
+     "why": "Pinnacle 58.7% for the home Giants vs Shedeur Sanders; near coin flip, so the market favorite."
+    },
+    {
+     "ev": "99719df35bc2efdcc72096f865ed8841",
+     "home": "Green Bay Packers",
+     "away": "Miami Dolphins",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Green Bay Packers",
+     "conf": 0.87,
+     "why": "Pinnacle 86.6% (GB -13.5) vs McCord; Kraft is out but Green Bay is still a two-touchdown favorite."
+    },
+    {
+     "ev": "29211b6e78461220a2833184233f70e5",
+     "home": "Houston Texans",
+     "away": "Jacksonville Jaguars",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Houston Texans",
+     "conf": 0.62,
+     "why": "Pinnacle 62%; the line moved from HOU -1.5 to -3.5 on Trevor Lawrence's concussion (Ewers likely if he does not clear)."
+    },
+    {
+     "ev": "3b696c07ff6a1ef461d023a73db17584",
+     "home": "Tennessee Titans",
+     "away": "Indianapolis Colts",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Indianapolis Colts",
+     "conf": 0.51,
+     "why": "Near coin flip: Pinnacle has IND 50.2% after a 3-pt move toward Indy (27-0 at PHI), so the market favorite despite losing Sauce Gardner."
+    },
+    {
+     "ev": "e15a91cebf3480ff0b93b4fbacb09797",
+     "home": "Tampa Bay Buccaneers",
+     "away": "New Orleans Saints",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Tampa Bay Buccaneers",
+     "conf": 0.72,
+     "why": "Pinnacle 72.4% (TB -6.5) vs Rattler-led New Orleans, which is also without Barion Brown."
+    },
+    {
+     "ev": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+     "home": "Arizona Cardinals",
+     "away": "New York Jets",
+     "t": "2026-12-20T21:05:00Z",
+     "w": "New York Jets",
+     "conf": 0.62,
+     "why": "Pinnacle 62.2% (NYJ -3.5 on the road); Arizona has cycled QBs (Slovis/Johnson)."
+    },
+    {
+     "ev": "77396e9d565860fbfd05779028223a8a",
+     "home": "Los Angeles Rams",
+     "away": "Dallas Cowboys",
+     "t": "2026-12-20T21:25:00Z",
+     "w": "Los Angeles Rams",
+     "conf": 0.63,
+     "why": "Pinnacle 63.7% at home; the line fell from LAR -6 to -3.5 since Sunday (Stafford playing through a UCL sprain), still the favorite."
+    },
+    {
+     "ev": "9f507007b9c0a7082c1471a5fa841336",
+     "home": "Las Vegas Raiders",
+     "away": "Denver Broncos",
+     "t": "2026-12-20T21:25:00Z",
+     "w": "Denver Broncos",
+     "conf": 0.72,
+     "why": "Pinnacle 71.9% (DEN -6.5); Las Vegas is 29th in our EPA ratings."
+    },
+    {
+     "ev": "b34897a0368d570291d44e176c0c2331",
+     "home": "Minnesota Vikings",
+     "away": "Detroit Lions",
+     "t": "2026-12-21T01:20:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.63,
+     "why": "Pinnacle 63.7% (MIN -3.5/-4) after a half-point move toward Minnesota; Detroit is down three offensive tackles."
+    },
+    {
+     "ev": "b2759105c27a25289ea1938f290c50fd",
+     "home": "Kansas City Chiefs",
+     "away": "New England Patriots",
+     "t": "2026-12-22T01:15:00Z",
+     "w": "Kansas City Chiefs",
+     "conf": 0.83,
+     "why": "Pinnacle 82.9% (KC -10.5) vs DeVito-led New England (Maye out); 14 mph wind but dry."
+    }
+   ]
+  },
+  {
    "id": "2026-12-08-sun",
    "label": "Sunday picks",
    "made": "2026-12-13T12:06:25Z",
