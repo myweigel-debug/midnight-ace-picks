@@ -1,6 +1,35 @@
 {
   "slates": [
     {
+      "id": "2026-12-15-nba",
+      "sport": "nba",
+      "label": "NBA picks: Tue Dec 15",
+      "made": "2026-12-15T15:50:22Z",
+      "week": 9,
+      "note": "Pick'ems only. There are two games, and the best pair of legs priced at 0.959 of break-even, under the 0.97 profit floor. Portland's cushions are also off because Camara is questionable and Lillard doubtful, so no parlay is published today.",
+      "parlays": [],
+      "pickem": [
+        {
+          "ev": "e57194a2289b9f9bbc6466242a468a0b",
+          "home": "Cleveland Cavaliers",
+          "away": "San Antonio Spurs",
+          "t": "2026-12-16T01:11:00Z",
+          "w": "San Antonio Spurs",
+          "conf": 0.65,
+          "why": "Market 63.3% no-vig (Pinnacle), ratings 79% with a full roster; Fox and Keldon Johnson are out and Harper is questionable, so we stay close to the market."
+        },
+        {
+          "ev": "bade1318616ed803656414ff90a37fb5",
+          "home": "Portland Trail Blazers",
+          "away": "Denver Nuggets",
+          "t": "2026-12-16T04:10:00Z",
+          "w": "Denver Nuggets",
+          "conf": 0.54,
+          "why": "Coin flip: Denver 54.4% no-vig is the market favorite; Portland is without Holiday, with Lillard doubtful and Camara questionable, and there's no fresh news to flip it."
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-nba",
       "sport": "nba",
       "label": "NBA picks: Mon Dec 14",

@@ -475,3 +475,30 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **No prop fit:** the best qualifying prop (Bane 15+ points, `cg` +4.9) priced at -4.0%, which takes any parlay under 0.97. The 3-leg (which 4b says must include a player leg) was dropped, as the rules allow.
 - **Edge decay struck at the final pull, again:** the Celtics-Wizards Under 232.5 (planned for a $100 parlay) went `cg` +3.3 -> +1.9 between 16:05 and 16:32 UTC as FanDuel and Hard Rock moved toward the Over. That's the fifth decay this season and the second today. The final re-pull of every chosen leg is the step that catches these; keep it.
 - **Stakes:** both $50. #1 Bulls +19.5 + Grizzlies +17.5 (P 0.720, EV -2.8%); #2 Raptors-Hornets Under 224.5 + Grizzlies +17.5 (P 0.685, EV -2.9%). With only three usable games, the two parlays share Memphis (best tail in the league, no questionables), so a Warriors blowout makes the day 0-2.
+
+## 2026-12-15 (Tue, week 9): grading 2026-12-14-nba
+**Record:** parlays **2-0, +$38.40** against an expected -$2.85. #1 ($50): Bulls +19.5 ✓ (lost by 5) and Grizzlies +17.5 ✓ (won by 6): +$17.50. #2 ($50): Raptors-Hornets Under 224.5 ✓ (209) and the same Grizzlies +17.5 ✓: +$20.90. Legs 3-0 (distinct), all team legs (two dog cushions, one alt-total Under). The shared Memphis leg was the known risk; it held. Week 9 to date: parlays 2-0, +$38.40. Season: parlays 28-5, +$454.23 against an expected -$39.06.
+**Pick'ems 6-5 against 6.97 expected.** Hits: BOS 0.77, MIA 0.72, DAL 0.71, PHX 0.52, MIN 0.64, LAL 0.70. Misses:
+- DET 0.73 (Brooklyn by 2): Duren was downgraded to out after publish on top of Cunningham, but Pinnacle still closed DET 74%. Variance.
+- HOU 0.62 (New York by 6): VanVleet was ruled out and Sengun (questionable at the late swap) didn't play. The close fell from 61.5% to 55.3%, so the market saw most of it. That's late news, not a model miss. It's the kind of game the late swap could flip only if the favorite drops below 50%.
+- TOR 0.52, PHI 0.53, GSW 0.51: three coin flips, all market favorites, all lost (Orlando by 32 even without Banchero and Wagner).
+- Coin flips: 1-3 tonight; season **18-25 over 43**, against about 22.8 expected (-1.5 SE). It's still inside noise, and the backtest's 50-55% band is a true 50.2% over 502 games, so the market-favorite rule stays. Watch it: if it reaches -2 SE by the next weekly review, break the coin flips down by home/away and by rest.
+- 0.65+ picks 4-1 tonight; season 49-18 against about 49.7 expected (calibrated). Season pick'ems 80-53.
+**CLV (12-14):** Under 224.5 -0.2, Bulls +19.5 -2.3 (Pinnacle moved toward Miami once Giannis was cleared), Grizzlies +17.5 +0.7. Average -0.6, 1 of 3 positive. Season -1.50 over 63 legs (13 positive). Dog cushions are still closing slightly against us while hitting (46-3).
+**Underdog/fade scorecard:** still empty. No pick'em or moneyline leg differed from Pinnacle by more than 3 points.
+**Line history:** +12,093 graded rows from the 12-14 snapshot went into `legs-2.csv` (394 prop rungs void for DNPs, 0 rows ungradable). The grader was rebuilt again and re-checked against the stored 12-13 rows: 5,141 of 5,141 matched by key, stat, result and close. The rebuilt grader first missed the Clippers game because ESPN names them "LA Clippers", so an alias was added. 133 games are graded. Calibration (n / games or player-games / hit / implied / SE):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 4472 / 133 / 62.1 / 65.7 / -0.9 | 8413 / 1592 / 61.0 / 65.2 / -3.4 |
+| -250..-399 | 3756 / 133 / 73.7 / 75.8 / -0.5 | 5018 / 1533 / 71.5 / 75.7 / -3.6 |
+| -400..-649 | 3176 / 133 / 81.4 / 83.1 / -0.5 | 3867 / 1454 / 79.1 / 83.3 / -3.9 |
+| <=-650 | 3396 / 133 / 88.7 / 91.0 / -0.8 | 7968 / 1541 / 88.7 / 92.5 / -4.6 |
+
+- **Prop shades updated** to x 61.0/65.2, 71.5/75.7, 79.1/83.3, 88.7/92.5. The team buckets are still under 2 SE by games, so there's no team shade.
+- Groups at -150 and shorter (n / games / hit / implied / SE): dog spread rungs 4438 / 133 / 84.0 / 83.0 / +0.3; favorites' spread rungs 432 / 85 / 62.5 / 70.4 / -1.5; game-total Overs 2487 / 133 / 73.0 / 77.9 / -1.3; Unders 2647 / 133 / 75.1 / 78.3 / -0.8; team-total Overs 2232 / 133 / 69.6 / 73.5 / -1.0; 1H moneylines 81 / 81 / 59.3 / 70.2 / -2.0 (the shade stays, x 59.3/70.2).
+- Picked legs **59-6** (65 legs) against a summed fair of 53.04: our fair still runs below the actual rate (not overconfident).
+**What shaped the 12-15 slate: pick'ems only (2 games)**
+- **Nothing clears the floor.** Best pair: CLE +15.5 (`cg` +3.0) with POR +9.5 at 0.959, then with the DEN@POR Under 249.5 at 0.956. Portland's cushions would also fail the questionable-starter veto (Camara Q, Lillard doubtful). No prop prices above about 0.96 under the line-history shades.
+- **No edge decay this time:** between 15:05 and 15:50 the CLE +15.5 edge grew (`cg` +2.3 -> +3.0) and Pinnacle firmed both favorites by about 0.2 points.
+- **Pick'ems:** SAS 0.65 (market 63.3%; the ratings like SAS more but don't know Fox is out), DEN 0.54 (coin flip, market favorite).
