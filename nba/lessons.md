@@ -502,3 +502,32 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **Nothing clears the floor.** Best pair: CLE +15.5 (`cg` +3.0) with POR +9.5 at 0.959, then with the DEN@POR Under 249.5 at 0.956. Portland's cushions would also fail the questionable-starter veto (Camara Q, Lillard doubtful). No prop prices above about 0.96 under the line-history shades.
 - **No edge decay this time:** between 15:05 and 15:50 the CLE +15.5 edge grew (`cg` +2.3 -> +3.0) and Pinnacle firmed both favorites by about 0.2 points.
 - **Pick'ems:** SAS 0.65 (market 63.3%; the ratings like SAS more but don't know Fox is out), DEN 0.54 (coin flip, market favorite).
+
+## 2026-12-16 (Wed, week 9): grading 2026-12-15-nba
+**Record:** pick'ems only, **2-0** against 1.19 expected. SAS 0.65 ✓ (117-113 at CLE, with Fox, K. Johnson, Harper and Kornet out), DEN 0.54 ✓ (120-111 at POR). No parlays, so no profit or CLV. Week 9 to date: parlays 2-0, +$38.40 (expected -$2.85); pick'ems 8-5. Season: parlays 28-5, +$454.23 against an expected -$39.06; pick'ems 82-53.
+- Coin flips: 1-0 tonight (DEN); season **19-25 over 44** (about -1.4 SE). The market-favorite rule stays; the next weekly review does the home/away and rest breakdown if it reaches -2 SE.
+- 0.65+ picks: 1-0 tonight (SAS); season 50-18.
+**Underdog/fade scorecard:** still empty.
+**Line history:** +2,364 graded rows from the 12-15 snapshot went into `legs-2.csv` (77 prop rungs void for DNPs, 0 ungradable). The grader was rebuilt and re-checked against the stored 12-14 rows: all 12,093 keys matched, and 36 differ only by ESPN stat corrections. 135 games are graded. Calibration (n / games or player-games / hit / implied; SE by games as before):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 4537 / 135 / 62.4 / 65.7 / -0.8 | 8566 / 1617 / 61.0 / 65.2 / -3.5 |
+| -250..-399 | 3814 / 135 / 74.1 / 75.8 / -0.5 | 5092 / 1554 / 71.6 / 75.7 / -3.6 |
+| -400..-649 | 3223 / 135 / 81.6 / 83.1 / -0.4 | 3932 / 1475 / 79.1 / 83.3 / -4.1 |
+| <=-650 | 3445 / 135 / 88.8 / 91.0 / -0.8 | 8104 / 1565 / 88.8 / 92.5 / -4.6 |
+
+- **Prop shades updated** to x 61.0/65.2, 71.6/75.7, 79.1/83.3, 88.8/92.5. The team buckets are still under 2 SE by games, so there's no team shade.
+- **Method note:** a game-clustered SE (summing residuals within each game) puts the team -150..-249 bucket at -3.2 SE, against -0.8 by the per-game binomial used so far. Rungs inside one game are strongly correlated, so the binomial-by-games figure stays the rule. If the clustered figure is still past -3 at the next weekly review, consider a small team shade in that bucket.
+- Groups at -150 and shorter (n / games / hit / implied): dog spread rungs 4510 / 135 / 84.1 / 83.0; favorites' spread rungs 434 / 86 / 62.7 / 70.4; game-total Overs 2524 / 135 / 73.4 / 77.8; Unders 2687 / 135 / 75.4 / 78.3; team-total Overs 2265 / 135 / 69.9 / 73.5; 1H moneylines 82 / 82 / 59.8 / 70.1 (the shade stays at x 59.8/70.1).
+- Picked legs: 59-6 (65 legs) against a summed fair of 53.04. That's unchanged, and still not overconfident.
+
+**What shaped the 12-16 slate (13 games, three $50 parlays)**
+- **Pinnacle posted every game**, which gave a sharp main-line anchor for the first time in a week. The deep cushion rungs still use the `cs` median (2-6 books).
+- **Only two non-vetoed games clear the floor: Phoenix and New Orleans cushions** (`cg` +3.0..+3.8). Every parlay uses at least one of them, and NOP is in all three. A Knicks win by 20+ makes the day 0-3 (-$150). That's the 12-06/12-14 shared-leg pattern on a bigger scale. If NOP fails, consider capping the slate at two parlays when every parlay shares one game.
+- **Vetoes:**
+  - **Bucks +27.5** (the best price on the board, EV -0.2%): Ament (questionable) started 12-14, so the 12-08 questionable-starter rule applies. Milwaukee has also lost its last four by 11-33. This is the first use of a form check: a dog that lost two of its last four by more than the cushion's margin.
+  - **Wizards +22.5:** Sarr Q, and Washington lost the same matchup by 31 on Monday.
+  - **OKC -7.5:** a favorite rung, and Hartenstein is Q.
+- **Prop:** Lendeborg 6+ rebounds (wing, `cg` +3.9, 7+ in 14 of his last 15). He's the only prop with an edge that also clears whether his team's questionable starter (Green) plays or not. **Edge decay hit two props between pulls:** Lendeborg `cg` +4.5 -> +3.9 (kept) and Giannis 20+ +6.0 -> +2.8 (dropped). That's six decays this season, now including props, so the second full pull stays mandatory.
+- **Pick'ems:** all 13 are market favorites. The three coin flips (TOR 0.52, CHI 0.50, MIA 0.55) go to the market favorite even where the ratings lean the other way (SAS on a back-to-back, MEM).

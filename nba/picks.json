@@ -1,6 +1,248 @@
 {
   "slates": [
     {
+      "id": "2026-12-16-nba",
+      "sport": "nba",
+      "label": "NBA picks: Wed Dec 16",
+      "made": "2026-12-16T15:47:44Z",
+      "week": 9,
+      "note": "Three $50 parlays built on the two cheapest dog cushions on a 13-game board, Suns +15.5 and Pelicans +19.5/+18.5 (DK 3-4 points under the other books), plus Lendeborg 6+ rebounds as the one player leg. Bucks and Wizards cushions are off because each has a questionable rotation player, and every parlay is slightly negative EV by our numbers (0.97-0.98 x payout).",
+      "parlays": [
+        {
+          "id": "2026-12-16-nba-1",
+          "stake": 50,
+          "prob": 0.692,
+          "ev": -0.017,
+          "why": "Suns +15.5: Pinnacle has Detroit -5, so the Pistons (no Cunningham, Duren questionable) must win by 16+; fair 81.0% vs 79.7% de-vigged (5 books), DK 3.1 points cheaper than the consensus. Pelicans +19.5: Pinnacle has New York -6 and the Knicks have won by 20+ only twice in 26; fair 85.5% vs 83.9% (2 books), DK 3.0 points cheaper. Both dogs have no questionable starters.",
+          "legs": [
+            {
+              "ev": "2d35573021ca035b35bd0414818bedd9",
+              "home": "Detroit Pistons",
+              "away": "Phoenix Suns",
+              "t": "2026-12-17T00:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Phoenix Suns",
+              "p": 15.5,
+              "o": -449,
+              "fair": 0.81,
+              "cg": 3.1
+            },
+            {
+              "ev": "70168519507adc9713c8efb4db3d0947",
+              "home": "New Orleans Pelicans",
+              "away": "New York Knicks",
+              "t": "2026-12-17T01:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "New Orleans Pelicans",
+              "p": 19.5,
+              "o": -620,
+              "fair": 0.855,
+              "cg": 3.0
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-nba-2",
+          "stake": 50,
+          "prob": 0.621,
+          "ev": -0.02,
+          "why": "Lendeborg 6+ rebounds: a 26-38 minute starter with 7+ boards in 14 of his last 15 (6+ in 20 of 25), and he clears it whether Draymond Green (questionable) plays or not; fair 74.2% vs 77.0% market after our prop shade, with DK 3.9 points cheaper than 5 books. Pelicans +18.5: New York must win by 19+ (Pinnacle -6); fair 83.7% vs 82.0% (5 books), DK 3.8 points cheaper.",
+          "legs": [
+            {
+              "ev": "acd153129308ebf0636ee9f5f501fb72",
+              "home": "Indiana Pacers",
+              "away": "Golden State Warriors",
+              "t": "2026-12-17T00:10:00Z",
+              "mk": "player_rebounds_alternate",
+              "n": "Over",
+              "d": "Yaxel Lendeborg",
+              "p": 5.5,
+              "o": -301,
+              "fair": 0.742,
+              "cg": 3.9
+            },
+            {
+              "ev": "70168519507adc9713c8efb4db3d0947",
+              "home": "New Orleans Pelicans",
+              "away": "New York Knicks",
+              "t": "2026-12-17T01:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "New Orleans Pelicans",
+              "p": 18.5,
+              "o": -544,
+              "fair": 0.837,
+              "cg": 3.8
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-nba-3",
+          "stake": 50,
+          "prob": 0.514,
+          "ev": -0.028,
+          "why": "The two cheapest dog cushions on the board (Suns +15.5 at 81.0% fair, Pelicans +19.5 at 85.5%, DK 3.0-3.1 points under the other books), plus Lendeborg 6+ rebounds (74.2% fair, DK 3.9 points cheaper, 7+ boards in 14 of his last 15) as the 3-leg's required player leg. Three different games, no shared game script.",
+          "legs": [
+            {
+              "ev": "2d35573021ca035b35bd0414818bedd9",
+              "home": "Detroit Pistons",
+              "away": "Phoenix Suns",
+              "t": "2026-12-17T00:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Phoenix Suns",
+              "p": 15.5,
+              "o": -449,
+              "fair": 0.81,
+              "cg": 3.1
+            },
+            {
+              "ev": "70168519507adc9713c8efb4db3d0947",
+              "home": "New Orleans Pelicans",
+              "away": "New York Knicks",
+              "t": "2026-12-17T01:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "New Orleans Pelicans",
+              "p": 19.5,
+              "o": -620,
+              "fair": 0.855,
+              "cg": 3.0
+            },
+            {
+              "ev": "acd153129308ebf0636ee9f5f501fb72",
+              "home": "Indiana Pacers",
+              "away": "Golden State Warriors",
+              "t": "2026-12-17T00:10:00Z",
+              "mk": "player_rebounds_alternate",
+              "n": "Over",
+              "d": "Yaxel Lendeborg",
+              "p": 5.5,
+              "o": -301,
+              "fair": 0.742,
+              "cg": 3.9
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "049474ab261099ef149b8dd94d7668fa",
+          "home": "Boston Celtics",
+          "away": "Washington Wizards",
+          "t": "2026-12-17T00:10:00Z",
+          "w": "Boston Celtics",
+          "conf": 0.82,
+          "why": "Market 81.3% no-vig (Pinnacle), ratings 86.8%; White is doubtful for rest, but Washington lost here by 31 on Monday and Sarr is questionable."
+        },
+        {
+          "ev": "7cf4e4adc40a4d2ac7eeaae1ef52e091",
+          "home": "Charlotte Hornets",
+          "away": "Los Angeles Clippers",
+          "t": "2026-12-17T00:10:00Z",
+          "w": "Charlotte Hornets",
+          "conf": 0.58,
+          "why": "Market 59.1% no-vig (Pinnacle); the Clippers are without Beal, which offsets Charlotte missing Knueppel."
+        },
+        {
+          "ev": "f1c980f857dd11d640f972dc5a5f09e3",
+          "home": "Orlando Magic",
+          "away": "Cleveland Cavaliers",
+          "t": "2026-12-17T00:10:00Z",
+          "w": "Orlando Magic",
+          "conf": 0.63,
+          "why": "Market 61.8% no-vig, ratings 72.8%; Cleveland is on the second night of a back-to-back, though Orlando is without Banchero and Wagner."
+        },
+        {
+          "ev": "2d35573021ca035b35bd0414818bedd9",
+          "home": "Detroit Pistons",
+          "away": "Phoenix Suns",
+          "t": "2026-12-17T00:10:00Z",
+          "w": "Detroit Pistons",
+          "conf": 0.64,
+          "why": "Market 64.1% no-vig, ratings 66.2%; Phoenix just lost Gillespie (out), which offsets Cunningham's absence."
+        },
+        {
+          "ev": "acd153129308ebf0636ee9f5f501fb72",
+          "home": "Indiana Pacers",
+          "away": "Golden State Warriors",
+          "t": "2026-12-17T00:10:00Z",
+          "w": "Indiana Pacers",
+          "conf": 0.6,
+          "why": "Market 60.9% no-vig; Curry and Green are questionable for Golden State, Haliburton is questionable for Indiana."
+        },
+        {
+          "ev": "2b68e7dbac365b07cf0f50bb3b6ae033",
+          "home": "Brooklyn Nets",
+          "away": "Dallas Mavericks",
+          "t": "2026-12-17T00:40:00Z",
+          "w": "Dallas Mavericks",
+          "conf": 0.59,
+          "why": "Market 59.2% no-vig, ratings 60.3%; Irving is questionable, so we stay at the market."
+        },
+        {
+          "ev": "8f086ea69c49c3442192198a95bc79e8",
+          "home": "Toronto Raptors",
+          "away": "San Antonio Spurs",
+          "t": "2026-12-17T00:40:00Z",
+          "w": "Toronto Raptors",
+          "conf": 0.52,
+          "why": "Coin flip: Toronto 52.4% no-vig is the market favorite; San Antonio is on the second night of a back-to-back, and the ratings lean Spurs, but there's no fresh news to flip it."
+        },
+        {
+          "ev": "e746cc4d682ab4de0e5f5f8d43e995c2",
+          "home": "Chicago Bulls",
+          "away": "Utah Jazz",
+          "t": "2026-12-17T01:10:00Z",
+          "w": "Chicago Bulls",
+          "conf": 0.5,
+          "why": "Coin flip: Chicago 50.2% no-vig is the market favorite at home; no fresh news either way."
+        },
+        {
+          "ev": "22473e82c56f0132a1d7b7f6a17369b2",
+          "home": "Memphis Grizzlies",
+          "away": "Miami Heat",
+          "t": "2026-12-17T01:10:00Z",
+          "w": "Miami Heat",
+          "conf": 0.55,
+          "why": "Coin flip: Miami 55.0% no-vig is the market favorite; the ratings lean Memphis (61.6%), but there's no fresh news to flip it."
+        },
+        {
+          "ev": "70168519507adc9713c8efb4db3d0947",
+          "home": "New Orleans Pelicans",
+          "away": "New York Knicks",
+          "t": "2026-12-17T01:10:00Z",
+          "w": "New York Knicks",
+          "conf": 0.67,
+          "why": "Market 67.8% no-vig, ratings 61.3%; New Orleans is on its third game in four nights, home after a road trip."
+        },
+        {
+          "ev": "17d31bfbbb6873458ab165e698b20714",
+          "home": "Oklahoma City Thunder",
+          "away": "Sacramento Kings",
+          "t": "2026-12-17T01:10:00Z",
+          "w": "Oklahoma City Thunder",
+          "conf": 0.84,
+          "why": "Market 84.3% no-vig even without Holmgren and Jalen Williams; Hartenstein is questionable."
+        },
+        {
+          "ev": "7e166451c3b8a399a026860b1dd00ab6",
+          "home": "Houston Rockets",
+          "away": "Milwaukee Bucks",
+          "t": "2026-12-17T01:40:00Z",
+          "w": "Houston Rockets",
+          "conf": 0.86,
+          "why": "Market 86.5% no-vig, ratings 85.9%; Milwaukee has lost its last four by 11-33, and Sengun is questionable."
+        },
+        {
+          "ev": "16f867fb5d297f5c60361395cdce6950",
+          "home": "Minnesota Timberwolves",
+          "away": "Los Angeles Lakers",
+          "t": "2026-12-17T02:40:00Z",
+          "w": "Minnesota Timberwolves",
+          "conf": 0.59,
+          "why": "Market 59.0% no-vig (Pinnacle moved toward Minnesota this morning), ratings 61.6%; Doncic is questionable and Edwards is out."
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-nba",
       "sport": "nba",
       "label": "NBA picks: Tue Dec 15",
