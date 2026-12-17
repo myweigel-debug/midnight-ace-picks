@@ -9,7 +9,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 6 (Nov 23-29) | 4-1 | +$13.85 | -$6.71 | 12-10 (exp 14.7) | -0.19 pts (4 of 9 legs positive) |
 | 7 (Nov 30-Dec 6) | 10-1 | +$176.18 | -$11.90 | 24-16 (exp 26.8) | -1.16 pts (3 of 22 legs positive) |
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
-| **Season** | **26-5** | **+$415.83** | **-$36.21** | **74-48 (exp 80.6)** | **-1.55 pts (12 of 60)** |
+| 9 (Dec 14-20, to date) | 3-2 | -$40.60 | -$6.10 | 18-8 | -0.91 pts (1 of 7 legs positive) |
+| **Season (through wk 8)** | **26-5** | **+$415.83** | **-$36.21** | **74-48 (exp 80.6)** | **-1.55 pts (12 of 60)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -531,3 +532,29 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
   - **OKC -7.5:** a favorite rung, and Hartenstein is Q.
 - **Prop:** Lendeborg 6+ rebounds (wing, `cg` +3.9, 7+ in 14 of his last 15). He's the only prop with an edge that also clears whether his team's questionable starter (Green) plays or not. **Edge decay hit two props between pulls:** Lendeborg `cg` +4.5 -> +3.9 (kept) and Giannis 20+ +6.0 -> +2.8 (dropped). That's six decays this season, now including props, so the second full pull stays mandatory.
 - **Pick'ems:** all 13 are market favorites. The three coin flips (TOR 0.52, CHI 0.50, MIA 0.55) go to the market favorite even where the ratings lean the other way (SAS on a back-to-back, MEM).
+
+## 2026-12-17 (Thu, week 9): grading 2026-12-16-nba
+**Record:** parlays **1-2, -$79.00** against an expected -$3.25. #1 ($50): Suns +15.5 ✓ (won by 12) and Pelicans +19.5 ✓ (lost by 1): +$21.00. #2 ($50): Lendeborg 6+ reb ✗ (5) and Pelicans +18.5 ✓: -$50. #3 ($50): all three: -$50. Legs: team 3-0 (distinct), props 0-1. It was the first losing day since week 6, and one prop leg sank two parlays. Week 9 to date: parlays 3-2, -$40.60 (expected -$6.10). Season: parlays **29-7, +$375.23** against an expected -$42.31.
+- **Why Lendeborg lost:** he played 29 minutes (normal), but Green (questionable) played 25 and Bassey started and took 6 boards, and Golden State lost by 23. The "clears whether Green plays or not" projection was right on minutes and wrong on share. Partly foreseeable: a rebound rung for a forward who shares the glass with two other bigs on a team that's a 7-8 point dog.
+- **Props, season:** 9-4 (distinct legs, 69%) against about 80% implied. Team legs: 53-3. **New rule:** the 3-leg's required player leg may not be shared with a 2-leg. When the only qualifying prop would sit in two of three parlays, drop the 3-leg instead (a single prop miss should cost at most one parlay).
+**Pick'ems 10-3** against 8.31 expected. Misses: ORL 0.63 (Cleveland by 18 on its back-to-back), DET 0.64 (Phoenix by 12), MIA 0.55 (coin flip). Coin flips 3-1 tonight (SAS, CHI and the late-swap LAL flip won); season **22-26 over 48** (about -0.9 SE now). 0.65+ picks 4-0; season 54-18. Season pick'ems 92-56; week 9 18-8.
+**CLV (12-16):** Suns +15.5 -0.6, Pelicans +19.5 -0.3, Pelicans +18.5 -0.5, Lendeborg -3.2. 0 of 4 positive, average -1.15. Season about -1.48 over 67 legs (13 positive).
+**Underdog/fade scorecard:** still empty.
+**Line history:** +14,274 graded rows from the 12-16 snapshot went into `legs-2.csv` (595 prop rungs void for DNPs, 0 ungradable). The grader was rebuilt and re-checked: all 2,364 stored 12-15 rows matched exactly. 148 games are graded. Calibration (n / games or player-games / hit / implied / SE by games):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 4974 / 148 / 62.4 / 65.7 / -0.9 | 9397 / 1771 / 60.8 / 65.2 / -3.9 |
+| -250..-399 | 4181 / 148 / 74.2 / 75.8 / -0.5 | 5574 / 1699 / 71.3 / 75.7 / -4.1 |
+| -400..-649 | 3526 / 148 / 81.5 / 83.1 / -0.5 | 4319 / 1620 / 79.0 / 83.3 / -4.6 |
+| <=-650 | 3775 / 148 / 88.8 / 91.0 / -0.9 | 8861 / 1712 / 88.5 / 92.5 / -6.1 |
+
+- **Prop shades updated** to x 60.8/65.2, 71.3/75.7, 79.0/83.3, 88.5/92.5. Team buckets are still under 2 SE by games: no team shade.
+- Groups at -150 and shorter (n / games / hit / implied): dog spread rungs 4948 / 148 / 83.5 / 83.0 (the edge over implied has shrunk from +1.1 to +0.5 in two nights); favorites' spread rungs 471 / 94 / 63.3 / 70.5; game-total Overs 2768 / 148 / 74.1 / 77.9; Unders 2944 / 148 / 75.1 / 78.3; team-total Overs 2484 / 148 / 70.8 / 73.5; 1H moneylines 87 / 87 / 60.9 / 70.4 (shade now x 60.9/70.4).
+- Picked legs **62-7** (69 legs) against a summed fair of 56.29: still not overconfident.
+
+**What shaped the 12-17 slate: pick'ems only (3 games)**
+- **Nothing clears the floor.** The best pair is 0.960 (DAL +15.5 `cg` +3.4 with the POR@IND Under 240.5), 0.942 without Dallas, and the best 3-leg is 0.930. The Dallas cushions would also fail the questionable-starter rule: Irving left 12-16 with knee soreness, Dallas hadn't submitted its report by 10:45 AM ET, it's on a back-to-back, and Philadelphia may get Jaylen Brown back (Pinnacle moved PHI 72.0% -> 72.7% between pulls).
+- **Indiana is also on a back-to-back with Haliburton unlisted** after leaving 12-16 with leg soreness, so no IND legs or props.
+- **Pick'ems:** PHI 0.70, POR 0.53 (coin flip, market favorite; the ratings prefer Indiana), DEN 0.61. All market favorites.
+

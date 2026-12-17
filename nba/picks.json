@@ -1,6 +1,44 @@
 {
   "slates": [
     {
+      "id": "2026-12-17-nba",
+      "sport": "nba",
+      "label": "NBA picks: Thu Dec 17",
+      "made": "2026-12-17T15:48:35Z",
+      "week": 9,
+      "note": "Pick'ems only: no parlay on the 3-game board clears the 0.97 profit floor (best pair 0.960, built on Dallas cushions while Irving is questionable after leaving last night with knee soreness). Dallas and Indiana are both on the second night of a back-to-back with stars (Irving, Haliburton) unlisted at 10:45 AM ET.",
+      "parlays": [],
+      "pickem": [
+        {
+          "ev": "bbac99a30df5c40cf51a325fe9bc2847",
+          "home": "Philadelphia 76ers",
+          "away": "Dallas Mavericks",
+          "t": "2026-12-18T00:10:00Z",
+          "w": "Philadelphia 76ers",
+          "conf": 0.7,
+          "why": "Market 72.7% no-vig (Pinnacle), ratings 41% after three straight 17-32 point losses; Dallas is on a back-to-back, Irving (knee) is unlisted and P.J. Washington is out."
+        },
+        {
+          "ev": "e70266663a38061d0040939fdb73dfbf",
+          "home": "Indiana Pacers",
+          "away": "Portland Trail Blazers",
+          "t": "2026-12-18T00:10:00Z",
+          "w": "Portland Trail Blazers",
+          "conf": 0.53,
+          "why": "Coin flip: market 54.4% Portland (Pinnacle); Indiana is on a back-to-back and Haliburton left last night with leg soreness, so take the market favorite."
+        },
+        {
+          "ev": "1dd29cca19d34e7c3ce46c2f17be593f",
+          "home": "Denver Nuggets",
+          "away": "Atlanta Hawks",
+          "t": "2026-12-18T02:10:00Z",
+          "w": "Denver Nuggets",
+          "conf": 0.61,
+          "why": "Market 61.8% no-vig (Pinnacle), ratings 49%; Atlanta is without Jalen Johnson and McCollum, Denver is missing only Spencer Jones."
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-nba",
       "sport": "nba",
       "label": "NBA picks: Wed Dec 16",
