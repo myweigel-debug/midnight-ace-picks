@@ -466,3 +466,18 @@ These are the slates the owner's notes call "Week 9". ESPN numbers the Oct 29 - 
 2. **Market moves checked leg by leg (3b).** Since Sunday the whole market moved half a point toward CIN (3 → 3.5), MIN (3 → 3.5/4) and BAL (PIT -3 → -2.5), and 3 points toward IND (TEN -2 → IND -1 at Pinnacle). Each move has a named reason (Lloyd out, three DET tackles out, Rudolph vs Brissett with a wind/snow forecast, Indy's 27-0 win). The chosen alt rungs are 5-10 pts beyond the moved main lines, the history sweep agrees with or beats the market in every window, and DK is still the cheapest book. Colts +8.5 is the only leg where the market moved toward us; grade whether the "moved away by half a point, alt still cheap" legs close against us.
 3. **One leg shorter than -700 (Steelers +12.5 -940) was taken for hit rate.** It ties Steelers +9.5 on EV (0.9764 vs 0.9762) but raises P(hit) from 0.582 to 0.614. Low total (39), a weather-suppressed game and a 2.5-pt spread make a 13+ Ravens win rare (history 86-91%). Track whether the -700+ leg rule should allow this "equal EV, higher P" case.
 4. **No game is shared between the two parlays**, and no leg touches Thursday's or Saturday's games, so Thursday's slate keeps SF@LAC, SEA@PHI and CHI@BUF fully open.
+
+## 2026-12-17 review (Thursday run, ESPN Week 15)
+**Week 15 so far:** no game is final (SF@LAC kicks off tonight). The record, CLV, line history and running tallies are unchanged from the 2026-12-15 review, and no rows were added to history/legs-2.csv. News bets: none placed.
+
+**Tuesday slate, interim line movement (DK at publish → DK now, not CLV):** 1 toward us, 2 flat, 2 away.
+- Toward us: Colts +8.5 (-427 → -454).
+- Flat: Steelers +12.5 (-880 → -800 at DK, no-vig flat at 0.881), so it is flat on the market.
+- Away: Panthers +8.5 (consensus 0.680 → 0.668) and Lions +10.5 (Pinnacle no-vig 0.736 → 0.699). Detroit lost two OTs, and the market moved to MIN -4.5.
+
+**Lessons applied this run**
+1. **The sensitivity sweep vetoed the best-EV leg again.** 49ers -3.5 (-302) was the board's best team leg (-0.8% EV, Pinnacle-priced). games.csv puts 10-point favorites (~50 total) winning by 4+ at 60-69% in all 22 windows, against a 75% market. Pinnacle prices short buy-downs on big favorites richer than history does. This is the second time the sweep has caught a big-spread rung (CAR +14.5 on 12-06). Keep running the sweep on every finalist, not just the shaded ones.
+2. **Use the floor-clearing pair to maximize P, not EV.** Ravens +9.5 (0.972, P 0.548) beat Ravens +8.5 (0.977, P 0.541). This follows the rule: maximize joint hit probability while clearing the floor.
+3. **Second parlay: prefer the target-meeting disjoint pair over a shared-leg pair with better EV.** Giants +3.5 / Packers TT o18.5 (0.953, P 0.611) was chosen over Bears/Giants or Ravens/Giants (0.966, P 0.52-0.53). The others would put one Bears or Ravens loss on both parlays. Grade whether giving up about 1.3 pts of EV for game-disjointness and +8 pts of P pays off over time.
+4. **Hedging an open Tuesday side is allowed and used.** Ravens +9.5 against Tuesday's Steelers +12.5 can't lose together (one needs a PIT win by 10+, the other a BAL win by 13+).
+5. **The board was thin again** (Tuesday had two pairs above the floor): one pair clears the floor (0.972), and the second is the 2-parlay minimum. Both are $50, with no props and no 3-leg parlay.
