@@ -37,7 +37,9 @@
               "p": 17.5,
               "o": -575,
               "fair": 0.849,
-              "cg": 3.8
+              "cg": 3.8,
+              "cl": -660,
+              "clp": 0.825
             }
           ]
         },
@@ -70,7 +72,9 @@
               "p": 17.5,
               "o": -439,
               "fair": 0.81,
-              "cg": 3.4
+              "cg": 3.4,
+              "cl": -294,
+              "clp": 0.72
             }
           ]
         },
@@ -104,7 +108,9 @@
               "p": 19.5,
               "o": -247,
               "fair": 0.694,
-              "cg": 2.2
+              "cg": 2.2,
+              "cl": -236,
+              "clp": 0.681
             }
           ]
         }
@@ -124,9 +130,9 @@
           "home": "Toronto Raptors",
           "away": "Golden State Warriors",
           "t": "2026-12-19T00:10:00Z",
-          "w": "Toronto Raptors",
-          "conf": 0.51,
-          "why": "Coin flip: market 50.5% Toronto (Pinnacle); Curry and Green are questionable, so take the market favorite."
+          "w": "Golden State Warriors",
+          "conf": 0.59,
+          "why": "Flipped to Golden State at 6:25 PM ET: Toronto is without Scottie Barnes (and Battle), and the market moved from Toronto 50.5% to Golden State 58.7% no-vig (Pinnacle -153) even with Green out and Curry questionable."
         },
         {
           "ev": "337a082604acb078e9485c194fca3c0f",
