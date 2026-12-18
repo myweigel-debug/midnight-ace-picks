@@ -1,6 +1,226 @@
 {
   "slates": [
     {
+      "id": "2026-12-18-nba",
+      "sport": "nba",
+      "label": "NBA picks: Fri Dec 18",
+      "made": "2026-12-18T15:41:38Z",
+      "week": 9,
+      "note": "Three parlays from the four cheapest dog cushions on a 12-game board (Memphis, Brooklyn, Sacramento, Washington, DK 3.4-4.0 points under the other books) plus Donovan Mitchell 20+ points; Memphis appears in #1 and #3. Lakers-Wolves, Warriors-Raptors and Suns-Bucks get no legs (Doncic, Curry, Green, Herro questionable), and the 3-leg was dropped because no fifth game clears the profit floor.",
+      "parlays": [
+        {
+          "id": "2026-12-18-nba-1",
+          "stake": 100,
+          "prob": 0.671,
+          "ev": -0.004,
+          "why": "Memphis +14.5: fair 79.0% vs DK 79.0% implied (-377), DK 4.0 pts cheaper than 6 books, and Memphis has the league's best blowout tail (failed the spread by 12+ once in 29). Brooklyn +17.5: fair 84.9% vs 85.2% implied (-575), DK 3.8 pts cheap; Orlando is without Banchero and Franz Wagner, and Pinnacle moved toward Brooklyn between pulls.",
+          "legs": [
+            {
+              "ev": "289f751f39fdc169b7f561f73c13c116",
+              "home": "Memphis Grizzlies",
+              "away": "Houston Rockets",
+              "t": "2026-12-19T01:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Memphis Grizzlies",
+              "p": 14.5,
+              "o": -377,
+              "fair": 0.79,
+              "cg": 4.0
+            },
+            {
+              "ev": "43cc55052c7a57745a18e19876ab6a5c",
+              "home": "Brooklyn Nets",
+              "away": "Orlando Magic",
+              "t": "2026-12-19T00:40:00Z",
+              "mk": "alternate_spreads",
+              "n": "Brooklyn Nets",
+              "p": 17.5,
+              "o": -575,
+              "fair": 0.849,
+              "cg": 3.8
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-nba-2",
+          "stake": 50,
+          "prob": 0.652,
+          "ev": -0.012,
+          "why": "Sacramento +19.5: fair 80.6% vs 81.1% implied (-429), DK 3.5 pts cheaper than 5 books; Keegan Murray's absence is on the morning report and priced. Washington +17.5: fair 81.0% vs 81.4% implied (-439), DK 3.4 pts cheap, no questionable starters, and Pinnacle moved toward Washington (+7 -110 to -115).",
+          "legs": [
+            {
+              "ev": "ec59d150632cfc9bad431464a3499e16",
+              "home": "New Orleans Pelicans",
+              "away": "Sacramento Kings",
+              "t": "2026-12-19T01:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Sacramento Kings",
+              "p": 19.5,
+              "o": -429,
+              "fair": 0.806,
+              "cg": 3.5
+            },
+            {
+              "ev": "ce2e98943ea5c6540da03670737b9fd1",
+              "home": "Washington Wizards",
+              "away": "New York Knicks",
+              "t": "2026-12-19T00:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Washington Wizards",
+              "p": 17.5,
+              "o": -439,
+              "fair": 0.81,
+              "cg": 3.4
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-nba-3",
+          "stake": 50,
+          "prob": 0.608,
+          "ev": -0.027,
+          "why": "Memphis +19.5: fair 87.6% vs 87.8% implied (-720), DK 3.5 pts cheap. Mitchell 20+ points: fair 69.4% vs 71.2% implied (-247), DK 2.2 pts cheaper than 8 books; 20+ in 14 of his last 15 and 21 of 26 in a pick'em game with no Cleveland injuries, so no blowout bench risk.",
+          "legs": [
+            {
+              "ev": "289f751f39fdc169b7f561f73c13c116",
+              "home": "Memphis Grizzlies",
+              "away": "Houston Rockets",
+              "t": "2026-12-19T01:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Memphis Grizzlies",
+              "p": 19.5,
+              "o": -720,
+              "fair": 0.876,
+              "cg": 3.5
+            },
+            {
+              "ev": "99a611bb567a29c81d1817f281674209",
+              "home": "Detroit Pistons",
+              "away": "Cleveland Cavaliers",
+              "t": "2026-12-19T00:40:00Z",
+              "mk": "player_points_alternate",
+              "n": "Over",
+              "d": "Donovan Mitchell",
+              "p": 19.5,
+              "o": -247,
+              "fair": 0.694,
+              "cg": 2.2
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "a62f407f6e1208dcff81d624346911e9",
+          "home": "Charlotte Hornets",
+          "away": "Oklahoma City Thunder",
+          "t": "2026-12-19T00:10:00Z",
+          "w": "Oklahoma City Thunder",
+          "conf": 0.6,
+          "why": "Market 60.4% no-vig (Pinnacle), ratings 56%; OKC is without Holmgren, Jalen Williams, Caruso and Wallace, Charlotte without Knueppel."
+        },
+        {
+          "ev": "3cecb31c2f804bcfeccaa6922b5fee91",
+          "home": "Toronto Raptors",
+          "away": "Golden State Warriors",
+          "t": "2026-12-19T00:10:00Z",
+          "w": "Toronto Raptors",
+          "conf": 0.51,
+          "why": "Coin flip: market 50.5% Toronto (Pinnacle); Curry and Green are questionable, so take the market favorite."
+        },
+        {
+          "ev": "337a082604acb078e9485c194fca3c0f",
+          "home": "Miami Heat",
+          "away": "Los Angeles Clippers",
+          "t": "2026-12-19T00:10:00Z",
+          "w": "Miami Heat",
+          "conf": 0.79,
+          "why": "Market 80% no-vig (Pinnacle), ratings 72%; the Clippers are without Beal, Gordon, Miller and Nnaji."
+        },
+        {
+          "ev": "ce2e98943ea5c6540da03670737b9fd1",
+          "home": "Washington Wizards",
+          "away": "New York Knicks",
+          "t": "2026-12-19T00:10:00Z",
+          "w": "New York Knicks",
+          "conf": 0.67,
+          "why": "Market 67.9% no-vig (Pinnacle), ratings 62%; Washington has no questionable starters but has lost 4 of 5."
+        },
+        {
+          "ev": "f8d1f260b9ff6b176b16106428da0105",
+          "home": "Boston Celtics",
+          "away": "Utah Jazz",
+          "t": "2026-12-19T00:40:00Z",
+          "w": "Boston Celtics",
+          "conf": 0.82,
+          "why": "Market 82% no-vig (Pinnacle), ratings 82%; Boston has won five straight by 10+, Utah is without Peterson and Josh Green."
+        },
+        {
+          "ev": "43cc55052c7a57745a18e19876ab6a5c",
+          "home": "Brooklyn Nets",
+          "away": "Orlando Magic",
+          "t": "2026-12-19T00:40:00Z",
+          "w": "Orlando Magic",
+          "conf": 0.62,
+          "why": "Market 62.7% no-vig (Pinnacle) even without Banchero and Franz Wagner; Brooklyn's Demin is questionable (illness)."
+        },
+        {
+          "ev": "99a611bb567a29c81d1817f281674209",
+          "home": "Detroit Pistons",
+          "away": "Cleveland Cavaliers",
+          "t": "2026-12-19T00:40:00Z",
+          "w": "Detroit Pistons",
+          "conf": 0.51,
+          "why": "Coin flip: Pinnacle has the moneyline at 50/50 but Detroit -1 on the spread and the consensus leans Detroit; ratings 66% Detroit even without Cunningham."
+        },
+        {
+          "ev": "29e4766ce10a58ce47c86c23243d6916",
+          "home": "San Antonio Spurs",
+          "away": "Chicago Bulls",
+          "t": "2026-12-19T01:10:00Z",
+          "w": "San Antonio Spurs",
+          "conf": 0.81,
+          "why": "Market 82% no-vig (Pinnacle), ratings 75%; Chicago is without Coby White, San Antonio without Fox and Keldon Johnson."
+        },
+        {
+          "ev": "289f751f39fdc169b7f561f73c13c116",
+          "home": "Memphis Grizzlies",
+          "away": "Houston Rockets",
+          "t": "2026-12-19T01:10:00Z",
+          "w": "Houston Rockets",
+          "conf": 0.62,
+          "why": "Market 63.9% no-vig (Pinnacle); ratings lean Memphis (53%) but Memphis is without Boozer, Jerome, Jackson and Lopez, so the market wins."
+        },
+        {
+          "ev": "23950bc108c9b904ab75e600724a82b9",
+          "home": "Minnesota Timberwolves",
+          "away": "Los Angeles Lakers",
+          "t": "2026-12-19T01:10:00Z",
+          "w": "Minnesota Timberwolves",
+          "conf": 0.56,
+          "why": "Coin flip: market 55.8% Minnesota (Pinnacle) with Doncic questionable; Edwards and DiVincenzo are out, so this stays close."
+        },
+        {
+          "ev": "d635602acc416b9ef25bd0c0fa032440",
+          "home": "Milwaukee Bucks",
+          "away": "Phoenix Suns",
+          "t": "2026-12-19T01:10:00Z",
+          "w": "Phoenix Suns",
+          "conf": 0.68,
+          "why": "Market 68.3% no-vig (Pinnacle), ratings 62%; Milwaukee has lost five straight by 11-33 and Herro is questionable, Turner out."
+        },
+        {
+          "ev": "ec59d150632cfc9bad431464a3499e16",
+          "home": "New Orleans Pelicans",
+          "away": "Sacramento Kings",
+          "t": "2026-12-19T01:10:00Z",
+          "w": "New Orleans Pelicans",
+          "conf": 0.72,
+          "why": "Market 73% no-vig (Pinnacle), ratings 66%; Sacramento is without Keegan Murray and has lost four of five by 11+."
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-nba",
       "sport": "nba",
       "label": "NBA picks: Thu Dec 17",

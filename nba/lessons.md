@@ -9,7 +9,7 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 6 (Nov 23-29) | 4-1 | +$13.85 | -$6.71 | 12-10 (exp 14.7) | -0.19 pts (4 of 9 legs positive) |
 | 7 (Nov 30-Dec 6) | 10-1 | +$176.18 | -$11.90 | 24-16 (exp 26.8) | -1.16 pts (3 of 22 legs positive) |
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
-| 9 (Dec 14-20, to date) | 3-2 | -$40.60 | -$6.10 | 18-8 | -0.91 pts (1 of 7 legs positive) |
+| 9 (Dec 14-20, to date) | 3-2 | -$40.60 | -$6.10 | 20-9 | -0.91 pts (1 of 7 legs positive) |
 | **Season (through wk 8)** | **26-5** | **+$415.83** | **-$36.21** | **74-48 (exp 80.6)** | **-1.55 pts (12 of 60)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
@@ -557,4 +557,31 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **Nothing clears the floor.** The best pair is 0.960 (DAL +15.5 `cg` +3.4 with the POR@IND Under 240.5), 0.942 without Dallas, and the best 3-leg is 0.930. The Dallas cushions would also fail the questionable-starter rule: Irving left 12-16 with knee soreness, Dallas hadn't submitted its report by 10:45 AM ET, it's on a back-to-back, and Philadelphia may get Jaylen Brown back (Pinnacle moved PHI 72.0% -> 72.7% between pulls).
 - **Indiana is also on a back-to-back with Haliburton unlisted** after leaving 12-16 with leg soreness, so no IND legs or props.
 - **Pick'ems:** PHI 0.70, POR 0.53 (coin flip, market favorite; the ratings prefer Indiana), DEN 0.61. All market favorites.
+
+## 2026-12-18 (Fri, week 9): grading 2026-12-17-nba
+**Record:** pick'ems only, **2-1** against 1.84 expected. PHI 0.70 ✓ (111-108 over Dallas), POR 0.53 ✓ (108-100 at Indiana), DEN 0.61 ✗ (Atlanta won 122-115 at Denver). No parlays, so no profit or CLV. Week 9 to date: parlays 3-2, -$40.60 (expected -$6.10); pick'ems 20-9. Season: parlays 29-7, +$375.23 against an expected -$42.31; pick'ems 94-57.
+- **Why DEN missed:** Denver's trade (Hachimura, Jones Jr. and Dunn out, trade pending) broke after publish, but Pinnacle closed DEN 61.6% against 61.8% at publish, so the market barely moved. Atlanta won without Jalen Johnson and McCollum. Mostly variance.
+- Coin flips: 1-0 (POR); season **23-26 over 49** (about -0.7 SE). 0.65+ picks 1-0 (PHI); season 55-18.
+**Underdog/fade scorecard:** still empty.
+**Line history:** +3,477 graded rows from the 12-17 snapshot went into `legs-2.csv` (0 prop rungs void, 0 ungradable). The grader was rebuilt and re-checked against the stored 12-16 rows: all 14,274 keys matched on stat, result and close, and it reproduced the same 595 voids. 151 games are graded. Calibration (n / games or player-games / hit / implied / SE by games):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 5075 / 151 / 62.4 / 65.7 / -0.9 | 9603 / 1809 / 60.8 / 65.2 / -3.9 |
+| -250..-399 | 4269 / 151 / 74.4 / 75.8 / -0.4 | 5705 / 1734 / 71.2 / 75.7 / -4.3 |
+| -400..-649 | 3596 / 151 / 81.6 / 83.1 / -0.5 | 4416 / 1654 / 79.1 / 83.3 / -4.5 |
+| <=-650 | 3850 / 151 / 89.0 / 91.0 / -0.9 | 9059 / 1749 / 88.5 / 92.5 / -6.4 |
+
+- Prop shades: x 60.8/65.2, 71.2/75.7, 79.1/83.3, 88.5/92.5. Team buckets are still under 2 SE by games, so there's no team shade.
+- Groups at -150 and shorter (n / games / hit / implied): dog spread rungs 5054 / 151 / 83.7 / 83.0; favorites' spread rungs 477 / 96 / 62.9 / 70.5; game-total Overs 2823 / 151 / 73.9 / 77.8 (shade now x 73.9/77.8); Unders 3004 / 151 / 75.6 / 78.3; team-total Overs 2536 / 151 / 70.7 / 73.5; 1H moneylines 89 / 89 / 61.8 / 70.3 (shade now x 61.8/70.3).
+- **Dog cushions with `cg` >= 3 (91 graded rungs):** they hit 92.3%. DK's price moved 0.8 points against us by the close on average, and only 35% of them shortened. That's consistent with the slightly negative CLV on cushions: the morning DK discount is partly stale, but the legs keep cashing.
+
+**What shaped the 12-18 slate (12 games, three parlays: $100 / $50 / $50)**
+- **No back-to-backs.** Every team tonight played on 12-16 (ET), so all 24 have one day of rest. The B2B rest rule vetoed nothing.
+- **Pinnacle posted every game, plus main player-points lines.** Deep cushion rungs still use the `cs` median (2-6 books).
+- **Four cheap dog groups cleared every check: Memphis, Brooklyn, Sacramento and Washington** (`cg` +3.4..+4.0). Between pulls Memphis got cheaper (`cg` +3.2 -> +4.0 at +14.5), and Pinnacle moved slightly toward Memphis, Brooklyn and Washington, so no edge decayed this time.
+- **Vetoes:** LAL@MIN (Doncic, Hyland, Kuminga and Shannon questionable), GSW@TOR (Curry and Green questionable; Battle and Murray-Boyles too), PHX@MIL (Herro questionable, Ament doubtful, Kennard questionable), and CLE@DET team legs (a pick'em with Joe questionable and two doubtful Pistons). Boston's -6.5 favorite rung was cheap at DK, but Pritchard and Scheierman are questionable, and favorites' rungs trail implied by 7.6 points in the line history.
+- **Brooklyn's tail, accepted and tracked:** the Nets have failed the spread by 12+ in 6 of 26 games (23% vs the league's 17.7%, under 1 SE). They're ATS-positive in 6 of their last 8, and Orlando is without Banchero and Franz Wagner. Demin (bench, ~20 minutes) went questionable (illness) on the 10:30 report, and Pinnacle still moved toward Brooklyn afterwards. If BKN +17.5 loses to a blowout, reinstate the Brooklyn tail veto.
+- **Washington's tail:** 6 of 28 failed by 12+ overall, and 4 of 13 as a 6+ point dog. That's why its leg sits in the $50 parlay, not the $100 one.
+- **The 4b player leg, and the shared game:** Mitchell 20+ points (`cg` +2.2, 8 books; 20+ in 14 of his last 15) is the only prop that clears the floor and the 2-leg target, and only with a Memphis cushion (x 0.973 with +19.5). Memphis therefore sits in #1 (+14.5) and #3 (+19.5). A Houston win by 20+ costs both, about a 12% chance by the model. Memphis has the league's best tail (1 of 29 failed by 12+). No fifth game had a team leg above the floor, so the 3-leg was dropped and the prop sits in only one parlay (the 12-17 rule).
 
