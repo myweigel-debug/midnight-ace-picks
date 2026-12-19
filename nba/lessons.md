@@ -9,8 +9,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 6 (Nov 23-29) | 4-1 | +$13.85 | -$6.71 | 12-10 (exp 14.7) | -0.19 pts (4 of 9 legs positive) |
 | 7 (Nov 30-Dec 6) | 10-1 | +$176.18 | -$11.90 | 24-16 (exp 26.8) | -1.16 pts (3 of 22 legs positive) |
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
-| 9 (Dec 14-20, to date) | 3-2 | -$40.60 | -$6.10 | 20-9 | -0.91 pts (1 of 7 legs positive) |
-| **Season (through wk 8)** | **26-5** | **+$415.83** | **-$36.21** | **74-48 (exp 80.6)** | **-1.55 pts (12 of 60)** |
+| 9 (Dec 14-20, to date) | 4-4 | -$164.90 | -$8.45 | 26-15 | -1.78 pts (1 of 13 legs positive) |
+| **Season (through 12-18)** | **30-9** | **+$250.93** | **-$44.66** | **100-63 (exp 106.8)** | **-1.59 pts (13 of 73)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -585,3 +585,32 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **Washington's tail:** 6 of 28 failed by 12+ overall, and 4 of 13 as a 6+ point dog. That's why its leg sits in the $50 parlay, not the $100 one.
 - **The 4b player leg, and the shared game:** Mitchell 20+ points (`cg` +2.2, 8 books; 20+ in 14 of his last 15) is the only prop that clears the floor and the 2-leg target, and only with a Memphis cushion (x 0.973 with +19.5). Memphis therefore sits in #1 (+14.5) and #3 (+19.5). A Houston win by 20+ costs both, about a 12% chance by the model. Memphis has the league's best tail (1 of 29 failed by 12+). No fifth game had a team leg above the floor, so the 3-leg was dropped and the prop sits in only one parlay (the 12-17 rule).
 
+## 2026-12-19 (Sat, week 9): grading 2026-12-18-nba
+**Record:** parlays **1-2, -$124.30** against an expected -$2.35. #1 ($100): Memphis +14.5 ✗ (Houston won 131-104, a 27-point loss) and Brooklyn +17.5 ✓ (lost by 4): -$100. #2 ($50): Sacramento +19.5 ✓ (won by 11) and Washington +17.5 ✓ (won by 3, even with Davis ruled out late): +$25.70. #3 ($50): Memphis +19.5 ✗ and Mitchell 20+ ✓ (26): -$50. Legs: team 3-2 (distinct legs; Memphis 0-2), props 1-0. Week 9 to date: parlays **4-4, -$164.90** (expected -$8.45). Season: parlays **30-9, +$250.93** against an expected -$44.66.
+- **Why Memphis lost:** Houston (Adams out late) led wire to wire. Memphis had the league's best blowout tail (1 of 29 failed by 12+), and the model put a 20+ Houston win at about 12%. That's mostly variance, but **the structure turned one 12% event into two losses (-$150)**. A shared game sat in two or more parlays on 12-06, 12-14, 12-16 and 12-18; this was the first time it cost both.
+- **New rule (from today):** a game may appear in at most one parlay per slate. If the floor-clearing legs all come from the same one or two games, publish fewer parlays rather than reuse a game. This narrows the 12-17 rule (no shared player leg) to the game level.
+- **Washington +17.5 survived a -7.6 point CLV hit** (Davis ruled out at 6:07 PM ET). It's a reminder that the late swap couldn't find a replacement at the floor, and that CLV, not the result, is the honest grade on that leg.
+**Pick'ems 6-6** against 7.99 expected (about -1.3 SE). Misses: OKC 0.60 (Charlotte won by 12), GSW 0.59 (the late flip; lost by 3 at Toronto), NYK 0.67 (lost by 3 at Washington even after Davis was ruled out), SAS 0.81 (Chicago won outright as an 82% dog), MIN 0.56 (coin flip, after Doncic was cleared) and NOP 0.72 (Sacramento by 11). Five of six misses were road/home favorites of 0.56-0.81 losing close games or to rested dogs; none was foreseeable from news we had. Season pick'ems **100-63** (expected 106.8, from picks.json confs). By band: 0.50-0.58 **25-27** (exp 27.9), 0.59-0.64 **17-14** (exp 19.1), 0.65+ **58-22** (exp 59.9). The 0.59-0.64 band is running 2 wins light over 31 picks (under 1 SE); keep watching.
+**CLV (12-18):** Brooklyn +17.5 -1.2, Washington +17.5 -7.6, Mitchell 20+ -2.8, Memphis +14.5 -2.7, Sacramento +19.5 0.0, Memphis +19.5 -2.5. 0 of 6 positive, average -2.8. Season about **-1.59 over 73 legs (13 positive)**. Week 9: about -1.78 over 13 legs (1 positive). The cushions keep closing against the morning DK discount; it's the hit rate (line history below) that has carried them.
+**Underdog/fade scorecard:** still empty (no pick'em differed from Pinnacle by more than 3 points).
+**Line history:** +13,744 graded rows from the 12-18 snapshot went into `legs-2.csv` (826 prop rungs void for DNPs, 0 ungradable). The grader was rebuilt and re-checked against the stored 12-17 rows: all 3,477 keys matched on stat, result and close. 163 games are graded. Calibration (n / games or player-games / hit / implied / SE by games):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 5471 / 163 / 62.9 / 65.7 / -0.8 | 10429 / 1960 / 61.0 / 65.2 / -3.9 |
+| -250..-399 | 4611 / 163 / 74.6 / 75.8 / -0.4 | 6164 / 1874 / 71.5 / 75.7 / -4.2 |
+| -400..-649 | 3887 / 163 / 81.8 / 83.1 / -0.5 | 4772 / 1796 / 79.2 / 83.3 / -4.6 |
+| <=-650 | 4152 / 163 / 89.0 / 91.0 / -0.9 | 9783 / 1896 / 88.6 / 92.5 / -6.4 |
+
+- Prop shades updated to x 61.0/65.2, 71.5/75.7, 79.2/83.3, 88.6/92.5. Team buckets are still under 2 SE by games: no team shade.
+- Groups at -150 and shorter (n / games / hit / implied): dog spread rungs 5452 / 163 / 83.7 / 83.0; favorites' spread rungs 520 / 105 / 62.3 / 70.5; game-total Overs 3048 / 163 / 75.1 / 77.9 (shade now x 75.1/77.9); Unders 3242 / 163 / 75.3 / 78.3; team-total Overs 2731 / 163 / 71.4 / 73.5; 1H moneylines 96 / 96 / 62.5 / 70.4 (shade now x 62.5/70.4).
+- **Dog alt-spread rungs at DK -250..-399:** 983 rungs / 163 games hit 78.8% against 75.9% implied (cg >= 2.5: 84.2% vs 75.9% over 31 games). At -400..-649: 84.6% vs 83.4% (cg >= 2.5: 89.0% vs 83.2%, 33 games). The cushion family still beats its price; the losses come from concentration, not the leg type.
+- Picked legs with a stored fair: **65-9** (74 legs) against a summed fair of 61.11. Still not overconfident.
+
+**What shaped the 12-19 slate (4 games, one $50 parlay)**
+- **All four candidate teams were on the second night of a back-to-back** (Charlotte, Orlando, Chicago and the Lakers all played 12-18), and none had filed an injury report by the 1:00 PM ET report. None of the four has rested a rotation player on a back-to-back this season, so the B2B rest rule vetoed nothing, but the run waited until 18:08 UTC for the reports. They never came.
+- **The new one-game-per-parlay rule capped the slate at one parlay.** Floor-clearing team legs came from only three games (Orlando, Chicago, Lakers cushions, all `cg` +3.0..+4.4). Charlotte's +20.5/+21.5 lost their DK edge between pulls (`cg` +2.7 -> +1.8, EV -3.3%), so no fourth game paired.
+- **Lakers +12.5 dropped on unexplained movement.** Pinnacle went DEN -192 -> -211 (64.1% -> 66.0%) between 15:06 and 18:08 with no public news, while DK's Lakers +12.5 drifted -277 -> -258 (`cg` +4.4). Doncic (calf, questionable on 12-18, 37 minutes last night) is the likely reason, so this is the 3b rule: find the reason before taking a side the market is leaving. Track whether the Lakers cover; if they do, the movement was noise.
+- **Sensitivity check:** pickcenter-based empirical cover rates for 3.5-8.5 point dogs (212 team-games) put the cushions about 2 points below our fair (71% at 7.5 beyond the spread, 82% at 12.5 beyond). The DK line history (163 games) says dog rungs beat their price, so the fair holds. At the empirical rates the parlay would be about 0.96, below the floor. Watch whether the cushions' edge is real or a sample artifact.
+- **4b:** no player leg cleared the floor with a cushion from another game. The near-misses were vetoed: Tre Jones 8+ (bench, about 19 minutes), Holiday (questionable) and Hachimura (trade pending).
+- **Pick'ems:** all four are market favorites at 0.62-0.67 (POR, ATL, DAL, DEN). There are no coin flips.

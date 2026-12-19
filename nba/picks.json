@@ -1,6 +1,87 @@
 {
   "slates": [
     {
+      "id": "2026-12-19-nba",
+      "sport": "nba",
+      "label": "NBA picks: Sat Dec 19",
+      "made": "2026-12-19T18:09:20Z",
+      "week": 9,
+      "note": "One $50 parlay: Orlando +12.5 and Chicago +18.5, two dog cushions in different games with DK 3.0-3.8 points under the other books. New rule after 12-18's double Memphis loss: no game in more than one parlay. The Lakers legs were dropped when Pinnacle moved 2.7 points toward Denver with no public news and the Lakers report unfiled (Doncic, calf, second night of a back-to-back), and Charlotte's cushions lost their DK edge, so no second parlay clears the floor.",
+      "parlays": [
+        {
+          "id": "2026-12-19-nba-1",
+          "stake": 50,
+          "prob": 0.624,
+          "ev": -0.01,
+          "why": "Orlando +12.5: fair 74.6% vs DK 75.2% implied (-304), DK 3.0 pts cheaper than the median of 7 books; Atlanta is without Jalen Johnson, McCollum and Wiggins, and Orlando won 101-97 at Brooklyn last night. Chicago +18.5: fair 83.6% vs 83.7% implied (-514), DK 3.8 pts cheaper than 5 books; Dallas is without Irving, Washington and Lively, and Chicago is 18-9 ATS and just beat San Antonio outright. Both teams are on the second night of a back-to-back with reports unfiled at 1 PM ET, hence $50.",
+          "legs": [
+            {
+              "ev": "eb144fd68b70fe42e639abfb73c195cd",
+              "home": "Atlanta Hawks",
+              "away": "Orlando Magic",
+              "t": "2026-12-20T00:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Orlando Magic",
+              "p": 12.5,
+              "o": -304,
+              "fair": 0.746,
+              "cg": 3.0
+            },
+            {
+              "ev": "eda6e3b9d9b1bbf5672382761b9196bf",
+              "home": "Dallas Mavericks",
+              "away": "Chicago Bulls",
+              "t": "2026-12-20T01:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Chicago Bulls",
+              "p": 18.5,
+              "o": -514,
+              "fair": 0.836,
+              "cg": 3.8
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "6fd275fee7cbf5509870e05b57267375",
+          "home": "Charlotte Hornets",
+          "away": "Portland Trail Blazers",
+          "t": "2026-12-19T23:10:00Z",
+          "w": "Portland Trail Blazers",
+          "conf": 0.63,
+          "why": "Market 63.3% no-vig (Pinnacle -188); Charlotte is on a back-to-back without Knueppel and likely Miller (left 12-18 with concussion symptoms) and White (calf)."
+        },
+        {
+          "ev": "eb144fd68b70fe42e639abfb73c195cd",
+          "home": "Atlanta Hawks",
+          "away": "Orlando Magic",
+          "t": "2026-12-20T00:10:00Z",
+          "w": "Atlanta Hawks",
+          "conf": 0.62,
+          "why": "Market 61.9% no-vig (Pinnacle -174); Orlando is on a back-to-back without Banchero and Franz Wagner, Atlanta without Jalen Johnson and McCollum."
+        },
+        {
+          "ev": "eda6e3b9d9b1bbf5672382761b9196bf",
+          "home": "Dallas Mavericks",
+          "away": "Chicago Bulls",
+          "t": "2026-12-20T01:10:00Z",
+          "w": "Dallas Mavericks",
+          "conf": 0.67,
+          "why": "Market 66.8% no-vig (Pinnacle -218) even with Irving, Washington and Lively out; Chicago is on a back-to-back after winning at San Antonio."
+        },
+        {
+          "ev": "8da3d43eeaf0f9bfd42607bad6dd5899",
+          "home": "Denver Nuggets",
+          "away": "Los Angeles Lakers",
+          "t": "2026-12-20T02:10:00Z",
+          "w": "Denver Nuggets",
+          "conf": 0.66,
+          "why": "Market 66.0% no-vig (Pinnacle -211, up from 64.1% this morning); the Lakers are on a back-to-back at altitude with Doncic's calf status unfiled."
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-nba",
       "sport": "nba",
       "label": "NBA picks: Fri Dec 18",
