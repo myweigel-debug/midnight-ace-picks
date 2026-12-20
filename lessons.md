@@ -481,3 +481,29 @@ These are the slates the owner's notes call "Week 9". ESPN numbers the Oct 29 - 
 3. **Second parlay: prefer the target-meeting disjoint pair over a shared-leg pair with better EV.** Giants +3.5 / Packers TT o18.5 (0.953, P 0.611) was chosen over Bears/Giants or Ravens/Giants (0.966, P 0.52-0.53). The others would put one Bears or Ravens loss on both parlays. Grade whether giving up about 1.3 pts of EV for game-disjointness and +8 pts of P pays off over time.
 4. **Hedging an open Tuesday side is allowed and used.** Ravens +9.5 against Tuesday's Steelers +12.5 can't lose together (one needs a PIT win by 10+, the other a BAL win by 13+).
 5. **The board was thin again** (Tuesday had two pairs above the floor): one pair clears the floor (0.972), and the second is the 2-parlay minimum. Both are $50, with no props and no 3-leg parlay.
+
+## 2026-12-20 review (Sunday run, ESPN Week 15)
+**Week 15 so far:** three games are final: SF 31 @ LAC 21 (Thu), SEA 25 @ PHI 17 (Sat), CHI 28 @ BUF 34 (Sat). Graded from ESPN box scores; nflverse cross-check found 137 stat lines and 0 mismatches.
+- **Legs: 1-0, a team leg.** Bears +9.5 (thu-1) won: Chicago lost by 6. No parlay is settled yet. thu-1 still needs Ravens +9.5 today.
+- **Pick'ems: 3-0.** SF 0.81, SEA 0.83 and BUF 0.60 won (the Thursday picks, newest before kickoff). **Season 74-29.** No near coin flips, so that row stays **6-7**. Underdog picks: none.
+- **CLV:** Bears +9.5 closed at **-2.3 pts** (`clp` 0.708 vs publish `mkt` 0.731). The market moved toward Buffalo through the week while Chicago's secondary injuries piled up. The leg still won by 3.5 points of cushion.
+- **Interim moves on the open Tue/Thu legs (DK at publish → DK this morning, not CLV):**
+  - Toward us: Ravens +9.5 (-307 → -324), Steelers +12.5 (-880 → -920), Panthers +8.5 (-229 → -247), Packers TT o18.5 (-700 → -900, Willis back for MIA).
+  - Flat: Giants +3.5 (-274 → -272).
+  - Away: Colts +8.5 (-427 → -393) and Lions +10.5 (-290 → -261; Pinnacle no-vig 0.736 → 0.710).
+- **News bets:** none placed this week. **Stake tiers / ML scorecard / bonus parlays:** no new data.
+
+**Line history:** +5,631 graded rows for the three final games (from the 2026-12-15 tue/thu snapshots) went to history/legs-2.csv. 1,278 TD/longest/ungradable rows and 23 DNP rows were skipped.
+- These were three high-scoring games (52, 42 and 62 points) with favorites covering. Team rungs at -150 or shorter hit 80-100% against 65-94% implied, and prop Overs hit 69.9 / 80.0 / 91.5 / 96.6% (-150s / -250s / -400s / -650+) against implied 65.5 / 75.7 / 83.5 / 92.1.
+- That is one correlated script in three games, so there is **no shading change**: the -4 pt prop Over haircut and the halved model shading both stay.
+- **Picked legs: 180 graded, 74.4% hit vs about 75.3% stated fair.**
+
+**Lessons applied this run**
+1. **Hedge open early-week legs; never double them.** Seven Tue/Thu legs are still open in 6 of the 13 Sun/Mon games. BAL@PIT is excluded outright, because both sides are already open. In CIN@CAR, CLE@NYG, MIA@GB, IND@TEN and DET@MIN only the opposite side was allowed. Two legs on this slate are such middles: Titans +8.5 against Tuesday's Colts +8.5, and Vikings +9.5 against Tuesday's Lions +10.5. Neither pair can lose together.
+2. **A leg the market moved away from needs a reason, and an equal leg wins the tie.** Two totals were passed on this rule:
+   - Saints@Bucs Over 36.5 (consensus 0.744 → 0.68 after Shough and Irving were ruled out) was in the third-best pair at 0.948.
+   - Jets@Cardinals Over 36.5 (0.733 → 0.69 after Slovis was named the starter) was in a 0.941 pair.
+   The replacements are pairs the market moved toward or held: Broncos ML (Pinnacle 0.70 → 0.72) with Vikings +7.5, and Commanders ML with Vikings +9.5. They cost about 0.6 pts of EV.
+   The Jets alt spreads had also moved toward us all week, but DK repriced them at the 12:03Z re-poll (+4.5 -457 → -620, cg +1.3 → -2.0), which dropped them below the price-shopping bar. Always re-poll before pushing.
+3. **The 5-leg moneyline guard can only be met through open exposure.** Every 5-favorite build that clears -10% EV needs the PIT, NYG and IND moneylines, three coin-flip sides that are already open from Tue/Thu. That build has P(hit) about 0.10 against the 0.22 aim. The most-likely-to-win build (DEN, WAS, KC, HOU, GB) has P 0.24 but EV -14.9%. Situational factors checked again in games.csv (2010-17 vs 2018-25, 60-90% favorites): divisional, road, rest and late-season divisional spots all sit within 2.5 pts of implied in both halves, with nothing stable. Omitted for the fourth straight Sunday.
+4. **The board was thin for the 8th straight slate.** The best pair is 0.954 against the 0.97 floor; DK's alt-spread discount (cg +1.6 to +3.6) is real but smaller than on Tuesday. This is the Sunday 4-parlay minimum, all 2-leg, all team legs, all $50. Props with the -4 pt haircut run -4.6% EV or worse, so 4b QB/RB/WR variety is unmet again. The best raw-EV leg on the board, Emeka Egbuka Under 4.5 receptions (+2.6%, Pinnacle -180 vs DK -146), sits below the 0.65 pool bar (0.609).

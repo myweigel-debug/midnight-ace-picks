@@ -1,6 +1,407 @@
 {
  "slates": [
   {
+   "id": "2026-12-15-sun",
+   "label": "Sunday picks",
+   "made": "2026-12-20T12:05:16Z",
+   "week": 15,
+   "note": "Week 15 Sunday: four 2-leg all-team parlays at $50 (the Sunday minimum) built from Titans +8.5, Broncos +8.5/ML, Chiefs ML, Commanders ML and Vikings +7.5/+9.5, each leg in a different game within its parlay. None clears the 0.97 profit floor (best 0.955) on a thin board; the Titans and Vikings legs hedge open Tuesday sides. No props (best -4.6% EV), no 3-leg parlay (best 0.931), and all three bonus parlays are omitted on their EV guards.",
+   "parlays": [
+    {
+     "id": "2026-12-15-sun-1",
+     "stake": 50,
+     "prob": 0.7119,
+     "ev": -0.0454,
+     "why": "Titans +8.5 (-394): IND@TEN is a pick'em (Pinnacle IND -1, total 46), so Tennessee loses by 9+ only about 22% of the time; fair 78.3% vs 78.2% no-vig (7 books), games.csv 78-85% across 9 windows, DK the cheapest book by 3.6 pts. It hedges Tuesday's Colts +8.5 (the two can't both lose). Broncos +8.5 (-1440): Denver is a 7-pt road favorite at Las Vegas (dome) and the market has moved toward DEN all week (ML 70% to 72%); fair 90.9% vs 90.3% no-vig (5 books), history 93-98%, DK 2.2 pts cheaper. Different games, P 0.712, payout +34, EV -4.5%: below the 0.97 floor, so $50.",
+     "legs": [
+      {
+       "ev": "3b696c07ff6a1ef461d023a73db17584",
+       "home": "Tennessee Titans",
+       "away": "Indianapolis Colts",
+       "t": "2026-12-20T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Tennessee Titans",
+       "p": 8.5,
+       "o": -394,
+       "fair": 0.7833,
+       "cg": 3.58
+      },
+      {
+       "ev": "9f507007b9c0a7082c1471a5fa841336",
+       "home": "Las Vegas Raiders",
+       "away": "Denver Broncos",
+       "t": "2026-12-20T21:25:00Z",
+       "mk": "alternate_spreads",
+       "n": "Denver Broncos",
+       "p": 8.5,
+       "o": -1440,
+       "fair": 0.9088,
+       "cg": 2.15
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-sun-2",
+     "stake": 50,
+     "prob": 0.6508,
+     "ev": -0.0476,
+     "why": "Titans +8.5 (-394): same leg and reasoning as parlay 1 (fair 78.3% vs 78.2% no-vig, DK 3.6 pts cheaper; middle with Tuesday's Colts +8.5). Chiefs ML (-598): KC is a 10.5-pt home favorite on Monday night vs a Patriots team with Maye out and DeVito questionable (ribs); fair 83.1% vs Pinnacle's 83.2% no-vig (10 books), DK 1 pt cheaper; 20 mph wind in KC hurts both passing games but not a moneyline. Different games, P 0.651, payout +46, EV -4.8%: below the floor, $50.",
+     "legs": [
+      {
+       "ev": "3b696c07ff6a1ef461d023a73db17584",
+       "home": "Tennessee Titans",
+       "away": "Indianapolis Colts",
+       "t": "2026-12-20T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Tennessee Titans",
+       "p": 8.5,
+       "o": -394,
+       "fair": 0.7833,
+       "cg": 3.58
+      },
+      {
+       "ev": "b2759105c27a25289ea1938f290c50fd",
+       "home": "Kansas City Chiefs",
+       "away": "New England Patriots",
+       "t": "2026-12-22T01:15:00Z",
+       "mk": "h2h",
+       "n": "Kansas City Chiefs",
+       "o": -598,
+       "fair": 0.8308,
+       "cg": 0.99
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-sun-3",
+     "stake": 50,
+     "prob": 0.6204,
+     "ev": -0.0569,
+     "why": "Broncos ML (-293): Denver at Las Vegas, -7 with Mendoza's Raiders 28th of 32 in our EPA ratings; the market moved toward DEN all week (Pinnacle no-vig 70.2% to 72.1%); fair 72.8% vs 72.1%, history 76-82%. Vikings +7.5 (-750): MIN is a 4.5-pt home dog to Detroit in a dome; fair 85.2% vs 85.3% no-vig (5 books), history 88%, DK 2.2 pts cheaper; it hedges Tuesday's Lions +10.5. Different games, P 0.620, payout +52, EV -5.7%: below the floor, $50.",
+     "legs": [
+      {
+       "ev": "9f507007b9c0a7082c1471a5fa841336",
+       "home": "Las Vegas Raiders",
+       "away": "Denver Broncos",
+       "t": "2026-12-20T21:25:00Z",
+       "mk": "h2h",
+       "n": "Denver Broncos",
+       "o": -293,
+       "fair": 0.7281,
+       "cg": 0.45
+      },
+      {
+       "ev": "b34897a0368d570291d44e176c0c2331",
+       "home": "Minnesota Vikings",
+       "away": "Detroit Lions",
+       "t": "2026-12-21T01:20:00Z",
+       "mk": "alternate_spreads",
+       "n": "Minnesota Vikings",
+       "p": 7.5,
+       "o": -750,
+       "fair": 0.8521,
+       "cg": 2.24
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-sun-4",
+     "stake": 50,
+     "prob": 0.6036,
+     "ev": -0.0658,
+     "why": "Commanders ML (-249): Washington -5.5 at home vs Atlanta, dry 47F; Daniels practiced fully; fair 69.2% vs Pinnacle's 69.1% no-vig (10 books), DK 0.9 pts cheaper, history 65-70%. Vikings +9.5 (-960): Detroit wins by 10+ only about 13% of the time at -4.5; fair 87.2% vs 87.2% no-vig (4 books), history 88-90%, DK 1.9 pts cheaper; also a middle with Tuesday's Lions +10.5. Different games, P 0.604, payout +55, EV -6.6%: the required fourth Sunday parlay, below the floor, $50.",
+     "legs": [
+      {
+       "ev": "5931eee49f5f2656a5344e1388a68816",
+       "home": "Washington Commanders",
+       "away": "Atlanta Falcons",
+       "t": "2026-12-20T18:00:00Z",
+       "mk": "h2h",
+       "n": "Washington Commanders",
+       "o": -249,
+       "fair": 0.6919,
+       "cg": 0.88
+      },
+      {
+       "ev": "b34897a0368d570291d44e176c0c2331",
+       "home": "Minnesota Vikings",
+       "away": "Detroit Lions",
+       "t": "2026-12-21T01:20:00Z",
+       "mk": "alternate_spreads",
+       "n": "Minnesota Vikings",
+       "p": 9.5,
+       "o": -960,
+       "fair": 0.8725,
+       "cg": 1.88
+      }
+     ]
+    }
+   ],
+   "pickem": [
+    {
+     "ev": "5931eee49f5f2656a5344e1388a68816",
+     "home": "Washington Commanders",
+     "away": "Atlanta Falcons",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Washington Commanders",
+     "conf": 0.69,
+     "why": "Pinnacle no-vig 69% for Commanders."
+    },
+    {
+     "ev": "2f4b1899c1c278947920e0254b682d90",
+     "home": "Pittsburgh Steelers",
+     "away": "Baltimore Ravens",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Pittsburgh Steelers",
+     "conf": 0.58,
+     "why": "Pinnacle no-vig 57% for Steelers; near coin flip, so the market favorite."
+    },
+    {
+     "ev": "000fc688beb4fc004ecdad115d9adb1c",
+     "home": "Carolina Panthers",
+     "away": "Cincinnati Bengals",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Cincinnati Bengals",
+     "conf": 0.6,
+     "why": "Pinnacle no-vig 61% for Bengals; model shade to 60% (history/EPA, halved)."
+    },
+    {
+     "ev": "1cb23c83ae4af84cffcdae6b31d06e83",
+     "home": "New York Giants",
+     "away": "Cleveland Browns",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "New York Giants",
+     "conf": 0.58,
+     "why": "Pinnacle no-vig 58% for Giants; near coin flip, so the market favorite."
+    },
+    {
+     "ev": "99719df35bc2efdcc72096f865ed8841",
+     "home": "Green Bay Packers",
+     "away": "Miami Dolphins",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Green Bay Packers",
+     "conf": 0.87,
+     "why": "Pinnacle no-vig 87% for Packers; model shade to 87% (history/EPA, halved); Malik Willis back from IR."
+    },
+    {
+     "ev": "29211b6e78461220a2833184233f70e5",
+     "home": "Houston Texans",
+     "away": "Jacksonville Jaguars",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Houston Texans",
+     "conf": 0.65,
+     "why": "Pinnacle no-vig 65% for Texans; Lawrence out (concussion), Quinn Ewers starts."
+    },
+    {
+     "ev": "3b696c07ff6a1ef461d023a73db17584",
+     "home": "Tennessee Titans",
+     "away": "Indianapolis Colts",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Indianapolis Colts",
+     "conf": 0.51,
+     "why": "Pinnacle no-vig 50% for Colts; near coin flip, so the market favorite."
+    },
+    {
+     "ev": "e15a91cebf3480ff0b93b4fbacb09797",
+     "home": "Tampa Bay Buccaneers",
+     "away": "New Orleans Saints",
+     "t": "2026-12-20T18:00:00Z",
+     "w": "Tampa Bay Buccaneers",
+     "conf": 0.73,
+     "why": "Pinnacle no-vig 73% for Buccaneers; Shough out, Rattler starts."
+    },
+    {
+     "ev": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+     "home": "Arizona Cardinals",
+     "away": "New York Jets",
+     "t": "2026-12-20T21:05:00Z",
+     "w": "New York Jets",
+     "conf": 0.67,
+     "why": "Pinnacle no-vig 66% for Jets; model shade to 67% (history/EPA, halved); Kedon Slovis starts (Beck questionable)."
+    },
+    {
+     "ev": "77396e9d565860fbfd05779028223a8a",
+     "home": "Los Angeles Rams",
+     "away": "Dallas Cowboys",
+     "t": "2026-12-20T21:25:00Z",
+     "w": "Los Angeles Rams",
+     "conf": 0.64,
+     "why": "Pinnacle no-vig 64% for Rams; model shade to 64% (history/EPA, halved)."
+    },
+    {
+     "ev": "9f507007b9c0a7082c1471a5fa841336",
+     "home": "Las Vegas Raiders",
+     "away": "Denver Broncos",
+     "t": "2026-12-20T21:25:00Z",
+     "w": "Denver Broncos",
+     "conf": 0.73,
+     "why": "Pinnacle no-vig 72% for Broncos; model shade to 73% (history/EPA, halved)."
+    },
+    {
+     "ev": "b34897a0368d570291d44e176c0c2331",
+     "home": "Minnesota Vikings",
+     "away": "Detroit Lions",
+     "t": "2026-12-21T01:20:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.64,
+     "why": "Pinnacle no-vig 65% for Vikings; model shade to 64% (history/EPA, halved)."
+    },
+    {
+     "ev": "b2759105c27a25289ea1938f290c50fd",
+     "home": "Kansas City Chiefs",
+     "away": "New England Patriots",
+     "t": "2026-12-22T01:15:00Z",
+     "w": "Kansas City Chiefs",
+     "conf": 0.83,
+     "why": "Pinnacle no-vig 83% for Chiefs; DeVito questionable (ribs), Maye out."
+    },
+    {
+     "ev": "3f226ec5402c6ec4d84a59be80c2fa67",
+     "home": "Philadelphia Eagles",
+     "away": "Houston Texans",
+     "t": "2026-12-25T01:15:00Z",
+     "w": "Houston Texans",
+     "conf": 0.77,
+     "why": "DK no-vig 77% for Texans; later game, will be re-picked."
+    },
+    {
+     "ev": "2828c07018dfafbe96aba205809cc7ac",
+     "home": "Chicago Bears",
+     "away": "Green Bay Packers",
+     "t": "2026-12-25T18:00:00Z",
+     "w": "Chicago Bears",
+     "conf": 0.67,
+     "why": "DK no-vig 67% for Bears; later game, will be re-picked."
+    },
+    {
+     "ev": "126f27c71e8130ef87de0d137e833d9b",
+     "home": "Denver Broncos",
+     "away": "Buffalo Bills",
+     "t": "2026-12-25T21:30:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.59,
+     "why": "DK no-vig 59% for Bills; later game, will be re-picked."
+    },
+    {
+     "ev": "f1af9705dbd2bbe4f1555f080ad06ba2",
+     "home": "Seattle Seahawks",
+     "away": "Los Angeles Rams",
+     "t": "2026-12-26T01:15:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.67,
+     "why": "DK no-vig 67% for Seahawks; later game, will be re-picked."
+    },
+    {
+     "ev": "ca8982dccb6c3ae01525800317287f02",
+     "home": "Indianapolis Colts",
+     "away": "Cincinnati Bengals",
+     "t": "2026-12-26T21:30:00Z",
+     "w": "Cincinnati Bengals",
+     "conf": 0.8,
+     "why": "DK no-vig 80% for Bengals; later game, will be re-picked."
+    },
+    {
+     "ev": "cf5cefa5556bcd0156bd394171ef6c8e",
+     "home": "Minnesota Vikings",
+     "away": "Washington Commanders",
+     "t": "2026-12-27T01:00:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.72,
+     "why": "DK no-vig 72% for Vikings; later game, will be re-picked."
+    },
+    {
+     "ev": "8fd00347b6d77ce384d83cba814430d7",
+     "home": "New Orleans Saints",
+     "away": "Arizona Cardinals",
+     "t": "2026-12-27T18:00:00Z",
+     "w": "New Orleans Saints",
+     "conf": 0.62,
+     "why": "DK no-vig 62% for Saints; later game, will be re-picked."
+    },
+    {
+     "ev": "bd13d00f06ad222b0a1b6ea4d0add763",
+     "home": "Atlanta Falcons",
+     "away": "Tampa Bay Buccaneers",
+     "t": "2026-12-27T18:00:00Z",
+     "w": "Tampa Bay Buccaneers",
+     "conf": 0.63,
+     "why": "DK no-vig 63% for Buccaneers; later game, will be re-picked."
+    },
+    {
+     "ev": "0f23afce92c2f0af28973c0a7533763e",
+     "home": "Baltimore Ravens",
+     "away": "Cleveland Browns",
+     "t": "2026-12-27T18:00:00Z",
+     "w": "Baltimore Ravens",
+     "conf": 0.54,
+     "why": "DK no-vig 54% for Ravens; near coin flip, so the market favorite; later game, will be re-picked."
+    },
+    {
+     "ev": "74cb0e112d069cdbda1671ae85531f43",
+     "home": "Pittsburgh Steelers",
+     "away": "Carolina Panthers",
+     "t": "2026-12-27T18:00:00Z",
+     "w": "Pittsburgh Steelers",
+     "conf": 0.54,
+     "why": "DK no-vig 54% for Steelers; near coin flip, so the market favorite; later game, will be re-picked."
+    },
+    {
+     "ev": "29425f5c68826d615277cf9be2b82e00",
+     "home": "Las Vegas Raiders",
+     "away": "Tennessee Titans",
+     "t": "2026-12-27T18:00:00Z",
+     "w": "Las Vegas Raiders",
+     "conf": 0.57,
+     "why": "DK no-vig 57% for Raiders; near coin flip, so the market favorite; later game, will be re-picked."
+    },
+    {
+     "ev": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+     "home": "Miami Dolphins",
+     "away": "Los Angeles Chargers",
+     "t": "2026-12-27T18:00:00Z",
+     "w": "Los Angeles Chargers",
+     "conf": 0.63,
+     "why": "DK no-vig 63% for Chargers; later game, will be re-picked."
+    },
+    {
+     "ev": "669a7b568c2a64f9a136dadb0eda1da8",
+     "home": "New York Jets",
+     "away": "New England Patriots",
+     "t": "2026-12-27T18:00:00Z",
+     "w": "New York Jets",
+     "conf": 0.56,
+     "why": "DK no-vig 56% for Jets; near coin flip, so the market favorite; later game, will be re-picked."
+    },
+    {
+     "ev": "fc7cce3ae7c73cc7151357829e11b6d5",
+     "home": "Kansas City Chiefs",
+     "away": "San Francisco 49ers",
+     "t": "2026-12-27T21:25:00Z",
+     "w": "San Francisco 49ers",
+     "conf": 0.57,
+     "why": "DK no-vig 57% for 49ers; near coin flip, so the market favorite; later game, will be re-picked."
+    },
+    {
+     "ev": "b1c4ec04c3398a9efa25492000858384",
+     "home": "Dallas Cowboys",
+     "away": "Jacksonville Jaguars",
+     "t": "2026-12-28T01:20:00Z",
+     "w": "Jacksonville Jaguars",
+     "conf": 0.62,
+     "why": "DK no-vig 62% for Jaguars; later game, will be re-picked."
+    },
+    {
+     "ev": "ca92c191ebf7361ea56f9bbc09a5f51b",
+     "home": "Detroit Lions",
+     "away": "New York Giants",
+     "t": "2026-12-29T01:15:00Z",
+     "w": "Detroit Lions",
+     "conf": 0.71,
+     "why": "DK no-vig 71% for Lions; later game, will be re-picked."
+    }
+   ]
+  },
+  {
    "id": "2026-12-15-thu",
    "label": "Thursday picks",
    "made": "2026-12-17T19:04:30Z",
