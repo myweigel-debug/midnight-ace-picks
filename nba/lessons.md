@@ -9,8 +9,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 6 (Nov 23-29) | 4-1 | +$13.85 | -$6.71 | 12-10 (exp 14.7) | -0.19 pts (4 of 9 legs positive) |
 | 7 (Nov 30-Dec 6) | 10-1 | +$176.18 | -$11.90 | 24-16 (exp 26.8) | -1.16 pts (3 of 22 legs positive) |
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
-| 9 (Dec 14-20, to date) | 4-4 | -$164.90 | -$8.45 | 26-15 | -1.78 pts (1 of 13 legs positive) |
-| **Season (through 12-18)** | **30-9** | **+$250.93** | **-$44.66** | **100-63 (exp 106.8)** | **-1.59 pts (13 of 73)** |
+| 9 (Dec 14-20, to date) | 4-5 | -$214.90 | -$8.95 | 29-16 | -1.53 pts (2 of 15 legs positive) |
+| **Season (through 12-19)** | **30-10** | **+$200.93** | **-$45.16** | **103-64 (exp 109.4)** | **-1.55 pts (14 of 75)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -614,3 +614,31 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **Sensitivity check:** pickcenter-based empirical cover rates for 3.5-8.5 point dogs (212 team-games) put the cushions about 2 points below our fair (71% at 7.5 beyond the spread, 82% at 12.5 beyond). The DK line history (163 games) says dog rungs beat their price, so the fair holds. At the empirical rates the parlay would be about 0.96, below the floor. Watch whether the cushions' edge is real or a sample artifact.
 - **4b:** no player leg cleared the floor with a cushion from another game. The near-misses were vetoed: Tre Jones 8+ (bench, about 19 minutes), Holiday (questionable) and Hachimura (trade pending).
 - **Pick'ems:** all four are market favorites at 0.62-0.67 (POR, ATL, DAL, DEN). There are no coin flips.
+
+## 2026-12-20 (Sun, week 9): grading 2026-12-19-nba
+**Record:** parlay **0-1, -$50.00** against an expected -$0.50. #1 ($50): Orlando +12.5 ✓ (lost 99-91, by 8) and Chicago +18.5 ✗ (Dallas won 128-107, by 21). Legs: team 1-1, props none. Week 9 to date: parlays **4-5, -$214.90** (expected -$8.95). Season: parlays **30-10, +$200.93** against an expected -$45.16.
+- **Why Chicago lost:** the Bulls were on the second night of a back-to-back (their report was never filed before publish), and a depleted Dallas blew them out. The model gave a 19+ point Dallas win about 16%. It's variance, but both dog cushions on the 12-19 slate came from teams on a back-to-back, and this one lost. **New check:** a dog cushion on the second night of a back-to-back needs `cg` >= 3.5 *and* a filed report, or it goes in a $50 parlay only. Track it.
+- **The dropped Lakers leg would have won:** the Lakers won 114-106 at Denver. Pinnacle's unexplained move toward Denver (64.1% -> 66.0%) was noise this time. That's one case either way, so the 3b rule stands: find the reason before using a side the market is leaving.
+**Pick'ems 3-1** against 2.58 expected: POR 0.63 ✓, ATL 0.62 ✓, DAL 0.67 ✓, DEN 0.66 ✗ (see above). Season **103-64** (expected 109.4). By band: 0.50-0.58 **25-27**, 0.59-0.64 **19-14** (exp 21.0), 0.65+ **59-23** (exp 61.2).
+**CLV (12-19):** Orlando +12.5 **+0.9** (Pinnacle closed 73.9% vs 73.0% at publish), Chicago +18.5 **-0.8**. Week 9: about -1.53 over 15 legs (2 positive). Season about **-1.55 over 75 legs (14 positive)**.
+**Underdog/fade scorecard:** still empty.
+**Line history:** +4,376 graded rows from the 12-19 snapshot went into `legs-2.csv` (240 prop rungs void for DNPs, 0 ungradable). The grader was rebuilt and re-checked against the stored 12-18 rows: 12,570 keys matched, with results equal except 83 rebound-combo rungs from LAL@MIN, where ESPN has since corrected a box score (e.g. Doncic P+R 49 -> 50). Miami's 12-18 game was missing from the ESPN pull, so 1,174 stored rows couldn't be re-checked. 167 games are graded. Calibration (n / games or player-games / hit / implied / SE by games):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 5609 / 167 / 62.8 / 65.7 / -0.8 | 10700 / 2008 / 61.0 / 65.2 / -3.8 |
+| -250..-399 | 4723 / 167 / 74.5 / 75.8 / -0.4 | 6312 / 1919 / 71.4 / 75.7 / -4.1 |
+| -400..-649 | 3981 / 167 / 81.6 / 83.1 / -0.5 | 4893 / 1839 / 79.2 / 83.3 / -4.3 |
+| <=-650 | 4251 / 167 / 89.2 / 91.0 / -0.8 | 10021 / 1944 / 88.6 / 92.5 / -5.4 |
+
+- Prop shades: x 61.0/65.2, 71.4/75.7, 79.2/83.3, 88.6/92.5. Team buckets are still under 2 SE by games, so there's no team shade.
+- Groups at -150 and shorter (n / games / hit / implied): dog spread rungs 5589 / 167 / 83.6 / 83.0; favorites' spread rungs 529 / 109 / 62.4 / 70.4; game-total Overs 3121 / 167 / 74.8 / 77.9 (shade now x 74.8/77.9); Unders 3321 / 167 / 75.4 / 78.3; team-total Overs 2798 / 167 / 71.1 / 73.5; team-total Unders 2915 / 167 / 70.7 / 73.6; full-game moneylines 121 / 121 / 67.8 / 73.5; 1H moneylines 100 / 100 / 62.0 / 70.1 (shade now x 62.0/70.1).
+- Dog alt-spread rungs at DK -250..-399: 1011 / 167 games, 78.7% vs 75.9% implied (cg >= 2.5: 81.2% vs 76.0%, 61 games). At -400..-649: 84.4% vs 83.4% (cg >= 2.5: 90.5% vs 83.2%, 70 games).
+- Picked legs with a stored fair: **66-10** (76 legs) against a summed fair of 62.69. Still not overconfident.
+
+**What shaped the 12-20 slate (10 games, two parlays: $100 / $50)**
+- **Rest:** only Atlanta is on a back-to-back (it hosted Orlando on 12-19), and Atlanta's report was unfiled through 12:30 PM ET. Atlanta's game is pick'em only.
+- **Three odds pulls (15:06, 16:30, 17:30 UTC), and the market moved.** Boston went 72.2% -> 73.0% -> 74.6% (Pinnacle no-vig; spread -7.5 -> -8.5), and the DK Detroit cushions lost their edge (`cg` +3.6 -> +2.2, EV -0.1% -> -2.6%). The likely cause is Duren (hamstring, questionable), but there was no public news. Detroit was the 9 AM favorite pairing; it was dropped under 3b. Houston also drifted (71.4% -> 73.2%), but DK's Toronto cushions held `cg` +4.2, so Toronto stays in the $100 parlay. The late swap must re-check Poeltl, Shead and Battle.
+- **DK pulled the Memphis team-total Under 123.5 rung** between pulls (`cg` +3.2). The 122.5 rung was only about 1 point cheaper than the other books.
+- **Milwaukee's tail, accepted and tracked:** since Turner went out, Milwaukee has lost by 27, 33 and 15 in 8 games (failing by 17+ in 2 of 8), against a model 18%. Over the season, though, the Bucks fail by 12+ at the league rate (5 of 29). If MIL +16.5 loses to a blowout, add a Milwaukee tail veto while Turner is out.
+- **4b:** Castle 12+ points (guard) was the best prop in the morning (`cg` +4.7). It slid to `cg` +3.1, EV -1.9%, and it shares a game with the New Orleans cushion. Mitchell 25+ PRA (`cg` +3.4, 15 of 15) is the player leg. At -860 it's the one leg shorter than -700 in parlay 2, which only just clears the floor (0.971), hence $50.

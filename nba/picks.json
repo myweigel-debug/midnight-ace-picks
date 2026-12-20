@@ -1,6 +1,175 @@
 {
   "slates": [
     {
+      "id": "2026-12-20-nba",
+      "sport": "nba",
+      "label": "NBA picks: Sun Dec 20",
+      "made": "2026-12-20T17:31:58Z",
+      "week": 9,
+      "note": "Two parlays: Toronto +18.5 with Milwaukee +16.5 ($100), and New Orleans +21.5 with Donovan Mitchell 25+ PRA ($50). DK prices all three cushions 3.3-4.2 points under the other books. Detroit's cushions were dropped after the market moved 2.4 points toward Boston this morning, and each game is used in only one parlay.",
+      "parlays": [
+        {
+          "id": "2026-12-20-nba-1",
+          "stake": 100,
+          "prob": 0.641,
+          "ev": -0.0,
+          "why": "Toronto +18.5: fair 78.6% vs DK 78.4% implied (-364), DK 4.2 pts cheaper than the median of 7 books; Houston is -8, so this leg loses only to a 19+ point Rockets win (Toronto is 1 of 7 failing by 12+ as a 4+ dog). Milwaukee +16.5: fair 81.6% vs 81.8% (-448), DK 3.3 pts cheaper than 6 books; Golden State is only -4.5 on the road, with Curry, Green and Melton questionable. Toronto has three questionables (Poeltl, Shead, Battle), so the late swap must re-check them before the 3:30 PM ET tip.",
+          "legs": [
+            {
+              "ev": "b6dbc24afd9de9febdc6ca54794f18b1",
+              "home": "Toronto Raptors",
+              "away": "Houston Rockets",
+              "t": "2026-12-20T20:40:00Z",
+              "mk": "alternate_spreads",
+              "n": "Toronto Raptors",
+              "p": 18.5,
+              "o": -364,
+              "fair": 0.786,
+              "cg": 4.2
+            },
+            {
+              "ev": "b1721a91fff98ad0e9ea93c9efdff72e",
+              "home": "Milwaukee Bucks",
+              "away": "Golden State Warriors",
+              "t": "2026-12-21T01:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Milwaukee Bucks",
+              "p": 16.5,
+              "o": -448,
+              "fair": 0.816,
+              "cg": 3.3
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-nba-2",
+          "stake": 50,
+          "prob": 0.703,
+          "ev": -0.029,
+          "why": "New Orleans +21.5: fair 80.4% vs DK 80.8% (-420), DK 3.3 pts cheaper than 6 books; San Antonio is -10 without Fox, Harris and Keldon Johnson, and New Orleans has failed by 12+ in only 1 of 13 games as a 4+ point dog. Mitchell 25+ PRA: fair 87.4% vs 89.6% (-860), DK 3.4 pts cheaper than 4 books; he has hit 25+ in 15 of his last 15 (projection 35), and Utah's 237 total is the highest on the board. This parlay only just clears the profit floor, so it gets $50.",
+          "legs": [
+            {
+              "ev": "7368856be3f6d4491e4926d982f05ff8",
+              "home": "New Orleans Pelicans",
+              "away": "San Antonio Spurs",
+              "t": "2026-12-21T00:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "New Orleans Pelicans",
+              "p": 21.5,
+              "o": -420,
+              "fair": 0.804,
+              "cg": 3.3
+            },
+            {
+              "ev": "63710a92da97008a76f8505525594146",
+              "home": "Cleveland Cavaliers",
+              "away": "Utah Jazz",
+              "t": "2026-12-20T23:10:00Z",
+              "mk": "player_points_rebounds_assists_alternate",
+              "n": "Over",
+              "d": "Donovan Mitchell",
+              "p": 24.5,
+              "o": -860,
+              "fair": 0.874,
+              "cg": 3.4
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "fc1961ecd80ca6764043b43bd20d2888",
+          "home": "Brooklyn Nets",
+          "away": "Washington Wizards",
+          "t": "2026-12-20T20:10:00Z",
+          "w": "Brooklyn Nets",
+          "conf": 0.57,
+          "why": "Coin flip, so I took the market favorite: Pinnacle no-vig 56.6%, and Anthony Davis is questionable for Washington."
+        },
+        {
+          "ev": "b6dbc24afd9de9febdc6ca54794f18b1",
+          "home": "Toronto Raptors",
+          "away": "Houston Rockets",
+          "t": "2026-12-20T20:40:00Z",
+          "w": "Houston Rockets",
+          "conf": 0.73,
+          "why": "Pinnacle no-vig 73.2%; Toronto is without Barnes and Leonard, and Poeltl is questionable."
+        },
+        {
+          "ev": "f8ac339a665eda5683d45e0493363148",
+          "home": "Memphis Grizzlies",
+          "away": "Phoenix Suns",
+          "t": "2026-12-20T21:10:00Z",
+          "w": "Memphis Grizzlies",
+          "conf": 0.64,
+          "why": "Pinnacle no-vig 63.5% at home; Phoenix is without Gillespie, Peat and Williams, and Brooks is doubtful."
+        },
+        {
+          "ev": "63710a92da97008a76f8505525594146",
+          "home": "Cleveland Cavaliers",
+          "away": "Utah Jazz",
+          "t": "2026-12-20T23:10:00Z",
+          "w": "Cleveland Cavaliers",
+          "conf": 0.73,
+          "why": "Pinnacle no-vig 72.6%; Utah is without Peterson and Green, and Cleveland has a clean report."
+        },
+        {
+          "ev": "4d243c3c96b31d13fc381239e6cec042",
+          "home": "Miami Heat",
+          "away": "Sacramento Kings",
+          "t": "2026-12-20T23:10:00Z",
+          "w": "Miami Heat",
+          "conf": 0.84,
+          "why": "Pinnacle no-vig 84.0%; Sacramento is without Keegan Murray and Simmons."
+        },
+        {
+          "ev": "f619028bc3348673fa24593a827e1b4f",
+          "home": "Atlanta Hawks",
+          "away": "Oklahoma City Thunder",
+          "t": "2026-12-21T00:10:00Z",
+          "w": "Atlanta Hawks",
+          "conf": 0.52,
+          "why": "Coin flip, so I took the market favorite: Pinnacle moved to Atlanta at 51.9%, while OKC is without Holmgren, Jalen Williams, Caruso, Wallace and Ajay Mitchell (Atlanta is on a back-to-back)."
+        },
+        {
+          "ev": "7368856be3f6d4491e4926d982f05ff8",
+          "home": "New Orleans Pelicans",
+          "away": "San Antonio Spurs",
+          "t": "2026-12-21T00:10:00Z",
+          "w": "San Antonio Spurs",
+          "conf": 0.78,
+          "why": "Pinnacle no-vig 77.7%, even with Fox, Harris and Keldon Johnson out."
+        },
+        {
+          "ev": "e58faf763286daa4529f08c169a0f70a",
+          "home": "Boston Celtics",
+          "away": "Detroit Pistons",
+          "t": "2026-12-21T01:10:00Z",
+          "w": "Boston Celtics",
+          "conf": 0.75,
+          "why": "Pinnacle moved from 72.2% to 74.6% this morning; Detroit is without Cunningham, and Duren is questionable."
+        },
+        {
+          "ev": "b1721a91fff98ad0e9ea93c9efdff72e",
+          "home": "Milwaukee Bucks",
+          "away": "Golden State Warriors",
+          "t": "2026-12-21T01:10:00Z",
+          "w": "Golden State Warriors",
+          "conf": 0.63,
+          "why": "Pinnacle no-vig 62.8%, even with Curry and Green questionable; Milwaukee is without Turner and Jaquez."
+        },
+        {
+          "ev": "0f149fbe9cee55717a879f879613bbc2",
+          "home": "Los Angeles Clippers",
+          "away": "Indiana Pacers",
+          "t": "2026-12-21T03:10:00Z",
+          "w": "Indiana Pacers",
+          "conf": 0.64,
+          "why": "Pinnacle no-vig 64.3%; the Clippers are without Gordon and Beal, and Ingram is questionable."
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-nba",
       "sport": "nba",
       "label": "NBA picks: Sat Dec 19",
