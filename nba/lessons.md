@@ -9,8 +9,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 6 (Nov 23-29) | 4-1 | +$13.85 | -$6.71 | 12-10 (exp 14.7) | -0.19 pts (4 of 9 legs positive) |
 | 7 (Nov 30-Dec 6) | 10-1 | +$176.18 | -$11.90 | 24-16 (exp 26.8) | -1.16 pts (3 of 22 legs positive) |
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
-| 9 (Dec 14-20, to date) | 4-5 | -$214.90 | -$8.95 | 29-16 | -1.53 pts (2 of 15 legs positive) |
-| **Season (through 12-19)** | **30-10** | **+$200.93** | **-$45.16** | **103-64 (exp 109.4)** | **-1.55 pts (14 of 75)** |
+| 9 (Dec 14-20) | 6-5 | -$139.88 | -$10.40 | 36-19 (exp 35.7) | -2.03 pts (3 of 19 legs positive; team legs -1.73) |
+| **Season (through 12-20)** | **32-10** | **+$275.96** | **-$46.64** | **110-67 (exp 116.2)** | **-1.67 pts (15 of 79)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -642,3 +642,30 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **DK pulled the Memphis team-total Under 123.5 rung** between pulls (`cg` +3.2). The 122.5 rung was only about 1 point cheaper than the other books.
 - **Milwaukee's tail, accepted and tracked:** since Turner went out, Milwaukee has lost by 27, 33 and 15 in 8 games (failing by 17+ in 2 of 8), against a model 18%. Over the season, though, the Bucks fail by 12+ at the league rate (5 of 29). If MIL +16.5 loses to a blowout, add a Milwaukee tail veto while Turner is out.
 - **4b:** Castle 12+ points (guard) was the best prop in the morning (`cg` +4.7). It slid to `cg` +3.1, EV -1.9%, and it shares a game with the New Orleans cushion. Mitchell 25+ PRA (`cg` +3.4, 15 of 15) is the player leg. At -860 it's the one leg shorter than -700 in parlay 2, which only just clears the floor (0.971), hence $50.
+
+## 2026-12-21 (Mon, week 10): week 9 review and grading 2026-12-20-nba
+**12-20 record:** parlays **2-0, +$75.03** against an expected -$1.48. #1 ($100): Toronto +18.5 ✓ (won by 2) and Milwaukee +16.5 ✓ (lost by 15): +$55.93. #2 ($50): New Orleans +21.5 ✓ (lost by 13) and Mitchell 25+ PRA ✓ (34): +$19.10. Legs 4-0: team 3-0, props 1-0 (guard). Pick'ems **7-3** against 6.83 expected. Misses: HOU 0.73 (Toronto won by 2 with Poeltl back), MEM 0.64 (Phoenix won), and ATL 0.52, the late-swap flip against Pinnacle's 48%. Oklahoma City won.
+- **Milwaukee's tail check survived:** MIL +16.5 lost by 15, a 1.5-point cover. Its CLV was -8.3 (Curry and Green were cleared). No Milwaukee veto, but it was close.
+**CLV (12-20):** Toronto +18.5 -2.3, Milwaukee +16.5 -8.3, New Orleans +21.5 +0.1, Mitchell 25+ PRA -5.0 (fitted-ladder baseline). 1 of 4 positive.
+**Underdog/fade scorecard:** first entry. ATL pick'em at 0.52 vs Pinnacle 0.48: lost.
+**Line history:** +10,994 graded rows from the 12-20 snapshot went into `legs-2.csv` (305 prop rungs void for DNPs, 0 ungradable). The grader was rebuilt and matched all 4,376 stored 12-19 rows. It also grades 68 12-19 rows the old one voided (Wendell Carter Jr.'s name without the period), which were not re-added. 178 games are graded.
+- Calibration (n / games / hit / implied / SE): team -150..-249 5943/177/63.0/65.7/-0.8; -250..-399 5006/177/74.6/75.8/-0.4; -400..-649 4219/177/81.6/83.1/-0.5; <=-650 4502/177/89.5/91.0/-0.7. Props 11340/2126/61.1/65.2/-4.0; 6680/2036/71.7/75.7/-4.2; 5187/1946/79.7/83.2/-4.1; 10625/2060/89.0/92.5/-5.9.
+- **Prop shades now x 61.1/65.2, 71.7/75.7, 79.7/83.2, 89.0/92.5.** Team buckets are still under 2 SE, so there's no team shade.
+- Groups: dog spread rungs 84.2% vs 83.0%; favorites' spread rungs 62.9% vs 70.4%; game-total Overs 74.1% vs 77.9% (shade x 74.1/77.9); Unders 75.8% vs 78.3%; full-game moneylines 68.2% vs 73.5%; 1H moneylines 63.6% vs 70.0% (shade x 63.6/70.0; -1.5 SE by games now); 1Q moneylines 55.4% vs 66.1% (-2.0 SE, 74 games; not used).
+
+### Week 9 review (Dec 14-20; full report in nba/reports/2026-12-21-week.md)
+- **Parlays 6-5, -$139.88 against an expected -$10.40.** This is the first losing week. Distinct legs went 15-4: team 13-3 (81.3% vs 82.4% implied), props 2-1. Two blowouts (Houston over Memphis on 12-18, Dallas over Chicago on 12-19) caused three of the five losses. The owner's weekly board total isn't visible to this routine.
+- **Stake tiers:** $100 1-1 (-$44.07), $50 5-4 (-$95.80). Season: $100 6-1 (+$153.89), $50 26-9 (+$122.08).
+- **Rest:** legs from teams on the second night of a back-to-back went 2-1; rested teams 13-3.
+- **Pick'ems 36-19 against 35.71 expected:** calibrated. The season shortfall (110-67 vs 116.2) is in the coin-flip band (26-28).
+- **CLV -2.03 over 19 legs (3 positive); cushions -1.83.** This is the fifth straight negative week for cushions, and the worst closes came from questionables resolving the wrong way (Davis out on 12-18, Curry/Green in on 12-20).
+- **Leg-cost check:** season team legs 60-6 (90.9%) vs about 83.7% implied; props 11-4 (73.3%) vs 80.3%. Props stay at the 4b minimum.
+- **Changes for week 10:** (1) A back-to-back team that has rested a starter on a back-to-back this season needs that starter confirmed before its cushion is used. (2) When the favorite has a questionable star, price the cushion as if he plays. (3) The one-game-per-parlay and B2B-$50 rules stay.
+
+**What shaped the 12-21 slate (10 games, three $50 parlays)**
+- **Eleven teams are on the second night of a back-to-back, and ten of them still hadn't filed a report at 12:30 PM ET.** Every DK-cheap cushion on the board belonged to one of them. The new rest-history check vetoed Indiana (rested four starters on 11-02) and New Orleans (rested Zion twice). Sacramento and Brooklyn passed it but stay at $50.
+- **Unders are the B2B-proof legs.** For a game with a tired or resting team, an alt Under 17.5 points above the total gains from the news that hurts a cushion. Three of the seven legs are such Unders (MEM@NOP, DEN@LAC, IND@LAL). Track whether alt Unders in B2B games beat their 75.8% family rate.
+- **Edge decay again, three times:** Phoenix +22.5 (`cg` +3.5 -> +1.8), Kuminga 12+ (+4.4 -> +1.7) and Coby White 15+ (+3.6 -> +2.6) all lost their DK discount between pulls, and DK pushed Towns' rebound ladder from -367 to -454. The last pull caught all of them.
+- **Denver drifted 77.1% -> 78.5% with no news,** so the Clippers cushion was passed (3b); the Clippers Under was used instead. Track whether the Clippers cover +21.5.
+- **4b player leg:** Towns 30+ PRA (big). Brunson went out on today's report, Towns has 30+ in 11 of his last 12, and DK (-680) is 4.5 points under four other books.
+

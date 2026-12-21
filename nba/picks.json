@@ -1,6 +1,220 @@
 {
   "slates": [
     {
+      "id": "2026-12-21-nba",
+      "sport": "nba",
+      "label": "NBA picks: Mon Dec 21",
+      "made": "2026-12-21T17:34:29Z",
+      "week": 10,
+      "note": "Three $50 parlays across seven games: Chicago +20.5 with the Grizzlies-Pelicans Under 243.5; Brooklyn +21.5 with the Nuggets-Clippers Under 248.5; and Towns 30+ PRA, Sacramento +26.5 and the Pacers-Lakers Under 247.5. Ten teams are on a back-to-back and hadn't filed injury reports by 12:30 PM ET, so nothing gets more than $50, and Phoenix's cushion was dropped after DK's discount shrank from 3.5 to 1.8 points.",
+      "parlays": [
+        {
+          "id": "2026-12-21-nba-1",
+          "stake": 50,
+          "prob": 0.713,
+          "ev": -0.019,
+          "why": "Chicago +20.5: fair 85.1% vs DK 85.9% (-610); Miami is -7.5 on the second night of a back-to-back, and the Bulls are rested. Grizzlies-Pelicans Under 243.5: fair 83.8% vs 84.6% (-549), 17.5 points over a 226 total with both teams on a back-to-back. EV is about -2%, which is why this is a $50 parlay.",
+          "legs": [
+            {
+              "ev": "1e66036661055475504803371bc82ec3",
+              "home": "Miami Heat",
+              "away": "Chicago Bulls",
+              "t": "2026-12-22T00:40:00Z",
+              "mk": "alternate_spreads",
+              "n": "Chicago Bulls",
+              "p": 20.5,
+              "o": -610,
+              "fair": 0.851,
+              "cg": 2.3
+            },
+            {
+              "ev": "5a32e711737a0a8e2e2e1882a3d375b9",
+              "home": "New Orleans Pelicans",
+              "away": "Memphis Grizzlies",
+              "t": "2026-12-22T01:10:00Z",
+              "mk": "alternate_totals",
+              "n": "Under",
+              "p": 243.5,
+              "o": -549,
+              "fair": 0.838,
+              "cg": 2.1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-nba-2",
+          "stake": 50,
+          "prob": 0.734,
+          "ev": 0.005,
+          "why": "Brooklyn +21.5: fair 87.3% vs DK 86.1% (-620), DK 3.4 points cheaper than the other books; Portland is -7.5 without Lillard and Sharpe, with Holiday questionable. Nuggets-Clippers Under 248.5: fair 84.0% vs 84.8% (-556), 17.5 over a 231 total, and a Clippers rest decision only lowers it. Brooklyn is on a back-to-back with no report filed, so this stays at $50.",
+          "legs": [
+            {
+              "ev": "5cfb7d965de425be6f221c01d4fd4d36",
+              "home": "Brooklyn Nets",
+              "away": "Portland Trail Blazers",
+              "t": "2026-12-22T00:40:00Z",
+              "mk": "alternate_spreads",
+              "n": "Brooklyn Nets",
+              "p": 21.5,
+              "o": -620,
+              "fair": 0.873,
+              "cg": 3.4
+            },
+            {
+              "ev": "9536629c7d2edf902f2dd7eac0729c35",
+              "home": "Los Angeles Clippers",
+              "away": "Denver Nuggets",
+              "t": "2026-12-22T03:40:00Z",
+              "mk": "alternate_totals",
+              "n": "Under",
+              "p": 248.5,
+              "o": -556,
+              "fair": 0.84,
+              "cg": 2.3
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-nba-3",
+          "stake": 50,
+          "prob": 0.639,
+          "ev": 0.012,
+          "why": "Towns 30+ PRA: he's at 30+ in 11 of his last 12 (main line 40.5), Brunson is out, and DK (-680) is 4.5 points cheaper than four other books. Sacramento +26.5: fair 86.9% vs DK 85.3% (-582), DK 4.1 points cheaper, and Pinnacle moved 1 point toward the Kings (Orlando has no Banchero or Franz Wagner). Pacers-Lakers Under 247.5: fair 86.1% vs 84.9% (-563), and an Indiana rest decision on its back-to-back only helps it.",
+          "legs": [
+            {
+              "ev": "f8ea204f50d5bb3fef7bea4eed6acd37",
+              "home": "Cleveland Cavaliers",
+              "away": "New York Knicks",
+              "t": "2026-12-22T00:10:00Z",
+              "mk": "player_points_rebounds_assists_alternate",
+              "n": "Over",
+              "d": "Karl-Anthony Towns",
+              "p": 29.5,
+              "o": -680,
+              "fair": 0.855,
+              "cg": 4.5
+            },
+            {
+              "ev": "cb8922b3ac0e004b0dbf29e5bf98509e",
+              "home": "Orlando Magic",
+              "away": "Sacramento Kings",
+              "t": "2026-12-22T00:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Sacramento Kings",
+              "p": 26.5,
+              "o": -582,
+              "fair": 0.869,
+              "cg": 4.1
+            },
+            {
+              "ev": "483be8704eeb3002663fd426b539bc84",
+              "home": "Los Angeles Lakers",
+              "away": "Indiana Pacers",
+              "t": "2026-12-22T03:10:00Z",
+              "mk": "alternate_totals",
+              "n": "Under",
+              "p": 247.5,
+              "o": -563,
+              "fair": 0.861,
+              "cg": 3.3
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "dd9fa39a6ba8816678764ec93ef67b8b",
+          "home": "Charlotte Hornets",
+          "away": "Philadelphia 76ers",
+          "t": "2026-12-22T00:10:00Z",
+          "w": "Philadelphia 76ers",
+          "conf": 0.53,
+          "why": "Coin flip, so I took the market favorite: Pinnacle no-vig about 53% for Philadelphia even with Embiid out (already priced since 12-20)."
+        },
+        {
+          "ev": "f8ea204f50d5bb3fef7bea4eed6acd37",
+          "home": "Cleveland Cavaliers",
+          "away": "New York Knicks",
+          "t": "2026-12-22T00:10:00Z",
+          "w": "Cleveland Cavaliers",
+          "conf": 0.52,
+          "why": "Coin flip, so I took the market favorite: Pinnacle about 52% Cleveland; Brunson is out for New York, but Cleveland is on the second night of a back-to-back."
+        },
+        {
+          "ev": "cb8922b3ac0e004b0dbf29e5bf98509e",
+          "home": "Orlando Magic",
+          "away": "Sacramento Kings",
+          "t": "2026-12-22T00:10:00Z",
+          "w": "Orlando Magic",
+          "conf": 0.81,
+          "why": "Pinnacle no-vig about 81% for Orlando at home; Sacramento is on a back-to-back, though the line has moved 1 point toward the Kings."
+        },
+        {
+          "ev": "5cfb7d965de425be6f221c01d4fd4d36",
+          "home": "Brooklyn Nets",
+          "away": "Portland Trail Blazers",
+          "t": "2026-12-22T00:40:00Z",
+          "w": "Portland Trail Blazers",
+          "conf": 0.7,
+          "why": "Pinnacle about 70% for Portland; Brooklyn is on the second night of a back-to-back and Holiday (questionable) is the only Blazers doubt."
+        },
+        {
+          "ev": "1e66036661055475504803371bc82ec3",
+          "home": "Miami Heat",
+          "away": "Chicago Bulls",
+          "t": "2026-12-22T00:40:00Z",
+          "w": "Miami Heat",
+          "conf": 0.71,
+          "why": "Pinnacle about 71% for Miami at home, despite Miami playing last night; Wiggins is day-to-day."
+        },
+        {
+          "ev": "5a32e711737a0a8e2e2e1882a3d375b9",
+          "home": "New Orleans Pelicans",
+          "away": "Memphis Grizzlies",
+          "t": "2026-12-22T01:10:00Z",
+          "w": "Memphis Grizzlies",
+          "conf": 0.62,
+          "why": "Pinnacle about 62% for Memphis; both teams are on a back-to-back, so I stayed with the market."
+        },
+        {
+          "ev": "ed4c5282f50add2243a234ceedcd6f90",
+          "home": "San Antonio Spurs",
+          "away": "Milwaukee Bucks",
+          "t": "2026-12-22T01:10:00Z",
+          "w": "San Antonio Spurs",
+          "conf": 0.89,
+          "why": "Pinnacle about 89% for San Antonio; Milwaukee is without Turner, Jaquez and Ament, with Herro and LeVert day-to-day."
+        },
+        {
+          "ev": "f5a5219eab1cc44727004fe2bbc4ea22",
+          "home": "Minnesota Timberwolves",
+          "away": "Phoenix Suns",
+          "t": "2026-12-22T01:10:00Z",
+          "w": "Minnesota Timberwolves",
+          "conf": 0.74,
+          "why": "Pinnacle about 75% for Minnesota without Edwards and DiVincenzo; the line moved from 76.6% toward Phoenix this morning."
+        },
+        {
+          "ev": "483be8704eeb3002663fd426b539bc84",
+          "home": "Los Angeles Lakers",
+          "away": "Indiana Pacers",
+          "t": "2026-12-22T03:10:00Z",
+          "w": "Los Angeles Lakers",
+          "conf": 0.79,
+          "why": "Pinnacle about 79% for the Lakers; Indiana is without Haliburton and on the second night of a back-to-back."
+        },
+        {
+          "ev": "9536629c7d2edf902f2dd7eac0729c35",
+          "home": "Los Angeles Clippers",
+          "away": "Denver Nuggets",
+          "t": "2026-12-22T03:40:00Z",
+          "w": "Denver Nuggets",
+          "conf": 0.79,
+          "why": "Pinnacle about 79% for Denver (up from 77% this morning); the Clippers are on a back-to-back without Gordon."
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-nba",
       "sport": "nba",
       "label": "NBA picks: Sun Dec 20",
