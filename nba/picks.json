@@ -25,7 +25,9 @@
               "p": 20.5,
               "o": -610,
               "fair": 0.851,
-              "cg": 2.3
+              "cg": 2.3,
+              "cl": -546,
+              "clp": 0.812
             },
             {
               "ev": "5a32e711737a0a8e2e2e1882a3d375b9",
@@ -44,21 +46,24 @@
         {
           "id": "2026-12-21-nba-2",
           "stake": 50,
-          "prob": 0.734,
-          "ev": 0.005,
-          "why": "Brooklyn +21.5: fair 87.3% vs DK 86.1% (-620), DK 3.4 points cheaper than the other books; Portland is -7.5 without Lillard and Sharpe, with Holiday questionable. Nuggets-Clippers Under 248.5: fair 84.0% vs 84.8% (-556), 17.5 over a 231 total, and a Clippers rest decision only lowers it. Brooklyn is on a back-to-back with no report filed, so this stays at $50.",
+          "prob": 0.672,
+          "ev": -0.032,
+          "why": "Brooklyn +21.5: fair 87.3% vs DK 86.1% (-620), DK 3.4 points cheaper than the other books; Portland is -7.5 without Lillard and Sharpe, with Holiday questionable. Nuggets-Clippers Under 248.5: fair 84.0% vs 84.8% (-556), 17.5 over a 231 total, and a Clippers rest decision only lowers it. Brooklyn is on a back-to-back with no report filed, so this stays at $50. Late swap: Brooklyn ruled out Trey Murphy III and Mikel Brown Jr. to rest after publish, which moved Portland from -7.5 to -9.5 and Brooklyn +21.5 to about 80% (-449), so it was replaced with Milwaukee +23.5 at San Antonio (-454, fair 80%, DK 2.8 points cheaper), which has the same hit rate at a better price now that the Spurs are resting Wembanyama and are without Vassell and Fox.",
           "legs": [
             {
-              "ev": "5cfb7d965de425be6f221c01d4fd4d36",
-              "home": "Brooklyn Nets",
-              "away": "Portland Trail Blazers",
-              "t": "2026-12-22T00:40:00Z",
+              "ev": "ed4c5282f50add2243a234ceedcd6f90",
+              "home": "San Antonio Spurs",
+              "away": "Milwaukee Bucks",
+              "t": "2026-12-22T01:10:00Z",
               "mk": "alternate_spreads",
-              "n": "Brooklyn Nets",
-              "p": 21.5,
-              "o": -620,
-              "fair": 0.873,
-              "cg": 3.4
+              "n": "Milwaukee Bucks",
+              "p": 23.5,
+              "o": -454,
+              "fair": 0.8,
+              "cg": 2.8,
+              "cl": -454,
+              "clp": 0.799,
+              "swap": "Replaced Brooklyn Nets +21.5 (Trey Murphy III and Mikel Brown Jr. ruled out to rest; DK -620 -> -449) 6:30 PM ET"
             },
             {
               "ev": "9536629c7d2edf902f2dd7eac0729c35",
@@ -92,7 +97,9 @@
               "p": 29.5,
               "o": -680,
               "fair": 0.855,
-              "cg": 4.5
+              "cg": 4.5,
+              "cl": -730,
+              "clp": 0.839
             },
             {
               "ev": "cb8922b3ac0e004b0dbf29e5bf98509e",
@@ -104,7 +111,9 @@
               "p": 26.5,
               "o": -582,
               "fair": 0.869,
-              "cg": 4.1
+              "cg": 4.1,
+              "cl": -630,
+              "clp": 0.829
             },
             {
               "ev": "483be8704eeb3002663fd426b539bc84",
