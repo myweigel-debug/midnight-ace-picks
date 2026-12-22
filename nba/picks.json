@@ -48,9 +48,9 @@
           "home": "Washington Wizards",
           "away": "Toronto Raptors",
           "t": "2026-12-23T00:10:00Z",
-          "w": "Washington Wizards",
-          "conf": 0.51,
-          "why": "Coin flip, so I took the market favorite: Pinnacle no-vig about 51% for Washington at home (it was 53% this morning); Poeltl is questionable for Toronto, and Barnes and Leonard are out."
+          "w": "Toronto Raptors",
+          "conf": 0.52,
+          "why": "Coin flip, so I took the market favorite: Pinnacle no-vig about 51% for Washington at home (it was 53% this morning); Poeltl is questionable for Toronto, and Barnes and Leonard are out. Late swap 6:25 PM ET: flipped to Toronto. Poeltl was ruled out (oblique) and Washington is fully healthy (Tre Johnson and Riley available), yet the market moved to Toronto: Pinnacle is TOR -115 / WAS +106 (52.4% no-vig Toronto), and every one of 9 books has Toronto favored (median 52.2%)."
         },
         {
           "ev": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
