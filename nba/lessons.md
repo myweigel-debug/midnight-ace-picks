@@ -10,7 +10,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 7 (Nov 30-Dec 6) | 10-1 | +$176.18 | -$11.90 | 24-16 (exp 26.8) | -1.16 pts (3 of 22 legs positive) |
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
 | 9 (Dec 14-20) | 6-5 | -$139.88 | -$10.40 | 36-19 (exp 35.7) | -2.03 pts (3 of 19 legs positive; team legs -1.73) |
-| **Season (through 12-20)** | **32-10** | **+$275.96** | **-$46.64** | **110-67 (exp 116.2)** | **-1.67 pts (15 of 79)** |
+| 10 (Dec 21-27, to date) | 2-1 | -$9.21 | -$1.95 | 7-3 (exp 7.1) | -6.03 pts (0 of 7 legs positive) |
+| **Season (through 12-21)** | **34-11** | **+$266.75** | **-$48.59** | **117-70 (exp 123.4)** | **-2.02 pts (15 of 86)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -669,3 +670,31 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **Denver drifted 77.1% -> 78.5% with no news,** so the Clippers cushion was passed (3b); the Clippers Under was used instead. Track whether the Clippers cover +21.5.
 - **4b player leg:** Towns 30+ PRA (big). Brunson went out on today's report, Towns has 30+ in 11 of his last 12, and DK (-680) is 4.5 points under four other books.
 
+## 2026-12-22 (Tue, week 10): grading 2026-12-21-nba
+**Record:** parlays **2-1, -$9.21** against an expected -$1.95 (each parlay's stored `ev`, using the post-swap -3.2% for #2). #1 ($50): Chicago +20.5 ✓ (lost 128-122, by 6) and Grizzlies-Pelicans Under 243.5 ✓ (192): +$18.80. #2 ($50): Milwaukee +23.5 ✓ (the swap-in; lost by 15) and Nuggets-Clippers Under 248.5 ✓ (214): +$21.99. #3 ($50): Towns 30+ PRA ✓ (47), Sacramento +26.5 ✗ (Orlando won 136-103, by 33) and Pacers-Lakers Under 247.5 ✓ (217): -$50. Legs (as published, 7 distinct): team 5-1, props 1-0 (big). Week 10 to date: parlays **2-1, -$9.21**. Season: parlays **34-11, +$266.75** against an expected -$48.59.
+- **Why Sacramento lost:** the Kings were on the second night of a back-to-back with no report filed, and Orlando (without Banchero and Wagner) blew them out from the first quarter (38-24). The model gave a 27+ Orlando win about 12%, and Sacramento had failed by 12+ in 3 of 25 as a dog. It's variance on one leg, but **dog cushions from back-to-back teams are now 2-2 over 12-19..12-21** (Orlando ✓, Chicago ✗, Milwaukee ✓, Sacramento ✗) against about 85% implied, while rested dog cushions keep cashing. **Rule change:** a dog cushion from a team on the second night of a back-to-back whose report is unfiled at publish is no longer used at all (it was allowed at $50). If the report is filed and the team has no rest history, the 12-20 `cg` >= 3.5 / $50 rule still applies.
+- **The Brooklyn swap cost nothing either way:** Brooklyn won outright by 17 even with Murphy and Brown resting, and Milwaukee +23.5 also cashed.
+- **All three alt Unders won by 26-34 points but closed badly against us** (MEM@NOP -8.6, IND@LAL -6.6, DEN@LAC -1.6): main totals rose 1.5-3 points through the day as questionables were cleared. The Under family still hits 76.0% vs 78.3% implied in the line history, so the morning DK price is not the edge; the 17-point cushion is. Keep Unders, but don't read the 3-0 as skill.
+**Pick'ems 7-3** against 7.10 expected. Misses: PHI 0.53 (coin flip; Charlotte by 11), POR 0.70 (Brooklyn won by 17 while resting two starters) and MIN 0.74 (Phoenix won by 6 at Minnesota without Gillespie; Edwards was out for Minnesota, as priced). None was foreseeable from news before tip. Season **117-70** against 123.4 expected. By band: 0.50-0.58 **27-29** (exp 30.0), 0.59-0.64 **22-15** (exp 22.8), 0.65+ **68-26** (exp 70.5). The shortfall is still mostly the coin-flip band (-3.0 wins over 56 picks, about -0.8 SE).
+**CLV (12-21, as published):** Towns -6.9, Sacramento -4.9, Chicago -5.3, Brooklyn -8.3 (swapped out), MEM@NOP Under -8.6, IND@LAL Under -6.6, DEN@LAC Under -1.6; Milwaukee (swap-in) -0.1. **0 of 7 positive, average -6.0**, the worst day of the season. Season about **-2.02 over 86 legs (15 positive)**. Week 10: -6.0 over 7.
+**Underdog/fade scorecard:** no new entries (every pick'em was within 3 points of Pinnacle).
+**Line history:** +10,220 graded rows from the 12-21 snapshot went into `legs-2.csv` (814 prop rungs void for DNPs, 0 ungradable). The grader was rebuilt and matched **all 10,994 stored 12-20 rows** on every column. 187 games are graded. `legs-2.csv` is now about 18.3 MB, so the next snapshot starts `legs-3.csv`. Calibration (n / games or player-games / hit / implied / SE by games):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 6270 / 187 / 62.9 / 65.7 / -0.8 | 11891 / 2235 / 61.0 / 65.2 / -4.1 |
+| -250..-399 | 5296 / 187 / 74.2 / 75.8 / -0.5 | 7033 / 2144 / 71.5 / 75.7 / -4.3 |
+| -400..-649 | 4459 / 187 / 81.5 / 83.1 / -0.6 | 5446 / 2046 / 79.7 / 83.3 / -4.0 |
+| <=-650 | 4749 / 187 / 89.4 / 91.0 / -0.7 | 11194 / 2164 / 88.9 / 92.5 / -5.2 |
+
+- **Prop shades now x 61.0/65.2, 71.5/75.7, 79.7/83.3, 88.9/92.5.** Team buckets are still under 2 SE, so there's no team shade.
+- Groups at -150 and shorter (n / games / hit / implied): dog spread rungs 6232 / 187 / 83.8 / 83.0; favorites' spread rungs 613 / 125 / 63.3 / 70.4; game-total Overs 3491 / 187 / 73.5 / 77.9 (shade now x 73.5/77.9); Unders 3718 / 187 / 76.0 / 78.3; team-total Overs 3131 / 187 / 70.5 / 73.5; Unders 3258 / 187 / 71.7 / 73.6; full-game moneylines 137 / 137 / 68.6 / 73.7; 1H moneylines 113 / 113 / 63.7 / 70.2 (shade x 63.7/70.2); 1Q moneylines 81 / 81 / 56.8 / 66.3 (not used).
+- Dog alt-spread rungs at DK -250..-399: 1121 / 187 games, 78.6% vs 75.9% (`cg` >= 2.5: 79.0% vs 75.9%, 73 games). At -400..-649: 84.4% vs 83.4% (`cg` >= 2.5: 88.9% vs 83.2%, 82 games). Alt Unders: -250..-399 74.2% vs 75.8%; -400..-649 81.8% vs 83.4%.
+- Picked legs with a stored fair: **77-11** (88 legs) against a summed fair of 72.76. Still not overconfident.
+
+**What shaped the 12-22 slate (3 games, one $100 parlay)**
+- **Three games means one parlay.** Under the 12-18 one-game-per-parlay rule, two 2-leg parlays need four games, so the slate is a single 2-leg parlay. TOR@WAS (7:10 PM ET) is pick'em only.
+- **No back-to-back second nights.** All six teams played on 12-20 (Dallas on 12-19), and five of them (DAL, DET, OKC, TOR, WAS) play again tomorrow, so tonight is the first night. The 12-20/12-21 B2B rules vetoed nothing.
+- **The board was tight.** All three spreads were under 3 points, and DK was no more than 2-3 points cheaper than the other books on any leg. At the 15:06 pull, the best pair cleared the floor by only 0.002. DK then lengthened both Unders (DET@OKC 236.5 -630 -> -592 -> -576, `cg` +1.6 -> +3.0), so the 17:25 pull put the pair at 0.998 x payout.
+- **4b and the 60% team-leg rule collide on a one-parlay night.** Cooper Flagg 12+ rebounds+assists (-575, `cg` +3.1, 10 of his last 10, with Irving, Lively and P.J. Washington out) cleared the floor with the DET@OKC Under (0.978). But a 2-leg slate with one prop is only 50% team legs, and that's a leg-cost rule, which variety never overrides. So the parlay has no player leg. Week 10 still has a big (Towns) and no guard or wing.
+- **Unders chosen by team tails:** TOR@WAS Under 238.5 priced the same (0.992 x), but Washington has gone 17+ over the closing total in 7 of 29 games (24%, against 16.5% league-wide). DAL/GSW is at 8 of 55, and DET/OKC at 7 of 56.

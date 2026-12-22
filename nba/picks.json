@@ -1,6 +1,78 @@
 {
   "slates": [
     {
+      "id": "2026-12-22-nba",
+      "sport": "nba",
+      "label": "NBA picks: Tue Dec 22",
+      "made": "2026-12-22T17:25:56Z",
+      "week": 10,
+      "note": "One $100 parlay on a three-game night: the Pistons-Thunder Under 236.5 and the Mavericks-Warriors Under 244.5, each about 17 points above the total. With three games, the one-game-per-parlay rule allows only one parlay, and no player leg fit without breaking the 60% team-leg rule.",
+      "parlays": [
+        {
+          "id": "2026-12-22-nba-1",
+          "stake": 100,
+          "prob": 0.716,
+          "ev": -0.002,
+          "why": "Pistons-Thunder Under 236.5: fair 85.9% vs DK 85.2% (-576), DK 3.0 points cheaper than FanDuel, Caesars and Hard Rock, with a 219.5 total and both teams missing key players (Cunningham, Duren, Holmgren, Jalen Williams, Caruso); Detroit and OKC have gone 17+ over the close in only 4 of 28 and 3 of 28 games. Mavericks-Warriors Under 244.5: fair 83.3% vs DK 84.2% (-531), DK 2.5 points cheaper, 16.5 over a 228 total, and Curry, Green, Horford, Melton and Payton are all questionable, so any absence only lowers scoring.",
+          "legs": [
+            {
+              "ev": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
+              "home": "Oklahoma City Thunder",
+              "away": "Detroit Pistons",
+              "t": "2026-12-23T01:10:00Z",
+              "mk": "alternate_totals",
+              "n": "Under",
+              "p": 236.5,
+              "o": -576,
+              "fair": 0.859,
+              "cg": 3.0
+            },
+            {
+              "ev": "579feb8412bfc62b1689f8f81b86796d",
+              "home": "Golden State Warriors",
+              "away": "Dallas Mavericks",
+              "t": "2026-12-23T03:40:00Z",
+              "mk": "alternate_totals",
+              "n": "Under",
+              "p": 244.5,
+              "o": -531,
+              "fair": 0.833,
+              "cg": 2.5
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "d21907eacb8c50d2d52ce084bc76c9e6",
+          "home": "Washington Wizards",
+          "away": "Toronto Raptors",
+          "t": "2026-12-23T00:10:00Z",
+          "w": "Washington Wizards",
+          "conf": 0.51,
+          "why": "Coin flip, so I took the market favorite: Pinnacle no-vig about 51% for Washington at home (it was 53% this morning); Poeltl is questionable for Toronto, and Barnes and Leonard are out."
+        },
+        {
+          "ev": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
+          "home": "Oklahoma City Thunder",
+          "away": "Detroit Pistons",
+          "t": "2026-12-23T01:10:00Z",
+          "w": "Oklahoma City Thunder",
+          "conf": 0.53,
+          "why": "Coin flip, so I took the market favorite: Pinnacle about 53% for Oklahoma City at home; both teams are short-handed (no Cunningham or Duren for Detroit; no Holmgren, Jalen Williams or Caruso for OKC)."
+        },
+        {
+          "ev": "579feb8412bfc62b1689f8f81b86796d",
+          "home": "Golden State Warriors",
+          "away": "Dallas Mavericks",
+          "t": "2026-12-23T03:40:00Z",
+          "w": "Golden State Warriors",
+          "conf": 0.57,
+          "why": "Coin flip, so I took the market favorite: Pinnacle about 57% for Golden State at home (59% this morning), with Irving out for Dallas; Curry, Green and Horford are questionable."
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-nba",
       "sport": "nba",
       "label": "NBA picks: Mon Dec 21",
