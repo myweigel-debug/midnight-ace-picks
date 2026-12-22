@@ -39,7 +39,9 @@
               "p": 243.5,
               "o": -549,
               "fair": 0.838,
-              "cg": 2.1
+              "cg": 2.1,
+              "cl": -405,
+              "clp": 0.761
             }
           ]
         },
@@ -61,8 +63,8 @@
               "o": -454,
               "fair": 0.8,
               "cg": 2.8,
-              "cl": -454,
-              "clp": 0.799,
+              "cl": -435,
+              "clp": 0.798,
               "swap": "Replaced Brooklyn Nets +21.5 (Trey Murphy III and Mikel Brown Jr. ruled out to rest; DK -620 -> -449) 6:30 PM ET"
             },
             {
