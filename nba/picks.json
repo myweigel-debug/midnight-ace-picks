@@ -25,7 +25,9 @@
               "p": 21.5,
               "o": -398,
               "fair": 0.797,
-              "cg": 4.1
+              "cg": 4.1,
+              "cl": -388,
+              "clp": 0.781
             },
             {
               "ev": "affeb76a197c29ca2f630ff87615cc1b",
@@ -38,29 +40,33 @@
               "p": 14.5,
               "o": -750,
               "fair": 0.87,
-              "cg": 3.8
+              "cg": 3.8,
+              "cl": -780,
+              "clp": 0.861
             }
           ]
         },
         {
           "id": "2026-12-23-nba-2",
           "stake": 50,
-          "prob": 0.715,
-          "ev": -0.024,
-          "why": "Cavaliers team total Under 128.5 at Washington: fair 82.4% vs DK 84.2% (-532), DK 3.3 points cheaper than FanDuel (-700); shaded 1 point because Anthony Davis went questionable (back) on the 12:30 report. Cleveland has topped 130 once in 30 games, Washington allowed 116 and 105 in the two games Davis missed, and Cleveland's own absences (Richardson, Tomlin out; Tyson, Watson questionable) are scorers. Thunder-Pelicans Under 249.5: fair 86.8% vs DK 87.0% (-670), DK 3.2 points under FD/HR. That's 22 points over a 227.5 total, OKC is on the second night of a back-to-back, and OKC games have gone 20+ over the close in 1 of 29 (NOP 5 of 31).",
+          "prob": 0.676,
+          "ev": -0.019,
+          "why": "Cavaliers team total Under 128.5 at Washington: fair 82.4% vs DK 84.2% (-532), DK 3.3 points cheaper than FanDuel (-700); shaded 1 point because Anthony Davis went questionable (back) on the 12:30 report. Cleveland has topped 130 once in 30 games, Washington allowed 116 and 105 in the two games Davis missed, and Cleveland's own absences (Richardson, Tomlin out; Tyson, Watson questionable) are scorers. Thunder-Pelicans Under 249.5: fair 86.8% vs DK 87.0% (-670), DK 3.2 points under FD/HR. That's 22 points over a 227.5 total, OKC is on the second night of a back-to-back, and OKC games have gone 20+ over the close in 1 of 29 (NOP 5 of 31). Late swap 6:30 PM ET: Anthony Davis was ruled out (back) after publish, which removed Washington's rim protector and moved the Cavaliers Under 128.5 from -532 to -438 (78.6% no-vig), so it was replaced with Washington +21.5 in the same game (DK -381, fair 77.9% across 7 books, DK 4.5 points cheaper than the median), 11.5 points of cushion on a Cleveland -10 line that already prices Davis out.",
           "legs": [
             {
               "ev": "eb98535bebbe883e46240dc1f45a5edb",
               "home": "Washington Wizards",
               "away": "Cleveland Cavaliers",
               "t": "2026-12-24T00:10:00Z",
-              "mk": "alternate_team_totals",
-              "n": "Under",
-              "d": "Cleveland Cavaliers",
-              "p": 128.5,
-              "o": -532,
-              "fair": 0.824,
-              "cg": 3.3
+              "mk": "alternate_spreads",
+              "n": "Washington Wizards",
+              "p": 21.5,
+              "o": -381,
+              "fair": 0.779,
+              "cg": 4.5,
+              "cl": -381,
+              "clp": 0.779,
+              "swap": "Replaced Cleveland Cavaliers team total Under 128.5 (Anthony Davis ruled out; DK -532 -> -438) 6:30 PM ET"
             },
             {
               "ev": "2e586aeb4e336bdecc29a43d15e1d1e4",
