@@ -1,6 +1,221 @@
 {
   "slates": [
     {
+      "id": "2026-12-23-nba",
+      "sport": "nba",
+      "label": "NBA picks: Wed Dec 23",
+      "made": "2026-12-23T17:35:28Z",
+      "week": 10,
+      "note": "Two $50 parlays on a 15-game night: Portland +21.5 with Davion Mitchell 15+ points+assists, and the Cavaliers team total Under 128.5 with the Thunder-Pelicans Under 249.5. Six teams are on the second night of a back-to-back, and five still hadn't filed injury reports, so the cheapest cushions were off the table and no 3-leg parlay cleared the profit floor with clean legs.",
+      "parlays": [
+        {
+          "id": "2026-12-23-nba-1",
+          "stake": 50,
+          "prob": 0.693,
+          "ev": -0.017,
+          "why": "Trail Blazers +21.5 at Boston: fair 79.7% vs DK 79.9% (-398). DK is 4.1 points cheaper than the median of 6 other books (FD -500, CZR -560, FAN -550, BR -590), the backtest's cheapest team-leg bucket. The line is +10.5, so this is 11 points of cushion, and Portland has lost by 22 or more in only 2 of 29 games (Morant doubtful and Lillard out are priced in; Williams III is a bench big). Davion Mitchell 15+ points+assists: fair 87.0% vs DK 88.2% (-750), DK 3.8 points under FD/MGM/CZR/theScore (-1000 to -1400). He has 15+ in 10 of his last 11 at 32-38 minutes, the sim gives 92.6% with blowout bench time, and Miami's report is clean.",
+          "legs": [
+            {
+              "ev": "69f628aec5d6e8c8d01f3ed078188c6e",
+              "home": "Boston Celtics",
+              "away": "Portland Trail Blazers",
+              "t": "2026-12-24T00:40:00Z",
+              "mk": "alternate_spreads",
+              "n": "Portland Trail Blazers",
+              "p": 21.5,
+              "o": -398,
+              "fair": 0.797,
+              "cg": 4.1
+            },
+            {
+              "ev": "affeb76a197c29ca2f630ff87615cc1b",
+              "home": "Miami Heat",
+              "away": "Chicago Bulls",
+              "t": "2026-12-24T00:40:00Z",
+              "mk": "player_points_assists_alternate",
+              "n": "Over",
+              "d": "Davion Mitchell",
+              "p": 14.5,
+              "o": -750,
+              "fair": 0.87,
+              "cg": 3.8
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-nba-2",
+          "stake": 50,
+          "prob": 0.715,
+          "ev": -0.024,
+          "why": "Cavaliers team total Under 128.5 at Washington: fair 82.4% vs DK 84.2% (-532), DK 3.3 points cheaper than FanDuel (-700); shaded 1 point because Anthony Davis went questionable (back) on the 12:30 report. Cleveland has topped 130 once in 30 games, Washington allowed 116 and 105 in the two games Davis missed, and Cleveland's own absences (Richardson, Tomlin out; Tyson, Watson questionable) are scorers. Thunder-Pelicans Under 249.5: fair 86.8% vs DK 87.0% (-670), DK 3.2 points under FD/HR. That's 22 points over a 227.5 total, OKC is on the second night of a back-to-back, and OKC games have gone 20+ over the close in 1 of 29 (NOP 5 of 31).",
+          "legs": [
+            {
+              "ev": "eb98535bebbe883e46240dc1f45a5edb",
+              "home": "Washington Wizards",
+              "away": "Cleveland Cavaliers",
+              "t": "2026-12-24T00:10:00Z",
+              "mk": "alternate_team_totals",
+              "n": "Under",
+              "d": "Cleveland Cavaliers",
+              "p": 128.5,
+              "o": -532,
+              "fair": 0.824,
+              "cg": 3.3
+            },
+            {
+              "ev": "2e586aeb4e336bdecc29a43d15e1d1e4",
+              "home": "New Orleans Pelicans",
+              "away": "Oklahoma City Thunder",
+              "t": "2026-12-24T01:10:00Z",
+              "mk": "alternate_totals",
+              "n": "Under",
+              "p": 249.5,
+              "o": -670,
+              "fair": 0.868,
+              "cg": 3.2
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "27f9cdb61e3a6efa81053e42f017fbf4",
+          "home": "Atlanta Hawks",
+          "away": "Detroit Pistons",
+          "t": "2026-12-24T00:10:00Z",
+          "w": "Atlanta Hawks",
+          "conf": 0.56,
+          "why": "Pinnacle no-vig 56% for Hawks. Detroit is on the second night of a back-to-back with no report filed (no Cunningham or Duren); Atlanta is without Jalen Johnson and McCollum."
+        },
+        {
+          "ev": "338167cb668384462a7a143b13009b8f",
+          "home": "Orlando Magic",
+          "away": "Charlotte Hornets",
+          "t": "2026-12-24T00:10:00Z",
+          "w": "Orlando Magic",
+          "conf": 0.6,
+          "why": "Pinnacle no-vig 60% for Magic (model 65%). Orlando is without Banchero and Franz Wagner; Charlotte is without Knueppel and Diabate."
+        },
+        {
+          "ev": "eb98535bebbe883e46240dc1f45a5edb",
+          "home": "Washington Wizards",
+          "away": "Cleveland Cavaliers",
+          "t": "2026-12-24T00:10:00Z",
+          "w": "Cleveland Cavaliers",
+          "conf": 0.68,
+          "why": "Pinnacle no-vig 71% for Cavaliers (model 50%). Washington is on the second night of a back-to-back with no report filed; Cleveland has only role players out or questionable."
+        },
+        {
+          "ev": "69f628aec5d6e8c8d01f3ed078188c6e",
+          "home": "Boston Celtics",
+          "away": "Portland Trail Blazers",
+          "t": "2026-12-24T00:40:00Z",
+          "w": "Boston Celtics",
+          "conf": 0.78,
+          "why": "Pinnacle no-vig 80% for Celtics (model 73%). Portland is without Lillard and Sharpe, and Morant is doubtful."
+        },
+        {
+          "ev": "b1e9a52f3e419403923222a22a6927ad",
+          "home": "Brooklyn Nets",
+          "away": "San Antonio Spurs",
+          "t": "2026-12-24T00:40:00Z",
+          "w": "San Antonio Spurs",
+          "conf": 0.78,
+          "why": "Pinnacle no-vig 80% for Spurs (model 68%). San Antonio has Wembanyama and Castle even without Fox and Keldon Johnson."
+        },
+        {
+          "ev": "affeb76a197c29ca2f630ff87615cc1b",
+          "home": "Miami Heat",
+          "away": "Chicago Bulls",
+          "t": "2026-12-24T00:40:00Z",
+          "w": "Miami Heat",
+          "conf": 0.73,
+          "why": "Pinnacle no-vig 75% for Heat (model 64%). Chicago has Wilson out, Essengue doubtful and Patrick Williams questionable."
+        },
+        {
+          "ev": "f280078e36ae003a2ac61fc8b38f3855",
+          "home": "Philadelphia 76ers",
+          "away": "Houston Rockets",
+          "t": "2026-12-24T00:40:00Z",
+          "w": "Houston Rockets",
+          "conf": 0.66,
+          "why": "Pinnacle no-vig 66% for Rockets (model 69%). Philadelphia is without Embiid and LeBron James."
+        },
+        {
+          "ev": "f1da6293477b9faa2c3a31ffa5fbf3f4",
+          "home": "New York Knicks",
+          "away": "Utah Jazz",
+          "t": "2026-12-24T00:40:00Z",
+          "w": "New York Knicks",
+          "conf": 0.67,
+          "why": "Pinnacle no-vig 68% for Knicks (model 67%). Brunson is questionable for New York; Utah is without Peterson and Green."
+        },
+        {
+          "ev": "f566c9b3cf70295263ff224411c34bfb",
+          "home": "Memphis Grizzlies",
+          "away": "Toronto Raptors",
+          "t": "2026-12-24T01:10:00Z",
+          "w": "Memphis Grizzlies",
+          "conf": 0.69,
+          "why": "Pinnacle no-vig 70% for Grizzlies (model 63%). Toronto is on the second night of a back-to-back with no report filed, and Barnes and Leonard are out."
+        },
+        {
+          "ev": "a215e7359254ae74596ad8c6867202ab",
+          "home": "Milwaukee Bucks",
+          "away": "Minnesota Timberwolves",
+          "t": "2026-12-24T01:10:00Z",
+          "w": "Minnesota Timberwolves",
+          "conf": 0.77,
+          "why": "Pinnacle no-vig 78% for Timberwolves (model 74%). Milwaukee has lost its last eight, with Herro and Ament questionable and Turner out; Edwards is out for Minnesota."
+        },
+        {
+          "ev": "2e586aeb4e336bdecc29a43d15e1d1e4",
+          "home": "New Orleans Pelicans",
+          "away": "Oklahoma City Thunder",
+          "t": "2026-12-24T01:10:00Z",
+          "w": "New Orleans Pelicans",
+          "conf": 0.51,
+          "why": "Pinnacle no-vig 51% for Pelicans. Coin flip, so I took the market favorite: OKC is on the second night of a back-to-back with no report filed and is missing Holmgren, Jalen Williams, Caruso and Mitchell."
+        },
+        {
+          "ev": "e98182283bdfd957bebeb75f998a8bd0",
+          "home": "Phoenix Suns",
+          "away": "Indiana Pacers",
+          "t": "2026-12-24T02:10:00Z",
+          "w": "Phoenix Suns",
+          "conf": 0.56,
+          "why": "Pinnacle no-vig 56% for Suns. Coin flip, so I took the market favorite. Indiana is without Haliburton, with Zubac and McConnell questionable; Phoenix has Bridges and Gillespie questionable."
+        },
+        {
+          "ev": "7ad4333a30fe80a84de777d5dd36bf15",
+          "home": "Sacramento Kings",
+          "away": "Dallas Mavericks",
+          "t": "2026-12-24T03:10:00Z",
+          "w": "Dallas Mavericks",
+          "conf": 0.73,
+          "why": "Pinnacle no-vig 72% for Mavericks (model 77%). Dallas is on the second night of a back-to-back (no Irving), but Sacramento has Sabonis questionable and Murray out, and the line moved toward Dallas this morning."
+        },
+        {
+          "ev": "1331ce0cfba4f97459eee111124cdf66",
+          "home": "Los Angeles Lakers",
+          "away": "Denver Nuggets",
+          "t": "2026-12-24T03:10:00Z",
+          "w": "Los Angeles Lakers",
+          "conf": 0.61,
+          "why": "Pinnacle no-vig 60% for Lakers (model 62%). Lakers at home with no rotation player out; Denver is without Brazile."
+        },
+        {
+          "ev": "869555c0d043b4f1e82dd6bba2a02ee4",
+          "home": "Los Angeles Clippers",
+          "away": "Golden State Warriors",
+          "t": "2026-12-24T03:40:00Z",
+          "w": "Golden State Warriors",
+          "conf": 0.61,
+          "why": "Pinnacle no-vig 61% for Warriors (model 62%). Golden State is on the second night of a back-to-back with no report filed (Curry day-to-day); the Clippers are without Beal, Wagler and Isaiah Jackson."
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-nba",
       "sport": "nba",
       "label": "NBA picks: Tue Dec 22",

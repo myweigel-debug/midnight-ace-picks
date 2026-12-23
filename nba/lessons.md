@@ -10,8 +10,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 7 (Nov 30-Dec 6) | 10-1 | +$176.18 | -$11.90 | 24-16 (exp 26.8) | -1.16 pts (3 of 22 legs positive) |
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
 | 9 (Dec 14-20) | 6-5 | -$139.88 | -$10.40 | 36-19 (exp 35.7) | -2.03 pts (3 of 19 legs positive; team legs -1.73) |
-| 10 (Dec 21-27, to date) | 2-1 | -$9.21 | -$1.95 | 7-3 (exp 7.1) | -6.03 pts (0 of 7 legs positive) |
-| **Season (through 12-21)** | **34-11** | **+$266.75** | **-$48.59** | **117-70 (exp 123.4)** | **-2.02 pts (15 of 86)** |
+| 10 (Dec 21-27, to date) | 2-2 | -$109.21 | -$2.15 | 8-5 (exp 8.7) | -4.50 pts (1 of 9 legs positive) |
+| **Season (through 12-22)** | **34-12** | **+$166.75** | **-$48.79** | **118-72 (exp 125.0)** | **-1.95 pts (16 of 88)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -698,3 +698,30 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **The board was tight.** All three spreads were under 3 points, and DK was no more than 2-3 points cheaper than the other books on any leg. At the 15:06 pull, the best pair cleared the floor by only 0.002. DK then lengthened both Unders (DET@OKC 236.5 -630 -> -592 -> -576, `cg` +1.6 -> +3.0), so the 17:25 pull put the pair at 0.998 x payout.
 - **4b and the 60% team-leg rule collide on a one-parlay night.** Cooper Flagg 12+ rebounds+assists (-575, `cg` +3.1, 10 of his last 10, with Irving, Lively and P.J. Washington out) cleared the floor with the DET@OKC Under (0.978). But a 2-leg slate with one prop is only 50% team legs, and that's a leg-cost rule, which variety never overrides. So the parlay has no player leg. Week 10 still has a big (Towns) and no guard or wing.
 - **Unders chosen by team tails:** TOR@WAS Under 238.5 priced the same (0.992 x), but Washington has gone 17+ over the closing total in 7 of 29 games (24%, against 16.5% league-wide). DAL/GSW is at 8 of 55, and DET/OKC at 7 of 56.
+
+## 2026-12-23 (Wed, week 10): grading 2026-12-22-nba
+**Record:** parlays **0-1, -$100** against an expected -$0.20. #1 ($100): Pistons-Thunder Under 236.5 ✗ (Detroit won 127-117, 244 total) and Mavericks-Warriors Under 244.5 ✗ (Dallas won 128-118, 246). Legs 0-2 (both team alt Unders). Week 10 to date: parlays **2-2, -$109.21** against an expected -$2.15; legs team 5-3, props 1-0. Season: parlays **34-12, +$166.75** against an expected -$48.79.
+- **Why both Unders lost:** both games went 23-25 points over ESPN's closing total (218.5 -> 244, 222.5 -> 246), about a 1-in-10 outcome each by the 17.7-point residual sd. Neither loss came from news after publish. Most of the absences in both games were **defenders and rim protectors** (Duren, Holmgren, Jaylin Williams and Caruso; then Green, Horford and Melton), and both offenses scored 117-128 against short rotations. The 12-22 note said "any absence only lowers scoring". That holds when the missing players are scorers, not when they're the defense. **Change:** when an alt Under's case rests on absences, count only the missing scorers. Missing defensive bigs or stoppers count against the Under. Two alt Unders in one parlay is also a 28% joint miss at these prices, not a lock.
+- CLV: DET@OKC Under 236.5 **-2.1** (no-vig 85.7% at publish, closed 83.6%); DAL@GSW Under 244.5 **+3.8** (84.3% -> 88.1% after Curry, Green and Horford were ruled out). 1 of 2 positive. Week 10: **-4.50 over 9 legs (1 positive)**. Season about **-1.95 over 88 legs (16 positive)**.
+**Pick'ems 1-2** against 1.63 expected. TOR 0.52 (the late flip; Washington won by 7 as Quickley's 40 wasn't enough) and OKC 0.53 (Detroit won by 10) lost. DAL 0.58 (late flip) won. All were coin flips. Season **118-72** against 125.0 expected. Coin-flip band 0.50-0.58: **28-31** (exp 31.6, about -0.9 SE). The market-favorite rule stays, because the backtest band is 50.2% over 502 games.
+**Underdog/fade scorecard:** no new entries (both flips followed Pinnacle).
+**Line history:** +3,504 graded rows from the 12-22 snapshot went into the new `nba/history/legs-3.csv` (264 prop rungs void for DNPs, 0 ungradable; the 5 board games tipping 12-23 or later are skipped until final). The grader was rebuilt and matched **all 10,220 stored 12-21 rows** (the one difference is the swapped-out Brooklyn leg's `picked` flag). 191 games are graded. Calibration (n / games or player-games / hit / implied / SE by games):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 6367 / 190 / 62.8 / 65.7 / -0.8 | 12091 / 2272 / 61.1 / 65.2 / -4.1 |
+| -250..-399 | 5379 / 190 / 74.1 / 75.8 / -0.6 | 7145 / 2178 / 71.6 / 75.7 / -4.4 |
+| -400..-649 | 4529 / 190 / 81.4 / 83.1 / -0.6 | 5542 / 2081 / 79.7 / 83.2 / -4.4 |
+| <=-650 | 4828 / 190 / 89.4 / 91.0 / -0.7 | 11380 / 2200 / 89.0 / 92.5 / -6.1 |
+
+- **Prop shades now x 61.1/65.2, 71.6/75.7, 79.7/83.2, 89.0/92.5.** Team buckets are still under 2 SE, so there's no team shade.
+- Groups (hit / implied, by bucket a..d): dog spread rungs 68.7/66.0, 78.4/75.9, 84.3/83.4, 91.1/91.9; favorites' spread rungs 57.8/65.2, 68.3/75.3, 76.2/82.8; game-total Overs 61.0/65.7, 71.5/75.8, 79.4/83.3, 85.7/89.5 (shaded by bucket); Unders 61.7/65.8, 73.5/75.8, 81.1/83.4, 87.3/89.5; team-total Overs 62.8/65.7, 72.4/75.8, 80.8/82.6; team-total Unders 62.8/65.7, 74.7/75.9, 80.4/82.7; 1H moneylines -150..-249 53.0/65.3 (-2.1 SE, shaded); 1Q moneylines 50.0/64.6 (not used).
+- Picked legs with a stored fair: **77-13** (90 legs) against a summed fair of 74.45. Still not overconfident.
+
+**What shaped the 12-23 slate (15 games, two $50 parlays)**
+- **Six back-to-back second nights, and none had filed by the 12:15 PM ET report** (WAS, DET, OKC, TOR, DAL, GSW). Washington filed at 12:30 with Davis questionable, so the Cleveland TT Under's fair was shaded 1 point (no clean replacement existed). DK was 4.9-5.5 points cheaper than the other books on the Washington and Toronto cushions, the best prices on the board, and both were vetoed under the 12-21 unfiled-B2B rule. Track whether they cover (WAS +17.5..19.5, TOR +13.5..16.5).
+- **Questionable-starter vetoes:** Sacramento (Sabonis) and Milwaukee (Herro, Ament), both with `cg` +3.5..+4.4.
+- **Edge decay, two more cases:** Dallas TT Under 126.5 (`cg` +3.3 -> +2.2, with the market moving toward Dallas) and the Clippers +13.5 (`cg` +3.6 -> +0.9). The final pull caught both. The Thunder-Pelicans Under gained an edge instead: DK moved its total 3 points while Pinnacle moved 1.
+- **The sim check removed four props** whose fitted fair beat their sim: Brandon Miller, Towns, Castle and Reaves (sims 79.7-81.1% against fair 86-87%). Davion Mitchell (sim 92.6%) is the 4b guard leg.
+- **No 3-leg:** after the vetoes, only three team legs were near break-even, and a 3-leg plus two 2-legs needs at least four. Two 2-legs at 0.69 and 0.72 beat a version that reached three parlays with a market-moved Dallas TT and a Warriors Under missing its defensive bigs.
+- **New Under rule applied:** OKC's missing defenders are weeks old and in its 4-of-29 tail rate, so the OKC-NOP Under was kept. The Warriors-Clippers Under (Green and Horford out, both recent) was passed.
