@@ -39,7 +39,9 @@
               "p": 244.5,
               "o": -531,
               "fair": 0.833,
-              "cg": 2.5
+              "cg": 2.5,
+              "cl": -1040,
+              "clp": 0.881
             }
           ]
         }
@@ -68,9 +70,9 @@
           "home": "Golden State Warriors",
           "away": "Dallas Mavericks",
           "t": "2026-12-23T03:40:00Z",
-          "w": "Golden State Warriors",
-          "conf": 0.57,
-          "why": "Coin flip, so I took the market favorite: Pinnacle about 57% for Golden State at home (59% this morning), with Irving out for Dallas; Curry, Green and Horford are questionable."
+          "w": "Dallas Mavericks",
+          "conf": 0.58,
+          "why": "Coin flip, so I took the market favorite: Pinnacle about 57% for Golden State at home (59% this morning), with Irving out for Dallas; Curry, Green and Horford are questionable. Late swap 9:25 PM ET: flipped to Dallas. Curry (elbow), Green (abdominal) and Horford (back) were all ruled out, and the market swung to Dallas: Pinnacle is DAL -146 / GSW +134 (58.1% no-vig Dallas), and all 9 books have Dallas favored."
         }
       ]
     },
