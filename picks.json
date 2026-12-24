@@ -1,6 +1,370 @@
 {
  "slates": [
   {
+   "id": "2026-12-22-thu",
+   "label": "Thursday picks",
+   "made": "2026-12-24T19:01:04Z",
+   "week": 16,
+   "note": "Two 2-leg team parlays at $50 (Bears +3.5 / Texans +3.5 and Texans +3.5 / Chargers ML); three pairs clear the 0.97 floor (0.981, 0.979, 0.977) and the two with the highest hit chance are used. No 3-leg parlay (best 0.967) and no props (none passes the Tue/Thu prop rules at a fair price).",
+   "parlays": [
+    {
+     "id": "2026-12-22-thu-1",
+     "stake": 50,
+     "prob": 0.632,
+     "ev": -0.019,
+     "why": "Bears +3.5 (fair 75% vs DK 75% implied; Pinnacle no-vig 75.6%, DK the cheapest of 8 books by +2.3 pts): Chicago only has to avoid a 4+ point loss at home in a divisional game with 20 mph wind and 30F, which keeps margins short; the market moved toward Green Bay after the Bears' secondary injuries (Gordon, Hicks, Phillips out) and history at a -3.5 spread runs 72%, so it is shaded down. Texans +3.5 (fair 84.5% vs 85.4%; Pinnacle -735 vs DK -583): Houston (Stroud healthy) can lose by up to 3 at an Eagles team starting Tanner McKee without Barkley or Shipley in steady rain; history at this spread/total agrees (84.5%).",
+     "legs": [
+      {
+       "ev": "2828c07018dfafbe96aba205809cc7ac",
+       "home": "Chicago Bears",
+       "away": "Green Bay Packers",
+       "t": "2026-12-25T18:00:00Z",
+       "mk": "alternate_spreads",
+       "n": "Chicago Bears",
+       "p": 3.5,
+       "o": -308,
+       "fair": 0.748,
+       "cg": 2.3
+      },
+      {
+       "ev": "3f226ec5402c6ec4d84a59be80c2fa67",
+       "home": "Philadelphia Eagles",
+       "away": "Houston Texans",
+       "t": "2026-12-25T01:15:00Z",
+       "mk": "alternate_spreads",
+       "n": "Houston Texans",
+       "p": 3.5,
+       "o": -583,
+       "fair": 0.845,
+       "cg": 0.8
+      }
+     ]
+    },
+    {
+     "id": "2026-12-22-thu-2",
+     "stake": 50,
+     "prob": 0.565,
+     "ev": -0.023,
+     "why": "Texans +3.5 (fair 84.5% vs DK 85.4% implied; DK cheapest of 8 books): Philadelphia starts Tanner McKee with Barkley (IR) and Shipley (out), in rain with a 35.5 total, so a 4+ point Eagles win is unlikely. Chargers ML (fair 66.9% vs DK 67.7%; Pinnacle -223, every other book -220/-225, DK -210): Herbert is healthy and LA faces Malik Willis's Dolphins; history at a 4.5-point favorite agrees (67%), and Pinnacle moved toward LA this week (-212 to -223).",
+     "legs": [
+      {
+       "ev": "3f226ec5402c6ec4d84a59be80c2fa67",
+       "home": "Philadelphia Eagles",
+       "away": "Houston Texans",
+       "t": "2026-12-25T01:15:00Z",
+       "mk": "alternate_spreads",
+       "n": "Houston Texans",
+       "p": 3.5,
+       "o": -583,
+       "fair": 0.845,
+       "cg": 0.8
+      },
+      {
+       "ev": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+       "home": "Miami Dolphins",
+       "away": "Los Angeles Chargers",
+       "t": "2026-12-27T18:00:00Z",
+       "mk": "h2h",
+       "n": "Los Angeles Chargers",
+       "o": -210,
+       "fair": 0.669,
+       "cg": 1.0
+      }
+     ]
+    }
+   ],
+   "pickem": [
+    {
+     "ev": "3f226ec5402c6ec4d84a59be80c2fa67",
+     "home": "Philadelphia Eagles",
+     "away": "Houston Texans",
+     "t": "2026-12-25T01:15:00Z",
+     "w": "Houston Texans",
+     "conf": 0.72,
+     "why": "Pinnacle de-vigged ML gives Texans 72%; market favorite, no news against it."
+    },
+    {
+     "ev": "2828c07018dfafbe96aba205809cc7ac",
+     "home": "Chicago Bears",
+     "away": "Green Bay Packers",
+     "t": "2026-12-25T18:00:00Z",
+     "w": "Chicago Bears",
+     "conf": 0.63,
+     "why": "Pinnacle de-vigged ML gives Bears 63%; market favorite, no news against it."
+    },
+    {
+     "ev": "126f27c71e8130ef87de0d137e833d9b",
+     "home": "Denver Broncos",
+     "away": "Buffalo Bills",
+     "t": "2026-12-25T21:30:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.61,
+     "why": "Pinnacle de-vigged ML gives Bills 61%; market favorite, no news against it."
+    },
+    {
+     "ev": "f1af9705dbd2bbe4f1555f080ad06ba2",
+     "home": "Seattle Seahawks",
+     "away": "Los Angeles Rams",
+     "t": "2026-12-26T01:15:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.64,
+     "why": "Pinnacle de-vigged ML gives Seahawks 64%; market favorite, no news against it."
+    },
+    {
+     "ev": "ca8982dccb6c3ae01525800317287f02",
+     "home": "Indianapolis Colts",
+     "away": "Cincinnati Bengals",
+     "t": "2026-12-26T21:30:00Z",
+     "w": "Cincinnati Bengals",
+     "conf": 0.76,
+     "why": "Pinnacle de-vigged ML gives Bengals 76%; market favorite, no news against it."
+    },
+    {
+     "ev": "cf5cefa5556bcd0156bd394171ef6c8e",
+     "home": "Minnesota Vikings",
+     "away": "Washington Commanders",
+     "t": "2026-12-27T01:00:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.75,
+     "why": "Pinnacle de-vigged ML gives Vikings 75%; market favorite, no news against it."
+    },
+    {
+     "ev": "8fd00347b6d77ce384d83cba814430d7",
+     "home": "New Orleans Saints",
+     "away": "Arizona Cardinals",
+     "t": "2026-12-27T18:00:00Z",
+     "w": "New Orleans Saints",
+     "conf": 0.71,
+     "why": "Pinnacle de-vigged ML gives Saints 71%; market favorite, no news against it."
+    },
+    {
+     "ev": "bd13d00f06ad222b0a1b6ea4d0add763",
+     "home": "Atlanta Falcons",
+     "away": "Tampa Bay Buccaneers",
+     "t": "2026-12-27T18:00:00Z",
+     "w": "Tampa Bay Buccaneers",
+     "conf": 0.59,
+     "why": "Pinnacle de-vigged ML gives Buccaneers 59%; market favorite, no news against it."
+    },
+    {
+     "ev": "0f23afce92c2f0af28973c0a7533763e",
+     "home": "Baltimore Ravens",
+     "away": "Cleveland Browns",
+     "t": "2026-12-27T18:00:00Z",
+     "w": "Baltimore Ravens",
+     "conf": 0.61,
+     "why": "Pinnacle de-vigged ML gives Ravens 61%; market favorite, no news against it."
+    },
+    {
+     "ev": "74cb0e112d069cdbda1671ae85531f43",
+     "home": "Pittsburgh Steelers",
+     "away": "Carolina Panthers",
+     "t": "2026-12-27T18:00:00Z",
+     "w": "Carolina Panthers",
+     "conf": 0.59,
+     "why": "Pinnacle de-vigged ML gives Panthers 59%; market favorite, no news against it."
+    },
+    {
+     "ev": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+     "home": "Miami Dolphins",
+     "away": "Los Angeles Chargers",
+     "t": "2026-12-27T18:00:00Z",
+     "w": "Los Angeles Chargers",
+     "conf": 0.67,
+     "why": "Pinnacle de-vigged ML gives Chargers 67%; market favorite, no news against it."
+    },
+    {
+     "ev": "669a7b568c2a64f9a136dadb0eda1da8",
+     "home": "New York Jets",
+     "away": "New England Patriots",
+     "t": "2026-12-27T18:00:00Z",
+     "w": "New York Jets",
+     "conf": 0.58,
+     "why": "Pinnacle de-vigged ML gives Jets 58%; market favorite, no news against it."
+    },
+    {
+     "ev": "29425f5c68826d615277cf9be2b82e00",
+     "home": "Las Vegas Raiders",
+     "away": "Tennessee Titans",
+     "t": "2026-12-27T21:05:00Z",
+     "w": "Las Vegas Raiders",
+     "conf": 0.58,
+     "why": "Pinnacle de-vigged ML gives Raiders 58%; market favorite, no news against it."
+    },
+    {
+     "ev": "fc7cce3ae7c73cc7151357829e11b6d5",
+     "home": "Kansas City Chiefs",
+     "away": "San Francisco 49ers",
+     "t": "2026-12-27T21:25:00Z",
+     "w": "San Francisco 49ers",
+     "conf": 0.6,
+     "why": "Pinnacle de-vigged ML gives 49ers 60%; market favorite, no news against it."
+    },
+    {
+     "ev": "b1c4ec04c3398a9efa25492000858384",
+     "home": "Dallas Cowboys",
+     "away": "Jacksonville Jaguars",
+     "t": "2026-12-28T01:20:00Z",
+     "w": "Jacksonville Jaguars",
+     "conf": 0.64,
+     "why": "Pinnacle de-vigged ML gives Jaguars 64%; market favorite, no news against it."
+    },
+    {
+     "ev": "ca92c191ebf7361ea56f9bbc09a5f51b",
+     "home": "Detroit Lions",
+     "away": "New York Giants",
+     "t": "2026-12-29T01:15:00Z",
+     "w": "Detroit Lions",
+     "conf": 0.71,
+     "why": "Pinnacle de-vigged ML gives Lions 71%; market favorite, no news against it."
+    },
+    {
+     "ev": "be268ce293cf4fad1c0c867a3ca4c257",
+     "home": "Cincinnati Bengals",
+     "away": "Baltimore Ravens",
+     "t": "2027-01-01T01:15:00Z",
+     "w": "Cincinnati Bengals",
+     "conf": 0.73,
+     "why": "4-book consensus de-vigged ML gives Bengals 73%; market favorite, no news against it."
+    },
+    {
+     "ev": "c96a3e9e40569b4ed5a546dff131c61d",
+     "home": "Jacksonville Jaguars",
+     "away": "Washington Commanders",
+     "t": "2027-01-02T21:30:00Z",
+     "w": "Jacksonville Jaguars",
+     "conf": 0.78,
+     "why": "4-book consensus de-vigged ML gives Jaguars 78%; market favorite, no news against it."
+    },
+    {
+     "ev": "67d842cb73300ef923959105698b63bb",
+     "home": "Los Angeles Chargers",
+     "away": "Kansas City Chiefs",
+     "t": "2027-01-03T01:00:00Z",
+     "w": "Kansas City Chiefs",
+     "conf": 0.79,
+     "why": "4-book consensus de-vigged ML gives Chiefs 79%; market favorite, no news against it."
+    },
+    {
+     "ev": "e5dd9cc3fd5452d55c250949e946743d",
+     "home": "Atlanta Falcons",
+     "away": "New Orleans Saints",
+     "t": "2027-01-03T18:00:00Z",
+     "w": "Atlanta Falcons",
+     "conf": 0.53,
+     "why": "4-book consensus de-vigged ML gives Falcons 53%; near coin flip, so the market favorite."
+    },
+    {
+     "ev": "d9a186d988a3ede2a33e504f4890fe52",
+     "home": "Miami Dolphins",
+     "away": "Buffalo Bills",
+     "t": "2027-01-03T18:00:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.9,
+     "why": "4-book consensus de-vigged ML gives Bills 90%; market favorite, no news against it."
+    },
+    {
+     "ev": "b009f04b4f61b264a5163157c3439dc1",
+     "home": "Carolina Panthers",
+     "away": "Seattle Seahawks",
+     "t": "2027-01-03T18:00:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.63,
+     "why": "4-book consensus de-vigged ML gives Seahawks 63%; market favorite, no news against it."
+    },
+    {
+     "ev": "f2e03f9b857485bb13211ee0f5eb5935",
+     "home": "Cleveland Browns",
+     "away": "Indianapolis Colts",
+     "t": "2027-01-03T18:00:00Z",
+     "w": "Cleveland Browns",
+     "conf": 0.69,
+     "why": "4-book consensus de-vigged ML gives Browns 69%; market favorite, no news against it."
+    },
+    {
+     "ev": "c8945d476449633912cf51a346ac98ca",
+     "home": "Dallas Cowboys",
+     "away": "New York Giants",
+     "t": "2027-01-03T18:00:00Z",
+     "w": "Dallas Cowboys",
+     "conf": 0.56,
+     "why": "4-book consensus de-vigged ML gives Cowboys 56%; near coin flip, so the market favorite."
+    },
+    {
+     "ev": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
+     "home": "Tampa Bay Buccaneers",
+     "away": "Los Angeles Rams",
+     "t": "2027-01-03T18:00:00Z",
+     "w": "Los Angeles Rams",
+     "conf": 0.65,
+     "why": "4-book consensus de-vigged ML gives Rams 65%; market favorite, no news against it."
+    },
+    {
+     "ev": "bfe51fa0034c9d22a69ffd80e2d717f5",
+     "home": "New York Jets",
+     "away": "Minnesota Vikings",
+     "t": "2027-01-03T18:00:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.64,
+     "why": "4-book consensus de-vigged ML gives Vikings 64%; market favorite, no news against it."
+    },
+    {
+     "ev": "d0ffa5ed13cbd7610f9176041464404a",
+     "home": "Tennessee Titans",
+     "away": "Pittsburgh Steelers",
+     "t": "2027-01-03T18:00:00Z",
+     "w": "Pittsburgh Steelers",
+     "conf": 0.55,
+     "why": "4-book consensus de-vigged ML gives Steelers 55%; near coin flip, so the market favorite."
+    },
+    {
+     "ev": "08abdb683fcb6d77f66baed136f47283",
+     "home": "Arizona Cardinals",
+     "away": "Las Vegas Raiders",
+     "t": "2027-01-03T21:05:00Z",
+     "w": "Las Vegas Raiders",
+     "conf": 0.6,
+     "why": "4-book consensus de-vigged ML gives Raiders 60%; market favorite, no news against it."
+    },
+    {
+     "ev": "e7820b1226edbb1ef1fddce6b20f963d",
+     "home": "San Francisco 49ers",
+     "away": "Philadelphia Eagles",
+     "t": "2027-01-03T21:05:00Z",
+     "w": "San Francisco 49ers",
+     "conf": 0.91,
+     "why": "4-book consensus de-vigged ML gives 49ers 91%; market favorite, no news against it."
+    },
+    {
+     "ev": "12089441cea51add4694cdde98b4a5b7",
+     "home": "Chicago Bears",
+     "away": "Detroit Lions",
+     "t": "2027-01-03T21:25:00Z",
+     "w": "Chicago Bears",
+     "conf": 0.62,
+     "why": "4-book consensus de-vigged ML gives Bears 62%; market favorite, no news against it."
+    },
+    {
+     "ev": "f62dba1e231083f489c391271a1f171c",
+     "home": "New England Patriots",
+     "away": "Denver Broncos",
+     "t": "2027-01-04T01:20:00Z",
+     "w": "Denver Broncos",
+     "conf": 0.61,
+     "why": "4-book consensus de-vigged ML gives Broncos 61%; market favorite, no news against it."
+    },
+    {
+     "ev": "37bc346543da471e067b695b862ccfe9",
+     "home": "Green Bay Packers",
+     "away": "Houston Texans",
+     "t": "2027-01-05T01:15:00Z",
+     "w": "Green Bay Packers",
+     "conf": 0.66,
+     "why": "4-book consensus de-vigged ML gives Packers 66%; market favorite, no news against it."
+    }
+   ]
+  },
+  {
    "id": "2026-12-22-tue",
    "label": "Tuesday picks",
    "made": "2026-12-22T19:06:03Z",
