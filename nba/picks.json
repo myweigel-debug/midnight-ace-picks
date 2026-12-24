@@ -78,7 +78,9 @@
               "p": 249.5,
               "o": -670,
               "fair": 0.868,
-              "cg": 3.2
+              "cg": 3.2,
+              "cl": -1120,
+              "clp": 0.888
             }
           ]
         }
@@ -179,9 +181,9 @@
           "home": "New Orleans Pelicans",
           "away": "Oklahoma City Thunder",
           "t": "2026-12-24T01:10:00Z",
-          "w": "New Orleans Pelicans",
-          "conf": 0.51,
-          "why": "Pinnacle no-vig 51% for Pelicans. Coin flip, so I took the market favorite: OKC is on the second night of a back-to-back with no report filed and is missing Holmgren, Jalen Williams, Caruso and Mitchell."
+          "w": "Oklahoma City Thunder",
+          "conf": 0.56,
+          "why": "Pinnacle no-vig 51% for Pelicans. Coin flip, so I took the market favorite: OKC is on the second night of a back-to-back with no report filed and is missing Holmgren, Jalen Williams, Caruso and Mitchell. Late update (7:25 PM ET): flipped to Oklahoma City. Zion Williamson was ruled out (personal) after publish, and Pinnacle moved to 56% Thunder (-135/+122), which outweighs OKC also being without Caruso and Jaylin Williams."
         },
         {
           "ev": "e98182283bdfd957bebeb75f998a8bd0",
