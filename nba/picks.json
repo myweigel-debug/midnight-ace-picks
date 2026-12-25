@@ -1,6 +1,62 @@
 {
   "slates": [
     {
+      "id": "2026-12-25-nba",
+      "sport": "nba",
+      "label": "NBA picks: Fri Dec 25",
+      "made": "2026-12-25T16:02:21Z",
+      "week": 10,
+      "note": "Pick'ems only on Christmas: no parlay on the four usable games cleared the 0.97 profit floor. The best pair that met the joint target (Miami +16.5 with the Thunder team total Under 118.5) priced at 0.9696 x payout after DK shortened the Miami cushions between pulls. Spurs-Knicks tips at noon ET, too early for parlays.",
+      "parlays": [],
+      "pickem": [
+        {
+          "ev": "a6555e8b7252dfb32f1817fc8c59ad83",
+          "home": "New York Knicks",
+          "away": "San Antonio Spurs",
+          "t": "2026-12-25T17:00:00Z",
+          "w": "San Antonio Spurs",
+          "conf": 0.63,
+          "why": "Pinnacle no-vig 62.5% for Spurs. Fox and Keldon Johnson are out for San Antonio; the Knicks are without McBride and Shamet (Clarkson cleared)."
+        },
+        {
+          "ev": "d60e7fc0690e4dff121a086395e24de4",
+          "home": "Boston Celtics",
+          "away": "Miami Heat",
+          "t": "2026-12-25T19:30:00Z",
+          "w": "Boston Celtics",
+          "conf": 0.67,
+          "why": "Pinnacle no-vig 67% for Celtics (model 69%). Boston is +11.1 per game over its last 10, both teams are rested, and Miami's only listed player (Wiggins) is available."
+        },
+        {
+          "ev": "dfd908bad3a3bfcae9e08bf128273b18",
+          "home": "Los Angeles Lakers",
+          "away": "Philadelphia 76ers",
+          "t": "2026-12-25T22:00:00Z",
+          "w": "Philadelphia 76ers",
+          "conf": 0.51,
+          "why": "Coin flip: Pinnacle 50/50 and the other books 51% Sixers, so I took the market favorite. Doncic (quad) is out for the Lakers; Embiid is out and LeBron probable for Philadelphia."
+        },
+        {
+          "ev": "2b7218aa25cf98318a40e6f2469a5c5d",
+          "home": "Minnesota Timberwolves",
+          "away": "Oklahoma City Thunder",
+          "t": "2026-12-26T01:00:00Z",
+          "w": "Minnesota Timberwolves",
+          "conf": 0.62,
+          "why": "Pinnacle no-vig 62% for Timberwolves. Edwards is out and Kuminga questionable, but OKC is without Holmgren, both Williamses, Mitchell and Wallace."
+        },
+        {
+          "ev": "85a2379bc49135f2759709e55af0c4c6",
+          "home": "Golden State Warriors",
+          "away": "Denver Nuggets",
+          "t": "2026-12-26T03:30:00Z",
+          "w": "Denver Nuggets",
+          "conf": 0.64,
+          "why": "Pinnacle no-vig 63% for Nuggets. Curry is questionable (elbow) and Golden State is also without Butler, Porzingis, Moody and Melton; Denver is without DeRozan."
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-nba",
       "sport": "nba",
       "label": "NBA picks: Wed Dec 23",

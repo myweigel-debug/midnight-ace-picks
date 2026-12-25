@@ -10,8 +10,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 7 (Nov 30-Dec 6) | 10-1 | +$176.18 | -$11.90 | 24-16 (exp 26.8) | -1.16 pts (3 of 22 legs positive) |
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
 | 9 (Dec 14-20) | 6-5 | -$139.88 | -$10.40 | 36-19 (exp 35.7) | -2.03 pts (3 of 19 legs positive; team legs -1.73) |
-| 10 (Dec 21-27, to date) | 2-2 | -$109.21 | -$2.15 | 8-5 (exp 8.7) | -4.50 pts (1 of 9 legs positive) |
-| **Season (through 12-22)** | **34-12** | **+$166.75** | **-$48.79** | **118-72 (exp 125.0)** | **-1.95 pts (16 of 88)** |
+| 10 (Dec 21-27, to date) | 4-2 | -$65.76 | -$3.95 | 17-11 (exp 18.7) | -3.03 pts (3 of 13 legs positive) |
+| **Season (through 12-23)** | **36-12** | **+$210.20** | **-$50.59** | **127-78 (exp 135.0)** | **-1.85 pts (18 of 92)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -725,3 +725,32 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **The sim check removed four props** whose fitted fair beat their sim: Brandon Miller, Towns, Castle and Reaves (sims 79.7-81.1% against fair 86-87%). Davion Mitchell (sim 92.6%) is the 4b guard leg.
 - **No 3-leg:** after the vetoes, only three team legs were near break-even, and a 3-leg plus two 2-legs needs at least four. Two 2-legs at 0.69 and 0.72 beat a version that reached three parlays with a market-moved Dallas TT and a Warriors Under missing its defensive bigs.
 - **New Under rule applied:** OKC's missing defenders are weeks old and in its 4-of-29 tail rate, so the OKC-NOP Under was kept. The Warriors-Clippers Under (Green and Horford out, both recent) was passed.
+
+## 2026-12-25 (Fri, week 10): grading 2026-12-23-nba
+**Record:** parlays **2-0, +$43.45** against an expected -$1.80. #1 ($50): Portland +21.5 ✓ (lost 107-104 at Boston) and Davion Mitchell 15+ points+assists ✓ (21): +$20.91. #2 ($50): Washington +21.5 ✓ (lost by 13; swapped in at 6:30 PM ET for the Cavaliers team total Under 128.5, which would also have hit at 125) and Thunder-Pelicans Under 249.5 ✓ (206 total): +$22.54. Legs 4-0 (5-0 counting the swapped-out leg): team 3-0, props 1-0 (guard). Week 10 to date: parlays **4-2, -$65.76** against an expected -$3.95. Season: parlays **36-12, +$210.20** against an expected -$50.59. There were no NBA games on 12-24, so there was no 12-24 slate.
+- **Skill or luck:** mostly variance going our way at small stakes. Each parlay expected about -$0.90. The late swap was the one real decision: Davis being ruled out moved the Cavaliers Under from -532 to -438, and the swap kept the parlay at the floor. Both would have cashed anyway.
+- **What the vetoed back-to-back cushions did:** Washington +17.5..19.5 covered (lost by 13). Toronto +13.5..16.5 failed by 21+ (Memphis won by 37). Both teams were on the second night with no report filed, so the 12-21 veto rule goes 1-1 on these two; it stays.
+- CLV: Portland +21.5 **-0.4** (78.5% -> 78.1%), Mitchell 15+ P+A **+1.3** (84.9% -> 86.1%), Cavaliers TT Under 128.5 **-3.0** (81.6% -> 78.6% at the swap, after Davis was ruled out), Thunder-Pelicans Under 249.5 **+3.3** (85.5% -> 88.8% after Zion was ruled out). 2 of 4 positive, average **+0.3**. That's the first non-negative day since 12-19. Week 10: **-3.03 over 13 legs (3 positive)**. Season **-1.85 over 92 legs (18 positive)**.
+**Pick'ems 9-6** against 9.99 expected (about -0.5 SE). Misses: ORL 0.60 (Charlotte won by 15), MIA 0.73 (Chicago won 143-110), NYK 0.67 (Utah won by 13 with Brunson questionable), PHX 0.56 (coin flip; Indiana by 29), LAL 0.61 (Denver by 22; Doncic was hurt in the game), and GSW 0.61 (Clippers by 5). None was foreseeable from news before tip; Doncic's injury came during the game. Season **127-78** against 135.0 expected. Coin-flip band 0.50-0.58: **30-32** (exp 33.3). Today's flips went 2-1 (ATL and OKC won, PHX lost). The market-favorite rule stays.
+**Underdog/fade scorecard:** no new entries. The OKC late flip followed Pinnacle, which moved to 56% after Zion was ruled out.
+**Line history:** +16,470 graded rows from the 12-23 snapshot went into `nba/history/legs-3.csv` (389 prop rungs void for DNPs, 0 ungradable; the 5 Christmas games on that board are skipped until they're final). The grader was rebuilt and matched **all 3,504 stored 12-22 rows** on every column. 205 games are graded. Calibration (n / games or player-games / hit / implied / SE by games):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 6876 / 205 / 62.7 / 65.7 / -0.9 | 13045 / 2448 / 60.9 / 65.2 / -4.5 |
+| -250..-399 | 5808 / 205 / 73.7 / 75.8 / -0.7 | 7688 / 2343 / 71.4 / 75.7 / -4.8 |
+| -400..-649 | 4882 / 205 / 80.9 / 83.1 / -0.8 | 5974 / 2244 / 79.2 / 83.2 / -5.1 |
+| <=-650 | 5205 / 205 / 88.5 / 91.0 / -1.2 | 12282 / 2370 / 88.8 / 92.5 / -6.7 |
+
+- **Prop shades now x 60.9/65.2, 71.4/75.7, 79.2/83.2, 88.8/92.5.** Team buckets are still under 2 SE, so there's no team shade.
+- **Props don't get cheaper when DK is cheaper.** Across every graded prop rung from -200 to -1100 (no threes or defense), the hit rate per DK implied point is about the same in every `cg` band: x 0.943 (`cg` < 2, 7,512 rungs), 0.949 (2-3, 1,564), 0.942 (3-4, 608), 0.940 (>= 4, 194). The consensus-ladder baseline overstates props by about 5 points (props with `cg` >= 4 have a stored `mkt` of 81.0% but hit 75.3%). A prop's DK discount isn't an edge by itself; it needs a player-specific reason.
+- **Dog cushions are different.** At -200..-700, dog alt-spread rungs with `cg` >= 2 hit **80.7% against a stored no-vig 76.1%** (553 rungs, about 100 games; `cg` 2-3: 84.7% vs 75.8%, `cg` >= 3: 75.6% vs 76.4%). Rungs with `cg` < 2 hit 75.0% vs 74.8%. Rungs within a game are correlated, so this is about 1 SE, but it supports the +1 to +1.5 point shade the cushions have been getting. Game-total Unders with `cg` 2-3 have run 73.1% vs 79.6% (253 rungs, 47 games), so a cheap DK Under is not an edge either.
+- Groups (hit / implied, by bucket a..d): dog spread rungs 68.3/66.0, 77.7/75.9, 83.3/83.4, 90.0/91.9; favorites' spread rungs 57.1/65.2, 68.2/75.3, 76.9/82.7; game-total Overs 61.7/65.7, 71.6/75.8, 78.9/83.4, 84.9/89.5 (shaded by bucket); Unders 61.1/65.8, 73.1/75.8, 81.0/83.4, 87.1/89.5; team-total Overs 62.4/65.7, 71.9/75.8, 80.1/82.6; Unders 63.3/65.7, 74.6/75.9, 80.2/82.7; 1H moneylines -150..-249 54.2/65.3 (shaded); 1Q moneylines 49.3/64.7 (not used).
+- Picked legs with a stored fair: **82-13** (95 legs) against a summed fair of 78.65. Still not overconfident.
+
+**What shaped the 12-25 slate (Christmas, 5 games, pick'ems only)**
+- **Four usable games, and the one-game-per-parlay rule allows at most two 2-leg parlays.** Spurs-Knicks tips at noon ET, inside the 90-minute window, so it's pick'em only. Every team is on one day of rest (nobody played 12-24), and none of the ten plays 12-26.
+- **No pair cleared the floor with clean legs.** The best pair that met the 0.58 joint target was Miami +16.5 (-364, 7 books, `cg` +3.7) with the Thunder team total Under 118.5 (-390, 3 books): fair 77.9% x 77.7% = 0.605, at 0.9696 x payout. That's counting a +1.5 dog-cushion shade and a +1.6 empirical shade on OKC's scoring. Pairs that cleared 0.97 (up to 0.980) all had a joint probability of 0.43-0.51. Between the 10:05 and 11:01 AM ET pulls, DK shortened Miami +12.5..16.5 by 5-11 cents (`cg` +3.3..4.2 -> +2.8..3.7) while OKC's Under 118.5 went -410 -> -390. The pair priced 0.968 then and 0.970 now: still short, and one more case of DK cushion edges decaying through the morning.
+- **The cleanest leg on the board was a prop that didn't fit.** Giannis 20+ points (-416, 7 books, DK about 3.4 points under the median; 26 of 28 this season) priced around 0.99-1.00 with several team legs. But it sits in the Miami game, the 60% team-leg rule rules out a one-parlay slate with a prop, and no second parlay existed. Track whether he gets 20+ tonight.
+- **Availability:** Doncic is out (quad), and Pinnacle has Lakers-Sixers at 50/50. Curry is questionable (elbow, 10:30 PM ET tip), so no Warriors cushions. Kuminga and DiVincenzo (season debut, likely minutes cap) are questionable for Minnesota. DeRozan is away from Denver. The official 10:00 and 11:00 AM reports were identical.
+- **Pick'ems:** all market favorites. PHI 0.51 is a coin flip (Pinnacle 50/50, the other books 51% Sixers); SAS 0.63, BOS 0.67, MIN 0.62, DEN 0.64.
