@@ -1,6 +1,157 @@
 {
   "slates": [
     {
+      "id": "2026-12-26-nba",
+      "sport": "nba",
+      "label": "NBA picks: Sat Dec 26",
+      "made": "2026-12-26T15:51:48Z",
+      "week": 10,
+      "note": "Two $50 parlays on 7 usable games (Blazers-Wizards tips at 1:10 PM ET, so it's pick'em only). Three team legs and one prop, with no game in two parlays. No 3-leg combination cleared the 0.97 floor on separate games, and every Toronto, Charlotte and Chicago cushion was passed because of questionable starters.",
+      "parlays": [
+        {
+          "id": "2026-12-26-nba-1",
+          "stake": 50,
+          "prob": 0.695,
+          "ev": -0.03,
+          "why": "Clippers +21.5 (-471): fair 82.4% vs DK 82.5% implied; DK is 4.2 points cheaper than the 3 other books pricing this rung, the backtest's cheapest team-leg band. Even at 6-23 and without Garland, the Clippers have lost by 22+ in 5 of 29. Raptors-Magic Under 234.5 (-660): fair 84.4% vs 86.8% implied (cg +2.0, 3 books), 18 points over the 216.5 total, with five scorers (Banchero, Wagner, Barnes, Leonard and Poeltl, who missed 12-23) already out.",
+          "legs": [
+            {
+              "ev": "ab2c8ee57af001c27ae4db05e15e3b00",
+              "home": "Los Angeles Clippers",
+              "away": "Memphis Grizzlies",
+              "t": "2026-12-27T03:40:00Z",
+              "mk": "alternate_spreads",
+              "n": "Los Angeles Clippers",
+              "p": 21.5,
+              "o": -471,
+              "fair": 0.8241,
+              "cg": 4.2
+            },
+            {
+              "ev": "a6fc2e76df6f3a0287aa5dd686ed7adf",
+              "home": "Orlando Magic",
+              "away": "Toronto Raptors",
+              "t": "2026-12-27T00:10:00Z",
+              "mk": "alternate_totals",
+              "n": "Under",
+              "p": 234.5,
+              "o": -660,
+              "fair": 0.8435,
+              "cg": 2.0
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-nba-2",
+          "stake": 50,
+          "prob": 0.63,
+          "ev": -0.028,
+          "why": "Pacers-Jazz Under 248.5 (-438): fair 80.6% vs 81.4% implied; DK is 3.0 points under the 4-book median, 15 points over the 233.5 total. Markkanen is questionable, and a missing scorer only helps the Under. Kevin Huerter 6+ points (-391): sim 85%, fair 78.2% vs 79.6%. Cunningham is out and Duren was newly ruled out (hamstring), and Huerter has 6+ in 9 of his last 10 at 20-36 minutes.",
+          "legs": [
+            {
+              "ev": "6d44f442ccd625d5aa74066003030039",
+              "home": "Utah Jazz",
+              "away": "Indiana Pacers",
+              "t": "2026-12-26T22:10:00Z",
+              "mk": "alternate_totals",
+              "n": "Under",
+              "p": 248.5,
+              "o": -438,
+              "fair": 0.8063,
+              "cg": 3.0
+            },
+            {
+              "ev": "3301eda55963f5f3b07831c63daf38c8",
+              "home": "Chicago Bulls",
+              "away": "Detroit Pistons",
+              "t": "2026-12-27T01:10:00Z",
+              "mk": "player_points_alternate",
+              "n": "Over",
+              "d": "Kevin Huerter",
+              "p": 5.5,
+              "o": -391,
+              "fair": 0.7817,
+              "cg": 0.4
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "de67d90d643a0a3e7b6c41da95a1a0a5",
+          "home": "Washington Wizards",
+          "away": "Portland Trail Blazers",
+          "t": "2026-12-26T18:10:00Z",
+          "w": "Portland Trail Blazers",
+          "conf": 0.67,
+          "why": "Pinnacle no-vig 67%; Lillard and Sharpe are out, but Morant is available; Washington has Davis and George questionable."
+        },
+        {
+          "ev": "9309de3312832381732f0c61d63dbf50",
+          "home": "Atlanta Hawks",
+          "away": "Charlotte Hornets",
+          "t": "2026-12-26T20:40:00Z",
+          "w": "Atlanta Hawks",
+          "conf": 0.66,
+          "why": "Pinnacle no-vig 66%; Charlotte is without White, Knueppel and Diabate, and Allen is questionable."
+        },
+        {
+          "ev": "6d44f442ccd625d5aa74066003030039",
+          "home": "Utah Jazz",
+          "away": "Indiana Pacers",
+          "t": "2026-12-26T22:10:00Z",
+          "w": "Indiana Pacers",
+          "conf": 0.57,
+          "why": "Pinnacle no-vig 57%; Utah has Markkanen and Nurkic questionable, and Peterson is out."
+        },
+        {
+          "ev": "d9c0710852c86a326f1fc450fb4c25cd",
+          "home": "Brooklyn Nets",
+          "away": "New Orleans Pelicans",
+          "t": "2026-12-26T23:10:00Z",
+          "w": "Brooklyn Nets",
+          "conf": 0.56,
+          "why": "Pinnacle no-vig 56%; near coin flip, so the market favorite; Mathurin is questionable for New Orleans."
+        },
+        {
+          "ev": "a6fc2e76df6f3a0287aa5dd686ed7adf",
+          "home": "Orlando Magic",
+          "away": "Toronto Raptors",
+          "t": "2026-12-27T00:10:00Z",
+          "w": "Orlando Magic",
+          "conf": 0.6,
+          "why": "Pinnacle no-vig 60%; Toronto is without Barnes and Leonard, with Poeltl questionable."
+        },
+        {
+          "ev": "3301eda55963f5f3b07831c63daf38c8",
+          "home": "Chicago Bulls",
+          "away": "Detroit Pistons",
+          "t": "2026-12-27T01:10:00Z",
+          "w": "Detroit Pistons",
+          "conf": 0.63,
+          "why": "Pinnacle no-vig 63%; even without Cunningham and Duren; Chicago has three forwards questionable."
+        },
+        {
+          "ev": "c93e7c4124dedbbbdae8c014f49b46ce",
+          "home": "Dallas Mavericks",
+          "away": "Phoenix Suns",
+          "t": "2026-12-27T01:10:00Z",
+          "w": "Dallas Mavericks",
+          "conf": 0.56,
+          "why": "Pinnacle no-vig 56%; near coin flip, so the market favorite; Irving is out, and Phoenix has Gillespie questionable."
+        },
+        {
+          "ev": "ab2c8ee57af001c27ae4db05e15e3b00",
+          "home": "Los Angeles Clippers",
+          "away": "Memphis Grizzlies",
+          "t": "2026-12-27T03:40:00Z",
+          "w": "Memphis Grizzlies",
+          "conf": 0.75,
+          "why": "Pinnacle no-vig 75%; the Clippers are 6-23 and without Garland, Beal and Isaiah Jackson."
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-nba",
       "sport": "nba",
       "label": "NBA picks: Fri Dec 25",

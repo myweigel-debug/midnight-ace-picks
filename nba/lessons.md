@@ -10,8 +10,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 7 (Nov 30-Dec 6) | 10-1 | +$176.18 | -$11.90 | 24-16 (exp 26.8) | -1.16 pts (3 of 22 legs positive) |
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
 | 9 (Dec 14-20) | 6-5 | -$139.88 | -$10.40 | 36-19 (exp 35.7) | -2.03 pts (3 of 19 legs positive; team legs -1.73) |
-| 10 (Dec 21-27, to date) | 4-2 | -$65.76 | -$3.95 | 17-11 (exp 18.7) | -3.03 pts (3 of 13 legs positive) |
-| **Season (through 12-23)** | **36-12** | **+$210.20** | **-$50.59** | **127-78 (exp 135.0)** | **-1.85 pts (18 of 92)** |
+| 10 (Dec 21-27, to date) | 4-2 | -$65.76 | -$3.95 | 21-12 (exp 21.8) | -3.03 pts (3 of 13 legs positive) |
+| **Season (through 12-25)** | **36-12** | **+$210.20** | **-$50.59** | **131-79 (exp 138.1)** | **-1.85 pts (18 of 92)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -754,3 +754,28 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **The cleanest leg on the board was a prop that didn't fit.** Giannis 20+ points (-416, 7 books, DK about 3.4 points under the median; 26 of 28 this season) priced around 0.99-1.00 with several team legs. But it sits in the Miami game, the 60% team-leg rule rules out a one-parlay slate with a prop, and no second parlay existed. Track whether he gets 20+ tonight.
 - **Availability:** Doncic is out (quad), and Pinnacle has Lakers-Sixers at 50/50. Curry is questionable (elbow, 10:30 PM ET tip), so no Warriors cushions. Kuminga and DiVincenzo (season debut, likely minutes cap) are questionable for Minnesota. DeRozan is away from Denver. The official 10:00 and 11:00 AM reports were identical.
 - **Pick'ems:** all market favorites. PHI 0.51 is a coin flip (Pinnacle 50/50, the other books 51% Sixers); SAS 0.63, BOS 0.67, MIN 0.62, DEN 0.64.
+
+## 2026-12-26 (Sat, week 10): grading 2026-12-25-nba
+**Record:** the Christmas slate had no parlays (pick'ems only), so parlays, profit and CLV are unchanged. Week 10 to date: parlays **4-2, -$65.76** against an expected -$3.95. Season: parlays **36-12, +$210.20** against an expected -$50.59.
+- **The passed pair would have lost.** Miami +16.5 (the best leg of the near-floor pair at 0.9696 x) failed by 30: Boston won 131-85. The Thunder TT Under 118.5 cashed (114). Passing a parlay that missed the floor by 0.0004 was right this time. Giannis 20+ points (the clean prop with no slot) hit with 21 in 28 minutes, the blowout cutting his minutes.
+**Pick'ems 4-1** against 3.07 expected. Miss: MIN 0.62 (OKC won 114-107 at Minnesota). It wasn't foreseeable from news. PHI 0.51 (coin flip) won by 22 with Doncic out for the Lakers. Season **131-79** against 138.1 expected. Coin-flip band 0.50-0.58: **31-32** (exp 33.8). The market-favorite rule stays.
+**Underdog/fade scorecard:** no new entries.
+**Line history:** +5,089 graded rows went into `nba/history/legs-3.csv`: 5,059 from the 12-25 snapshot (123 prop rungs void for DNPs, 0 ungradable) and the 30 board rows of the five Christmas games on the 12-23 snapshot. The grader was rebuilt and matched **all 16,470 stored 12-23 rows** (the one difference is the swapped-in Washington leg's `picked` flag). 210 games are graded. Calibration (n / games or player-games / hit / implied / SE by games):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 7015 / 210 / 62.6 / 65.7 / -1.0 | 13300 / 2501 / 60.8 / 65.2 / -4.6 |
+| -250..-399 | 5919 / 209 / 73.7 / 75.8 / -0.7 | 7854 / 2396 / 71.5 / 75.7 / -4.8 |
+| -400..-649 | 4979 / 209 / 81.0 / 83.1 / -0.8 | 6091 / 2287 / 79.1 / 83.2 / -5.3 |
+| <=-650 | 5527 / 209 / 88.5 / 91.1 / -1.3 | 12539 / 2418 / 88.8 / 92.5 / -6.9 |
+
+- **Prop shades now x 60.8/65.2, 71.5/75.7, 79.1/83.2, 88.8/92.5.** Team buckets are still under 2 SE, so there's no team shade.
+- Groups at -150 and shorter (n / games / hit / implied): dog spread rungs 6989 / 209 / 82.5 / 83.0; favorites' spread rungs 669 / 140 / 62.9 / 70.2; game-total Overs 3901 / 209 / 73.6 / 77.9; Unders 4155 / 209 / 75.5 / 78.2; team-total Overs 3601 / 209 / 70.5 / 74.0; Unders 3752 / 209 / 72.2 / 74.2; full-game moneylines 157 / 154 / 67.5 / 73.3; 1H moneylines 126 / 63.5 / 70.0; 1Q moneylines 90 / 55.6 / 66.2 (not used).
+- Picked legs with a stored fair: **82-13** (95 legs) against a summed fair of 78.65. Still not overconfident.
+
+**What shaped the 12-26 slate (8 games, 7 usable, two $50 parlays)**
+- **No back-to-back second nights:** nobody played 12-24 or 12-25. Blowout and rest worries came only from the injury report.
+- **Questionable starters vetoed three of the cheapest cushions:** Toronto +11.5..15.5 (Poeltl, `cg` +2.4..2.7), Charlotte +13.5..14.5 (Allen, +2.1..2.6) and Chicago +17.5 (Wilson, Williams and Essengue). Track whether they cover.
+- **The cheap legs sat in two games.** MEM-LAC (Clippers cushions, `cg` +4) and IND-UTA (Unders, +3) made the best pair, 0.676 at 0.974 x. Publishing two parlays without reusing a game meant splitting them and pairing each with weaker legs (0.695 and 0.630). Track whether the split costs us: if a pairing-the-best-two day keeps appearing, compare the pair alone at $100 with the split at $50 + $50.
+- **The edge decayed on a prop and grew on a cushion:** Huerter's `cg` fell from +1.1 to +0.4 between pulls, while DK lengthened the Clippers cushions (`cg` +4.1 -> +4.6) with Pinnacle unchanged.
+- **4b:** guard (Huerter). The week still has no wing leg.
