@@ -10,8 +10,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 7 (Nov 30-Dec 6) | 10-1 | +$176.18 | -$11.90 | 24-16 (exp 26.8) | -1.16 pts (3 of 22 legs positive) |
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
 | 9 (Dec 14-20) | 6-5 | -$139.88 | -$10.40 | 36-19 (exp 35.7) | -2.03 pts (3 of 19 legs positive; team legs -1.73) |
-| 10 (Dec 21-27, to date) | 4-2 | -$65.76 | -$3.95 | 21-12 (exp 21.8) | -3.03 pts (3 of 13 legs positive) |
-| **Season (through 12-25)** | **36-12** | **+$210.20** | **-$50.59** | **131-79 (exp 138.1)** | **-1.85 pts (18 of 92)** |
+| 10 (Dec 21-27) | 5-3 | -$88.64 | -$6.85 | 27-14 (exp 26.8) | -2.46 pts (5 of 17 legs positive) |
+| **Season (through 12-26)** | **37-13** | **+$187.32** | **-$53.49** | **137-81 (exp 143.1)** | **-1.80 pts (20 of 96)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -779,3 +779,29 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **The cheap legs sat in two games.** MEM-LAC (Clippers cushions, `cg` +4) and IND-UTA (Unders, +3) made the best pair, 0.676 at 0.974 x. Publishing two parlays without reusing a game meant splitting them and pairing each with weaker legs (0.695 and 0.630). Track whether the split costs us: if a pairing-the-best-two day keeps appearing, compare the pair alone at $100 with the split at $50 + $50.
 - **The edge decayed on a prop and grew on a cushion:** Huerter's `cg` fell from +1.1 to +0.4 between pulls, while DK lengthened the Clippers cushions (`cg` +4.1 -> +4.6) with Pinnacle unchanged.
 - **4b:** guard (Huerter). The week still has no wing leg.
+
+## 2026-12-27 (Sun, week 10): grading 2026-12-26-nba
+**Record:** parlays **1-1, -$22.88** against an expected -$2.90. #1 ($50): Clippers +21.5 ✗ (Memphis won 122-100, **by 22, a half-point miss**) and Raptors-Magic Under 234.5 ✓ (178): -$50. #2 ($50): Pacers-Jazz Under 248.5 ✓ (232) and Kevin Huerter 6+ points ✓ (7): +$27.12. Legs 3-1: team 2-1, props 1-0 (guard). Week 10 final: parlays **5-3, -$88.64** against an expected -$6.85. Season: parlays **37-13, +$187.32** against an expected -$53.49.
+- **Why the Clippers lost:** a 6-23 team without Garland, Beal and Isaiah Jackson lost by 22, 12.5 points worse than the 9.5 close. The model gave that tail about 18%, and the Clippers already had 5 losses by 22+ in 29 games. It's variance on one leg, but it's the second Clippers cushion in a week flagged for a fat team tail, and it closed against us (-2.4). **Watch:** record each cushion's own tail rate (how often the team failed its spread by at least the cushion) next to the league rate, and grade the fat-tail cushions separately. If they trail their fair over 15+ legs, require `cg` >= 3.5 for them. Today's Thunder +31.5 has a fat tail (6 of 31 failures by 14+, 19% vs 15% league) with `cg` +2.4, so it's staked at $50 and counts toward that test.
+- **The vetoed cushions all covered:** Toronto +11.5..15.5 (lost by 10), Charlotte +13.5..14.5 (won outright), Chicago +17.5 (lost by 9). The questionable-starter veto cost three covers yesterday. It's 3 legs, so the rule stays, but it now has a track record to watch: count vetoed-cushion results in the week 11 review.
+- CLV: Clippers +21.5 **-2.4**, Raptors-Magic Under **-0.3**, Pacers-Jazz Under **+0.2**, Huerter 6+ **+0.1**. 2 of 4 positive, average -0.6. Week 10: **-2.46 over 17 legs (5 positive)**. Season **-1.80 over 96 legs (20 positive)**.
+**Pick'ems 6-2** against 5.00 expected. Misses: POR 0.67 (Washington won 123-113 without Davis and George; Pinnacle closed at 71.6% for Portland) and ATL 0.66 (Charlotte won by 4 without White, Knueppel and Allen). Neither was foreseeable from news; both closed toward our side. Coin flips went 3-0 (IND, BKN, DAL). Season **137-81** against 143.1 expected. Coin-flip band 0.50-0.58: **34-32** (exp 35.5). The market-favorite rule stays.
+**Underdog/fade scorecard:** no new entries.
+**Line history:** +7,634 graded rows from the 12-26 snapshot went into `nba/history/legs-3.csv` (93 prop rungs void for DNPs, 0 ungradable). The grader was rebuilt and matched all 16,500 stored 12-23 rows (146 field differences: None vs blank, plus one ESPN stat correction for Champagnie). 219 games are graded. Calibration (n / games or player-games / hit / implied / SE by games; props exclude threes and defense this time):
+
+| Bucket | Team | Props |
+|---|---|---|
+| -150..-249 | 7169 / 218 / 63.3 / 65.8 / -0.8 | 9747 / 2546 / 60.8 / 65.0 / -4.5 |
+| -250..-399 | 6096 / 216 / 74.2 / 75.8 / -0.6 | 6556 / 2394 / 72.2 / 75.8 / -4.1 |
+| -400..-649 | 5151 / 216 / 81.4 / 83.1 / -0.7 | 5556 / 2287 / 79.1 / 83.3 / -5.3 |
+| <=-650 | 5705 / 216 / 88.8 / 91.1 / -1.2 | 11895 / 2487 / 88.8 / 92.5 / -7.0 |
+
+- **Prop shades now x 60.8/65.0, 72.2/75.8, 79.1/83.3, 88.8/92.5.** Team buckets are still under 2 SE, so there's no team shade. Favorites' spread rungs still get the 62.9/70.2 group haircut, which is why no favorite alt spread made the pool.
+- Picked legs with a stored fair: **85-14** (99 legs) against a summed fair of 81.91. Still not overconfident.
+
+**What shaped the 12-27 slate (12 games, two $50 parlays)**
+- **Eleven teams on the second night of a back-to-back** (BKN, CHA, WAS, ORL, UTA, ATL, POR, DET, IND, LAC, MEM). Every DK-cheap cushion on the board at 10 AM (Indiana, Washington, the Clippers, Charlotte, Atlanta and Brooklyn, all `cg` +2..+4) was one of theirs, and all were passed under the unfiled-B2B rule. Orlando and Washington filed by 12:30 PM ET; Utah, Portland, Detroit, Indiana, Memphis, the Clippers, Atlanta, Charlotte and Brooklyn still hadn't. Track whether those cushions cover.
+- **Ware's upgrade unlocked Milwaukee.** The Bucks' cushions were vetoed at 10 AM (Ware questionable), then he went to available at 11:45. In the same window the other books moved Orlando from -8 to -9 while DK's ladder lagged, so `cg` widened from +3 to +4..5. No news explained the move, so the leg stays at $50.
+- **Edge decay again:** the Jazz-Kings Unders went from `cg` +3.6..4.3 (16:48 UTC) to +1.4..2.4 (17:35) as DK shortened Under 254.5 from -578 to -680. Bucks +24.5 dropped to 2 books. The final pull caught both, and the pair moved to Bucks +21.5 with the Hawks-Spurs Under.
+- **A 3-leg existed only with the Wizards-Cavaliers Under,** which was dropped: Washington games have gone 13+ over the close in 10 of 32 (31% vs 22.5% league), and Davis (who missed 12-26) is the defensive big in question. The other candidate 3-leg (OKC + MIL + UTA Under, 0.63) was all team legs, which 4b forbids.
+- **4b:** wing (Gui Santos, F). That's the week's first wing leg; week 10 had big (Towns), guards (Mitchell, Huerter) and wing (Santos).

@@ -1,6 +1,193 @@
 {
   "slates": [
     {
+      "id": "2026-12-27-nba",
+      "sport": "nba",
+      "label": "NBA picks: Sun Dec 27",
+      "made": "2026-12-27T17:36:10Z",
+      "week": 10,
+      "note": "Two $50 parlays on 12 games, three team legs and one prop, with no game in two parlays. Eleven teams are on the second night of a back-to-back, and their DK-cheap cushions were passed under the unfiled-report rule; the Wizards-Cavaliers Under and a 3-leg didn't survive the tail checks and the last pull.",
+      "parlays": [
+        {
+          "id": "2026-12-27-nba-1",
+          "stake": 50,
+          "prob": 0.66,
+          "ev": -0.023,
+          "why": "Thunder +31.5 (-572): fair 83.8% vs 85.1% DK implied (no-vig 82.1%, 3 other books, DK 2.4 points cheaper). Without Gilgeous-Alexander, Holmgren, Hartenstein, Caruso and both Williamses, Houston is -17, so this is 14.5 points of cushion; every Thunder absence is confirmed out, so the rest of the roster is known. Gui Santos 6+ points (-383): sim 86%, fair 78.8% vs 79.3% implied; he has 6+ in 8 of his last 10 at 23-30 minutes, and Melton was newly ruled out alongside Butler and Moody.",
+          "legs": [
+            {
+              "ev": "1d08c42d1c7e9e05aa7999caa59e843d",
+              "home": "Houston Rockets",
+              "away": "Oklahoma City Thunder",
+              "t": "2026-12-27T20:40:00Z",
+              "mk": "alternate_spreads",
+              "n": "Oklahoma City Thunder",
+              "p": 31.5,
+              "o": -572,
+              "fair": 0.8375,
+              "cg": 2.4
+            },
+            {
+              "ev": "0c4be7559b2ad55500930c8d4fb66a9f",
+              "home": "Golden State Warriors",
+              "away": "Minnesota Timberwolves",
+              "t": "2026-12-28T01:40:00Z",
+              "mk": "player_points_alternate",
+              "n": "Over",
+              "d": "Gui Santos",
+              "p": 5.5,
+              "o": -383,
+              "fair": 0.7877,
+              "cg": 0.7
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-nba-2",
+          "stake": 50,
+          "prob": 0.698,
+          "ev": -0.025,
+          "why": "Bucks +21.5 (-492): fair 83.4% vs 83.1% implied; DK is 3.5 points cheaper than the 4 other books, the backtest's cheapest team-leg band. Milwaukee is rested (3 days), Ware was upgraded to available, and Orlando is on a back-to-back with seven players out. Hawks-Spurs Under 239.5 (-620): fair 83.6% vs 86.1% implied (cg +2.1, 3 books), 18 points over the 221.5 total, with Wembanyama doubtful, Fox and Johnson out, and Atlanta missing Johnson, McCollum and Wiggins; Spurs totals went 18+ over the close in 2 of 34.",
+          "legs": [
+            {
+              "ev": "5629844b64f516e3ac845e724ab277ff",
+              "home": "Orlando Magic",
+              "away": "Milwaukee Bucks",
+              "t": "2026-12-27T23:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Milwaukee Bucks",
+              "p": 21.5,
+              "o": -492,
+              "fair": 0.8345,
+              "cg": 3.5
+            },
+            {
+              "ev": "f6dae664b09deb354075b57032fdf18c",
+              "home": "San Antonio Spurs",
+              "away": "Atlanta Hawks",
+              "t": "2026-12-28T00:10:00Z",
+              "mk": "alternate_totals",
+              "n": "Under",
+              "p": 239.5,
+              "o": -620,
+              "fair": 0.8359,
+              "cg": 2.1
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "1d08c42d1c7e9e05aa7999caa59e843d",
+          "home": "Houston Rockets",
+          "away": "Oklahoma City Thunder",
+          "t": "2026-12-27T20:40:00Z",
+          "w": "Houston Rockets",
+          "conf": 0.89,
+          "why": "Pinnacle no-vig 89.5%; Oklahoma City is without Gilgeous-Alexander, Holmgren, Hartenstein, Caruso and both Williamses."
+        },
+        {
+          "ev": "0bc6f06ce733090aebc162502efa0d7d",
+          "home": "New York Knicks",
+          "away": "Brooklyn Nets",
+          "t": "2026-12-27T23:10:00Z",
+          "w": "New York Knicks",
+          "conf": 0.8,
+          "why": "Pinnacle no-vig 80%; Brooklyn is on the second night of a back-to-back."
+        },
+        {
+          "ev": "6096ed1bf26268622d4bc6f3da0f0c7d",
+          "home": "Miami Heat",
+          "away": "Charlotte Hornets",
+          "t": "2026-12-27T23:10:00Z",
+          "w": "Miami Heat",
+          "conf": 0.76,
+          "why": "Pinnacle no-vig 76%; Charlotte is on a back-to-back and was without White and Knueppel last night."
+        },
+        {
+          "ev": "c5c7e995033853dc33d3f59eec77f0d5",
+          "home": "Cleveland Cavaliers",
+          "away": "Washington Wizards",
+          "t": "2026-12-27T23:10:00Z",
+          "w": "Cleveland Cavaliers",
+          "conf": 0.79,
+          "why": "Pinnacle no-vig 79%; Washington is on a back-to-back with George out."
+        },
+        {
+          "ev": "5629844b64f516e3ac845e724ab277ff",
+          "home": "Orlando Magic",
+          "away": "Milwaukee Bucks",
+          "t": "2026-12-27T23:10:00Z",
+          "w": "Orlando Magic",
+          "conf": 0.75,
+          "why": "Pinnacle no-vig 75%; Orlando is home even on a back-to-back without Banchero and Wagner."
+        },
+        {
+          "ev": "c9278850beae8cad061017701480f1cd",
+          "home": "Sacramento Kings",
+          "away": "Utah Jazz",
+          "t": "2026-12-27T23:10:00Z",
+          "w": "Utah Jazz",
+          "conf": 0.55,
+          "why": "Pinnacle no-vig 55%; near coin flip, so the market favorite; Sacramento is without Murray."
+        },
+        {
+          "ev": "f6dae664b09deb354075b57032fdf18c",
+          "home": "San Antonio Spurs",
+          "away": "Atlanta Hawks",
+          "t": "2026-12-28T00:10:00Z",
+          "w": "San Antonio Spurs",
+          "conf": 0.66,
+          "why": "Pinnacle no-vig 66%; Wembanyama is doubtful, but Atlanta is on a back-to-back without Johnson and McCollum."
+        },
+        {
+          "ev": "c15b99332759d26013dbcfb249f371cb",
+          "home": "Detroit Pistons",
+          "away": "Portland Trail Blazers",
+          "t": "2026-12-28T00:10:00Z",
+          "w": "Detroit Pistons",
+          "conf": 0.55,
+          "why": "Pinnacle no-vig 55%; near coin flip, so the market favorite; both teams are on a back-to-back."
+        },
+        {
+          "ev": "169054107e05e46cd457492d878e90fe",
+          "home": "Denver Nuggets",
+          "away": "Indiana Pacers",
+          "t": "2026-12-28T01:10:00Z",
+          "w": "Denver Nuggets",
+          "conf": 0.78,
+          "why": "Pinnacle no-vig 78%; Indiana is on a back-to-back at altitude without Haliburton."
+        },
+        {
+          "ev": "0c4be7559b2ad55500930c8d4fb66a9f",
+          "home": "Golden State Warriors",
+          "away": "Minnesota Timberwolves",
+          "t": "2026-12-28T01:40:00Z",
+          "w": "Minnesota Timberwolves",
+          "conf": 0.52,
+          "why": "Pinnacle no-vig 52%; near coin flip, so the market favorite, even without Edwards; Curry is probable."
+        },
+        {
+          "ev": "905903cb978f25e3d19378be9f4d166a",
+          "home": "Los Angeles Clippers",
+          "away": "Philadelphia 76ers",
+          "t": "2026-12-28T02:10:00Z",
+          "w": "Philadelphia 76ers",
+          "conf": 0.75,
+          "why": "Pinnacle no-vig 75.5%; Embiid is doubtful, and the Clippers are on a back-to-back without Garland."
+        },
+        {
+          "ev": "63b6ce78d173fb2b424ca34daf663502",
+          "home": "Los Angeles Lakers",
+          "away": "Memphis Grizzlies",
+          "t": "2026-12-28T02:10:00Z",
+          "w": "Los Angeles Lakers",
+          "conf": 0.55,
+          "why": "Pinnacle no-vig 55%; near coin flip, so the market favorite; Doncic is doubtful, and Memphis is on a back-to-back."
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-nba",
       "sport": "nba",
       "label": "NBA picks: Sat Dec 26",
