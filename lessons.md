@@ -545,3 +545,28 @@ These are the slates the owner's notes call "Week 9". ESPN numbers the Oct 29 - 
 3. **A leg the market moved away from, kept with a named reason.** The Bears main line drifted from -3.5 -114 to -101 after their secondary injuries, and history at -3.5 sits 3-4 pts under Pinnacle's 75.6%. It is kept because DK repriced first (it is now the cheapest book), the gap is below the 6-15 pt gaps that vetoed legs before, and 20 mph wind shortens margins. Grade it as a "moved away, DK already adjusted" case.
 4. **Re-poll after the late injury news.** The Bears ruled out four defenders at 18:41Z. The 19:00Z re-poll left all three legs at or near their earlier prices (Texans -591 → -583), and the same three pairs cleared the floor.
 5. **Week 17 lines are on the board early (main lines only, no Pinnacle).** The pick'ems cover all 32 games, with Week 17 priced at the 4-book consensus, and the Sunday run will re-pick them. Event-group calls for those games return nothing and cost 2 credits each: skip them next time (about 110 credits).
+
+## 2026-12-27 review (Sunday run, ESPN Week 16)
+**Week 16 so far:** six games are final: HOU 17 @ PHI 13 (Thu), GB 19 @ CHI 21, BUF 24 @ DEN 20 and LAR 13 @ SEA 20 (Fri), CIN 41 @ IND 23 and WAS 17 @ MIN 10 (Sat). All were graded from nflverse/ESPN.
+- **Parlays: thu-1 won** (Bears +3.5 by 2, Texans +3.5 by 4): **+$27.59 on $50**, against -$0.95 expected.
+  - thu-2 still needs the Chargers ML.
+  - tue-1 and tue-2 are open (CLE@BAL, ARI@NO, JAX@DAL).
+- **Legs (unique): 2-0, team.** Both were Tue/Thu buy-downs on short dogs or short favorites, and both cashed by 2.5 points or less of cushion past the main line.
+- **Pick'ems: 5-1** against 4.11 expected. MIN 0.75 lost 17-10 (the Pinnacle favorite; no news missed). **Season 84-37-1.** The near-coin-flip row stays **7-8-1**. Underdog picks: none.
+- **CLV:** Texans +3.5 **+0.3**, Bears +3.5 **-0.5**. Thursday legs stay near zero.
+- **News bets / stake tiers / ML scorecard / bonus parlays:** no new data.
+
+**Line history:** +10,652 rows for the six final games (tue/thu snapshots) went to the new **history/legs-3.csv** (2,720 TD/longest/defense rows and 202 DNP rows skipped).
+- Prop Overs: 82.3 / 79.5 / 65.7 / 59.3% by bucket against DK implied 92.0 / 83.3 / 75.9 / 65.5.
+- Team legs: 96.3 / 92.4 / 81.5 / 65.9% against 93.8 / 82.9 / 75.8 / 65.9 (low-scoring, dog-covering games).
+- **Haircut audit (new, for the Tuesday review):** priced prop-Over candidates W10-16 (3,930 rungs, ~800 player-games) hit about 1.2 pts under the consensus no-vig `mkt`, not 4.
+  - The -4 pt haircut was sized against DK implied, which sits about 3.5 pts above `mkt` on these rungs, so it may be double-counting.
+  - By `cg`: ≤-1 hit 64.8% vs mkt 73.3% (DK dearest: avoid); -1..+3 74.3 vs 75.4; +3..+5 75.1 vs 74.9; +5+ 77.0 vs 75.3 (74 rungs, 47 players).
+  - The gap from the haircut is about 1.5-1.9 SE: below the 2-SE rule, so **unchanged this run**. Proposal: if Week 16's Sun/Mon props hold the pattern, use a -1 pt haircut on Overs, and 0 where cg ≥ +3 with 4+ books.
+
+**Lessons applied this run**
+1. **Pinnacle can be the outlier at an alt rung.** Cardinals +14.5 was the only near-even leg on the board (-0.2%) because Pinnacle's 77.6% raw at 14.5 sits above all 7 other books (73-77% raw, about 71% no-vig). The consensus at 13.5 and 15.5 brackets it below Pinnacle, and the 24-window history sweep gives 66-75% (median 71%). The market also moved away all week (Slovis out, NO -4.5 → -7). Vetoed. When a Pinnacle-priced rung beats the neighbouring consensus rungs by 3+ pts, use the consensus.
+2. **Sunday minimum built for hit rate, with caps.** Without that leg, the best pair is 0.963. The slate is four 2-leg parlays (P 0.53-0.64, EV -4.3% to -5.5%, all $50). No leg-side appears in more than two parlays, and none touches an open Tue/Thu side.
+3. **Recent-form adversarial check moved one leg.** Falcons +8.5 had the best pair EV. Atlanta lost by 9+ in 3 of its last 5, starts Daniel Jones with no Bijan or London, and the market moved away (+2.5 → +3.5), so it was limited to one parlay. Grade whether the "depleted offense, priced by the market, DK cheapest" legs hold up.
+4. **DK drift cheaper across the whole Sunday board.** Every chosen leg's DK price fell 50-100 cents since Monday while the consensus moved only 0-3 pts. That is why every leg is 1.8-3.2 pts cheaper than the median book. Grade these against CLV.
+5. **Bonus parlays omitted for the 5th straight Sunday** (best 5-leg team build -10.6%; the ML builds that clear -10% need two open Tue/Thu sides and have P 0.085). 4b variety unmet again (best props -3.7% to -5.6% after the haircut; see the audit above).
