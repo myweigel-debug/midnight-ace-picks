@@ -10,8 +10,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 7 (Nov 30-Dec 6) | 10-1 | +$176.18 | -$11.90 | 24-16 (exp 26.8) | -1.16 pts (3 of 22 legs positive) |
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
 | 9 (Dec 14-20) | 6-5 | -$139.88 | -$10.40 | 36-19 (exp 35.7) | -2.03 pts (3 of 19 legs positive; team legs -1.73) |
-| 10 (Dec 21-27) | 5-3 | -$88.64 | -$6.85 | 27-14 (exp 26.8) | -2.46 pts (5 of 17 legs positive) |
-| **Season (through 12-26)** | **37-13** | **+$187.32** | **-$53.49** | **137-81 (exp 143.1)** | **-1.80 pts (20 of 96)** |
+| 10 (Dec 21-27) | 7-3 | -$44.69 | -$9.25 | 36-17 (exp 35.1) | -1.80 pts (8 of 21 legs positive) |
+| **Season (through 12-27)** | **39-13** | **+$231.27** | **-$55.89** | **146-84 (exp 151.5)** | **-1.69 pts (23 of 100)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -805,3 +805,27 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **Edge decay again:** the Jazz-Kings Unders went from `cg` +3.6..4.3 (16:48 UTC) to +1.4..2.4 (17:35) as DK shortened Under 254.5 from -578 to -680. Bucks +24.5 dropped to 2 books. The final pull caught both, and the pair moved to Bucks +21.5 with the Hawks-Spurs Under.
 - **A 3-leg existed only with the Wizards-Cavaliers Under,** which was dropped: Washington games have gone 13+ over the close in 10 of 32 (31% vs 22.5% league), and Davis (who missed 12-26) is the defensive big in question. The other candidate 3-leg (OKC + MIL + UTA Under, 0.63) was all team legs, which 4b forbids.
 - **4b:** wing (Gui Santos, F). That's the week's first wing leg; week 10 had big (Towns), guards (Mitchell, Huerter) and wing (Santos).
+
+## 2026-12-28 (Mon, week 11): week 10 review and grading 2026-12-27-nba
+**12-27 record:** parlays **2-0, +$43.95** against an expected -$2.40. #1 ($50): Thunder +31.5 ✓ (Oklahoma City won 119-102 at Houston without six rotation players) and Gui Santos 6+ points ✓ (14): +$24.08. #2 ($50): Bucks +21.5 ✓ (lost by 21, **a half-point cover**) and Hawks-Spurs Under 239.5 ✓ (228): +$19.87. Legs 4-0: team 3-0, props 1-0 (wing).
+- The Thunder cushion was a fat-tail cushion (19% vs 15% league), and it covered by 48. The fat-tail tally is 1-1. The Bucks covering by a half point is the second half-point result in two days (the Clippers missed by a half on 12-26). That's variance, not a signal.
+- CLV: Thunder +31.5 **-0.9**, Santos 6+ **-0.1**, Bucks +21.5 **+0.7**, Hawks-Spurs Under **+4.4** (closed at -1020). 2 of 4 positive. Season **-1.69 over 100 legs (23 positive)**.
+**Pick'ems 9-3** against 8.35 expected. Misses: HOU 0.89 (Oklahoma City won by 17), MIA 0.76 and MIN 0.52 (coin flip, lost by 1). The Houston miss is the biggest upset of the season: a 9-to-1 favorite against a team missing Gilgeous-Alexander, Holmgren and both Williamses. It wasn't foreseeable. Season **146-84** against 151.45 expected. Coin-flip band **37-33** (exp 37.3). The market-favorite rule stays.
+**Line history:** +12,366 graded rows from the 12-27 snapshot went into `nba/history/legs-3.csv` (677 prop rungs void for DNPs, mostly Oklahoma City players; 0 ungradable). The grader was rebuilt and matched all 7,634 stored 12-26 rows exactly. 230 games are graded. Team buckets (n / games / hit / implied): 7638/230/63.3/65.7, 6459/228/74.1/75.8, 5441/228/81.5/83.1, 6001/228/89.0/91.1, all within 1 SE by games, so there's no team shade. Props: 10236/2672/60.8/65.0, 6880/2514/72.2/75.8, 5847/2409/79.2/83.3, 12524/2615/88.8/92.5. **The prop shades stay at x 60.8/65.0, 72.2/75.8, 79.2/83.3, 88.8/92.5.** Favorites' spread rungs 62.6% vs 70.3%; game Overs 74.0% vs 77.8%; Unders 76.6% vs 78.2%; dog spread rungs 82.9% vs 83.0%. Picked legs with a stored fair: **89-14** (103 legs) against a summed fair of 85.2.
+
+### Week 10 review (Dec 21-27; full report in nba/reports/2026-12-28-week.md)
+- **Parlays 7-3, -$44.69 against an expected -$9.25.** Distinct legs went 17-4: team 13-4 (76.5% vs 84.0% implied: cushions 6-2, alt Unders 7-2) and props 4-0 (one each from guard x2, wing and big). The $100 parlay (two Unders on 12-22) lost, and the $50s went 7-2 (+$55.30). Season: $100 6-2 (+$53.89), $50 33-11 (+$177.38).
+- **Rest:** team legs involving a back-to-back team went 7-1; fully rested 6-3.
+- **Leg cost:** team `cg` +3..5 went 6-3 and +2..3 went 7-1. Season team legs 73-10 (88.0%) vs about 83.8% implied; props 15-4. Props stay at the 4b minimum (still under 60 legs).
+- **Vetoed cushions (12-26/27):** about 6-3 at their cheapest rungs. Atlanta (lost by 36) was the disaster the rule avoided. The rule stays.
+- **Pick'ems 36-17 against 35.14:** calibrated. **CLV -1.80 over 21 legs** (8 positive); recomputed against the stored snapshots it's -1.01. The last five days were about +0.4 on team legs, the first non-negative stretch.
+- **Changes for week 11:** (1) at most one alt Under per parlay (the 12-22 double-Under loss); (2) stakes stay at $50-$100; (3) props stay at the 4b minimum; (4) the unfiled-B2B veto stays, with vetoed cushions logged.
+
+**What shaped the 12-28 slate (4 games, two $50 parlays)**
+- **Four of the eight teams were on the second night of a back-to-back,** and three (GSW, MIN, DEN) still hadn't filed at 1 PM ET. The cheapest legs on the board were all theirs: Warriors +14.5..23.5 (`cg` +3..3.9, up to 1.009 x) and Wolves +11.5..13.5. All were passed. Track whether they cover.
+- **Cleveland filed at 1:00 PM ET** with only Tyson and Tomlin out, which unlocked the Cavaliers cushions (`cg` +3.2..3.5) and a Harden prop. Before that filing, no pair on the board cleared 0.97.
+- **Edge decay twice:** DK shortened the Wolves-Nuggets Under ladder within an hour of the open (`cg` +4.3 -> +2.4, with Pinnacle unchanged), and moved Toronto from -4.5 to -3.5, which killed the Pelicans cushions' `cg` (+2.2..2.6 -> +0.4..0.6). The 10 AM board had pairs at 0.97+ that were gone by noon.
+- **The 60% team-leg rule shaped the split:** the best single pair (Cavaliers +22.5 + Zion 3+ rebounds, 0.706) would have forced the second parlay to 50% team legs, so the Cavaliers cushion went with the Under and Harden went with the Suns team-total Under.
+- **No 3-leg:** the only 3-leg near the targets needed a same-game Cleveland pair, which drops to 0.91 x after the trim.
+- **4b:** guard (Harden). Week 11 still needs a wing and a big.
+
