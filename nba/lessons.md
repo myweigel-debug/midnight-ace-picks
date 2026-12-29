@@ -11,7 +11,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
 | 9 (Dec 14-20) | 6-5 | -$139.88 | -$10.40 | 36-19 (exp 35.7) | -2.03 pts (3 of 19 legs positive; team legs -1.73) |
 | 10 (Dec 21-27) | 7-3 | -$44.69 | -$9.25 | 36-17 (exp 35.1) | -1.80 pts (8 of 21 legs positive) |
-| **Season (through 12-27)** | **39-13** | **+$231.27** | **-$55.89** | **146-84 (exp 151.5)** | **-1.69 pts (23 of 100)** |
+| 11 (Dec 28-, in progress) | 2-0 | +$53.14 | -$2.20 | 3-1 (exp 2.8) | -0.40 pts (1 of 4 positive) |
+| **Season (through 12-28)** | **41-13** | **+$284.41** | **-$58.09** | **149-85 (exp 154.2)** | **-1.64 pts (24 of 104)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -829,3 +830,17 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **No 3-leg:** the only 3-leg near the targets needed a same-game Cleveland pair, which drops to 0.91 x after the trim.
 - **4b:** guard (Harden). Week 11 still needs a wing and a big.
 
+
+## 2026-12-29 (Tue, week 11): grading 2026-12-28-nba
+**Record:** parlays **2-0, +$53.14** against an expected -$2.20. #1 ($50): Cavaliers +22.5 ✓ (lost by 14) and Wolves-Nuggets Under 249.5 ✓ (214): +$21.24. #2 ($50): Harden 20+ P+A ✓ (28) and Suns team-total Under 124.5 ✓ (110): +$31.90. Legs 4-0: team 3-0, props 1-0 (guard).
+- CLV: Cavaliers +22.5 **-0.1**, Wolves-Nuggets Under **+1.4**, Harden **-2.8** (closed at -261), Suns TT Under **-0.1**. 1 of 4 positive, average -0.4. Season **-1.64 over 104 legs (24 positive)**.
+- **The unfiled-B2B vetoes:** Warriors +14.5..23.5 covered (lost by 3) and Wolves +11.5..13.5 covered (won by 12). The rule cost two covers on 12-28; it's 3-3 over its last six vetoed cushions. It stays, since the downside it guards against (Atlanta, 12-27) is a 30-point loss.
+**Pick'ems 3-1** against 2.78 expected. Miss: DEN 0.66 (Minnesota won 113-101 without Edwards). Not foreseeable from news. Season **149-85** against 154.2 expected. The coin-flip band was untouched.
+**Line history:** +4,814 graded rows from the 12-28 snapshot went into `nba/history/legs-3.csv` (50 voids, 0 ungradable). The grader was rebuilt and matched all 12,366 stored 12-27 rows exactly. 235 games are graded. Team buckets (n / games / hit / implied): 7604/234/63.4/65.8, 6511/232/74.0/75.8, 5526/232/81.4/83.1, 6099/232/88.9/91.1, all within about 1 SE by games, so there's no team shade. **Prop shades now x 60.8/65.0, 72.1/75.8, 79.3/83.3, 88.8/92.5.** Favorites' spread rungs 62.5% vs 70.3%; game Overs 73.8% vs 77.8%; Unders 76.5% vs 78.2%; dog spread rungs 82.9% vs 83.1%. Picked legs with a stored fair: **93-14** (107 legs) against a summed fair of 88.4.
+
+**What shaped the 12-29 slate (9 games, two $50 parlays)**
+- **The week-10 "price the favorite's questionable star as playing" rule decided the slate.** DK's Kings ladder (`cg` +3.3..4.1) and the Blazers team-total Under (`cg` +3.0) were 1.00 x as posted, but fall to 0.96-0.97 x with Embiid and James (+2.0) or Lillard (+1.0) playing. Track the Kings +19.5..21.5 and the Portland TT Under 123.5 to see what the rule cost.
+- **Noon upgrades unlocked Chicago** (Claxton to probable), the second day in a row that a midday report opened a team's cushions. The Orlando cushions and the Bulls-Hawks Unders lost their DK edge between 15:06 and 17:14 UTC (edge decay again).
+- **Shared Nets leg:** the 60% team-leg rule plus the star-shift left only two team legs at 0.97+, so Brooklyn is in both parlays. If BKN loses by 22+, add the rule from 12-14: cap a shared-game day at one $50 parlay plus one $50 parlay with a different team leg, even if that means a weaker prop parlay.
+- **The EV guardrail cut the big:** Ware 10+ P+A (-650) had fair 85.6% vs 87.9% no-vig (-2.25 points), so Coward (wing) went in instead. Week 11 still needs a big.
+- **No 3-leg:** the best combination from three different games reached about 0.96 x.
