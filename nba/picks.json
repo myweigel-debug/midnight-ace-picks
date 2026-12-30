@@ -1,6 +1,139 @@
 {
   "slates": [
     {
+      "id": "2026-12-30-nba",
+      "sport": "nba",
+      "label": "NBA picks: Wed Dec 30",
+      "made": "2026-12-30T17:03:12Z",
+      "week": 11,
+      "note": "Two parlays on 6 games: three team legs and one guard prop, each game used once. Chicago, Philadelphia and Houston are on the second night of a back-to-back and hadn't filed by noon ET, and the noon report made Michael Porter Jr. questionable, so their cushions and props were passed.",
+      "parlays": [
+        {
+          "id": "2026-12-30-nba-1",
+          "stake": 100,
+          "prob": 0.63,
+          "ev": -0.008,
+          "why": "Jazz +15.5 (-385): fair 80.1% vs 79.4% DK implied (no-vig 77.7%, 5 other books, DK 3.2 points cheaper). New York is -5 at Pinnacle, so that's 10.5 points of cushion, Utah has missed its line by 10+ in only 4 of 33, and both teams' reports are clean except known absences. Derrick White 10+ points (-399): fair 78.6% vs 80.0% implied (7 other books, DK 1.5 cheaper; sim 86%). He has started all of Boston's last 10 at 23-38 minutes and scored 11+ in every one, and Chicago is on the second night of a back-to-back.",
+          "legs": [
+            {
+              "ev": "3a1916abebfd93832e2e4509c09135a8",
+              "home": "Utah Jazz",
+              "away": "New York Knicks",
+              "t": "2026-12-31T02:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Utah Jazz",
+              "p": 15.5,
+              "o": -385,
+              "fair": 0.8009,
+              "cg": 3.2
+            },
+            {
+              "ev": "79a6bc9f88e9fe5c3bd2da5b741ff0b6",
+              "home": "Chicago Bulls",
+              "away": "Boston Celtics",
+              "t": "2026-12-31T01:10:00Z",
+              "mk": "player_points_alternate",
+              "n": "Over",
+              "d": "Derrick White",
+              "p": 9.5,
+              "o": -399,
+              "fair": 0.786,
+              "cg": 1.5
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-nba-2",
+          "stake": 50,
+          "prob": 0.662,
+          "ev": -0.021,
+          "why": "Warriors +17.5 (-343): fair 78.1% vs 77.4% implied (no-vig 76.0%, 6 other books, DK 3.5 points cheaper). Houston is -8 on the second night of a back-to-back, and Golden State's rotation (no Curry, Green, Davis) is the same one that lost by 3 to Phoenix on 12-28. Sixers-Suns Under 240.5 (-690): fair 84.7% vs 87.3% implied (3 other books, DK 2.1 cheaper), 19 points above the 221.5 total, and Philadelphia's back-to-back makes rest more likely to lower the total than raise it.",
+          "legs": [
+            {
+              "ev": "9391e1cfef8d16e9f36568a37301f825",
+              "home": "Golden State Warriors",
+              "away": "Houston Rockets",
+              "t": "2026-12-31T03:10:00Z",
+              "mk": "alternate_spreads",
+              "n": "Golden State Warriors",
+              "p": 17.5,
+              "o": -343,
+              "fair": 0.7815,
+              "cg": 3.5
+            },
+            {
+              "ev": "2067f17f6f4960ab53cebd83111bac60",
+              "home": "Phoenix Suns",
+              "away": "Philadelphia 76ers",
+              "t": "2026-12-31T02:10:00Z",
+              "mk": "alternate_totals",
+              "n": "Under",
+              "p": 240.5,
+              "o": -690,
+              "fair": 0.8471,
+              "cg": 2.1
+            }
+          ]
+        }
+      ],
+      "pickem": [
+        {
+          "ev": "9a72878e17a23550f37b45ef493181a6",
+          "home": "Detroit Pistons",
+          "away": "New Orleans Pelicans",
+          "t": "2026-12-31T00:10:00Z",
+          "w": "Detroit Pistons",
+          "conf": 0.75,
+          "why": "Pinnacle no-vig 75%; Bey is out and Porter Jr. questionable for New Orleans."
+        },
+        {
+          "ev": "4e10de9a396f152d6bb6b718c7a30d2f",
+          "home": "Toronto Raptors",
+          "away": "Washington Wizards",
+          "t": "2026-12-31T00:40:00Z",
+          "w": "Toronto Raptors",
+          "conf": 0.72,
+          "why": "Pinnacle no-vig 72%; Washington is without Davis (traded) and the incoming players aren't with the team."
+        },
+        {
+          "ev": "79a6bc9f88e9fe5c3bd2da5b741ff0b6",
+          "home": "Chicago Bulls",
+          "away": "Boston Celtics",
+          "t": "2026-12-31T01:10:00Z",
+          "w": "Boston Celtics",
+          "conf": 0.82,
+          "why": "Pinnacle no-vig 82%; Chicago is on the second night of a back-to-back."
+        },
+        {
+          "ev": "3a1916abebfd93832e2e4509c09135a8",
+          "home": "Utah Jazz",
+          "away": "New York Knicks",
+          "t": "2026-12-31T02:10:00Z",
+          "w": "New York Knicks",
+          "conf": 0.65,
+          "why": "Pinnacle no-vig 65%; Utah is without Nurkic, Peterson and Green."
+        },
+        {
+          "ev": "2067f17f6f4960ab53cebd83111bac60",
+          "home": "Phoenix Suns",
+          "away": "Philadelphia 76ers",
+          "t": "2026-12-31T02:10:00Z",
+          "w": "Phoenix Suns",
+          "conf": 0.57,
+          "why": "Pinnacle no-vig 57% (near coin flip, market favorite); Philadelphia is on the second night of a back-to-back."
+        },
+        {
+          "ev": "9391e1cfef8d16e9f36568a37301f825",
+          "home": "Golden State Warriors",
+          "away": "Houston Rockets",
+          "t": "2026-12-31T03:10:00Z",
+          "w": "Houston Rockets",
+          "conf": 0.73,
+          "why": "Pinnacle no-vig 73%; Golden State is without Curry, Butler and the players moved in the Davis trade."
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-nba",
       "sport": "nba",
       "label": "NBA picks: Tue Dec 29",

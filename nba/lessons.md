@@ -11,8 +11,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
 | 9 (Dec 14-20) | 6-5 | -$139.88 | -$10.40 | 36-19 (exp 35.7) | -2.03 pts (3 of 19 legs positive; team legs -1.73) |
 | 10 (Dec 21-27) | 7-3 | -$44.69 | -$9.25 | 36-17 (exp 35.1) | -1.80 pts (8 of 21 legs positive) |
-| 11 (Dec 28-, in progress) | 2-0 | +$53.14 | -$2.20 | 3-1 (exp 2.8) | -0.40 pts (1 of 4 positive) |
-| **Season (through 12-28)** | **41-13** | **+$284.41** | **-$58.09** | **149-85 (exp 154.2)** | **-1.64 pts (24 of 104)** |
+| 11 (Dec 28-, in progress) | 4-0 | +$103.59 | -$4.45 | 10-3 (exp 8.7) | -1.88 pts (1 of 8 positive) |
+| **Season (through 12-29)** | **43-13** | **+$334.86** | **-$60.34** | **156-87 (exp 160.1)** | **-1.70 pts (24 of 108)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -844,3 +844,18 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **Shared Nets leg:** the 60% team-leg rule plus the star-shift left only two team legs at 0.97+, so Brooklyn is in both parlays. If BKN loses by 22+, add the rule from 12-14: cap a shared-game day at one $50 parlay plus one $50 parlay with a different team leg, even if that means a weaker prop parlay.
 - **The EV guardrail cut the big:** Ware 10+ P+A (-650) had fair 85.6% vs 87.9% no-vig (-2.25 points), so Coward (wing) went in instead. Week 11 still needs a big.
 - **No 3-leg:** the best combination from three different games reached about 0.96 x.
+
+## 2026-12-30 (Wed, week 11): grading 2026-12-29-nba
+**Record:** parlays **2-0, +$50.45** against an expected -$2.25. #1 ($50): Cedric Coward 12+ ✓ (19) and Nets +21.5 ✓ (lost by 14): +$21.70. #2 ($50): Bulls +15.5 ✓ (lost by 1) and Nets +19.5 ✓: +$28.75. Legs 4-0: team 3-0, props 1-0 (wing).
+- CLV: Coward **-5.0**, Bulls +15.5 **-0.7**, Nets +19.5 **-4.5**, Nets +21.5 **-3.2**. 0 of 4 positive, average -3.35. Season **-1.70 over 108 legs (24 positive)**. Lillard and Wembanyama being cleared moved the market against three of the four legs. The wins were luck on price; the shared Nets leg covered by 7.5.
+- **The star-shift rule paid:** Kings +19.5..21.5 (vetoed once Embiid and James were priced as playing) lost by 43, and the Blazers TT Under 123.5 lost (132). Ware 10+ P+A (cut by the EV guardrail) hit (21).
+**Pick'ems 7-2** against 5.92 expected. Misses: MIA 0.53 (coin flip, lost by 16) and HOU 0.58 (lost by 18 at the Lakers). Season **156-87** against 160.1 expected. Coin-flip band 1-1 today.
+**Line history:** +10,121 graded rows from the 12-29 snapshot went into `nba/history/legs-3.csv` (290 voids for DNPs, 0 ungradable). The grader was rebuilt and matched all 4,814 stored 12-28 rows exactly. 244 games are graded. Buckets over every graded row, main and alt (n / games / hit / implied): team 8067/243/63.1/65.7, 6829/241/73.9/75.8, 5757/241/81.1/83.1, 6325/241/88.6/91.1, all within about 1 SE by games, so there's no team shade. Props 15311/2875/60.9/65.2, 9044/2758/71.4/75.7, 7011/2636/79.2/83.2, 14423/2790/88.9/92.5. This counts main lines too, which is why n differs from earlier days. **Prop shades now x 60.9/65.2, 71.4/75.7, 79.2/83.2, 88.9/92.5.** Favorites' spread rungs 63.0% vs 70.3%; game Overs 73.5% vs 77.8%; Unders 76.4% vs 78.2%; dog spread rungs 82.5% vs 83.1%. Picked legs with a stored fair: **97-14** (111 legs) against a summed fair of 91.6, so we're not overconfident.
+
+**What shaped the 12-30 slate (6 games, $100 + $50)**
+- **Three of the twelve teams were on the second night of a back-to-back** (CHI, PHI, HOU), and none had filed by the 12:00 PM ET report. DK's Bulls ladder (+19.5..23.5, `cg` +3.1, up to 1.007 x) was passed under the unfiled-B2B rule. Track it.
+- **The noon report killed the Pelicans:** Bey went from questionable to out and Porter Jr. (starter) became questionable, so the NOP cushions (+15.5..21.5, `cg` +3.0..3.3, about 1.00 x at 10 AM) and Porter's ladder (`cg` +3.6) were vetoed. That's the third straight day a midday report changed the slate.
+- **The Davis trade** (to Golden State; Green, Porzingis and Moody to Washington, none with their new teams) left the Wizards and Warriors in flux. All Wizards and Raptors legs were passed (George and Quickley are questionable starters). Warriors cushions were kept: their rotation is the same one that lost by 3 to Phoenix on 12-28. But Pinnacle moved HOU -7 to -8 between 15:06 and 17:03 UTC with no news found, and DK lagged (`cg` +3.5). That's the 12-21 "unexplained move" pattern, so the leg is in the $50 parlay. Track it.
+- **The one-game-per-slate rule held.** The best single pairs (Warriors +17.5 with Ace Bailey 10+, 1.019 x; Jazz +16.5 with Warriors +17.5, 1.018 x) would have put the Utah game in both parlays. The rule-compliant split cost about 3 points of EV across the two parlays (min 0.979 x vs 0.992).
+- **No 3-leg:** the six games, five of them partly vetoed, couldn't supply seven legs from different games.
+- **4b:** guard (Derrick White). Week 11: guard x2 (Harden, White), wing (Coward). Still no big.
