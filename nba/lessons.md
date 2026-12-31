@@ -11,8 +11,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
 | 9 (Dec 14-20) | 6-5 | -$139.88 | -$10.40 | 36-19 (exp 35.7) | -2.03 pts (3 of 19 legs positive; team legs -1.73) |
 | 10 (Dec 21-27) | 7-3 | -$44.69 | -$9.25 | 36-17 (exp 35.1) | -1.80 pts (8 of 21 legs positive) |
-| 11 (Dec 28-, in progress) | 4-0 | +$103.59 | -$4.45 | 10-3 (exp 8.7) | -1.88 pts (1 of 8 positive) |
-| **Season (through 12-29)** | **43-13** | **+$334.86** | **-$60.34** | **156-87 (exp 160.1)** | **-1.70 pts (24 of 108)** |
+| 11 (Dec 28-, in progress) | 5-1 | +$27.52 | -$6.30 | 15-4 (exp 12.9) | -0.87 pts (3 of 12 positive) |
+| **Season (through 12-30)** | **44-14** | **+$258.79** | **-$62.19** | **161-88 (exp 164.3)** | **-1.60 pts (26 of 112)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -859,3 +859,19 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **The one-game-per-slate rule held.** The best single pairs (Warriors +17.5 with Ace Bailey 10+, 1.019 x; Jazz +16.5 with Warriors +17.5, 1.018 x) would have put the Utah game in both parlays. The rule-compliant split cost about 3 points of EV across the two parlays (min 0.979 x vs 0.992).
 - **No 3-leg:** the six games, five of them partly vetoed, couldn't supply seven legs from different games.
 - **4b:** guard (Derrick White). Week 11: guard x2 (Harden, White), wing (Coward). Still no big.
+
+## 2026-12-31 (Thu, week 11): grading 2026-12-30-nba
+**Record:** parlays **1-1, -$76.06** against an expected -$1.85. #1 ($100) lost: Jazz +15.5 ✓ (lost by 4) and **Derrick White 10+ points ✗ (5 in 28 minutes)**. #2 ($50) won: Warriors +17.5 ✓ (won by 1) and Sixers-Suns Under 240.5 ✓ (240, by a half point): +$23.94. Legs 3-1: team 3-0, props 0-1 (guard).
+- **The White miss was variance, not news.** He started, played his usual 28 minutes, and was healthy and off the report. Boston won by 15 while Pritchard scored 27 off the bench. It's the first prop loss since 12-22 (props now 20-5 season). It was the $100 parlay, so the bigger stake took the loss.
+- **Two half-point escapes:** the Under 240.5 landed on 240, and the Warriors won outright when +17.5 was needed. That's the third and fourth result within a point in five days. That's variance, not a signal.
+- CLV: Jazz +15.5 **-1.0**, White **+0.6**, Under 240.5 **-0.7**, Warriors +17.5 **+5.8** (closed -620; the Davis trade left Houston short and Pinnacle moved hard toward Golden State). 2 of 4 positive, average +1.16, the first positive day since 12-27. Season **-1.60 over 112 legs (26 positive)**.
+- **The "unexplained Pinnacle move" leg (Warriors) won with +5.8 CLV.** It stays a $50-only leg until it has a longer record.
+**Pick'ems 5-1** against 4.24 expected. Miss: HOU 0.73 (lost 106-105 at Golden State). Not foreseeable: the trade-depleted Warriors won by 1. Season **161-88** against 164.3 expected. Coin-flip band 1-0 today (PHX 0.57 won).
+**Line history:** +6,465 graded rows from the 12-30 snapshot went into `nba/history/legs-3.csv` (500 prop rungs void for DNPs, 0 ungradable). The grader was rebuilt and matched all 10,121 stored 12-29 rows exactly. Buckets over every graded row (n / games / hit / implied): team 8265/249/63.3/65.7, 7003/247/74.2/75.8, 5900/247/81.4/83.1, 6474/247/88.9/91.1, all within about 1 SE by games, so there's no team shade. Props 15683/60.9/65.2, 9257/71.5/75.7, 7178/79.4/83.2, 14758/89.0/92.5. **Prop shades now x 60.9/65.2, 71.5/75.7, 79.4/83.2, 89.0/92.5.** Favorites' spread rungs (-150 and shorter) 64.1% vs 70.2%; game Overs 73.7% vs 77.8%; Unders 76.9% vs 78.3%; dog spread rungs 83.0% vs 83.1%. Picked legs with a stored fair: **100-15** (115 legs) against a summed fair of 94.8, so we're not overconfident.
+
+**What shaped the 12-31 slate (8 usable games, $100 + $50)**
+- **One cheap market on the board.** Only DK's Bucks cushions (+17.5..22.5, `cg` +3.0..4.2) cleared break-even. Every other team leg cost 1-2.5 points (best 0.96-0.98 x), so no pair without a Bucks leg reached 0.97. Both parlays use the Milwaukee game at different rungs (+21.5 and +18.5). If ATL wins by 22+, add the 12-14 cap: on a shared-game day, publish one parlay rather than two.
+- **Three unfiled back-to-back teams again** (NYK, PHX, NOP), and none had filed by noon. Towns 12+ (0.990 x) and the LAL/NOP Under 246.5 (0.975) were vetoed. Track them.
+- **Edge decay on a prop:** Klay's P+A 9.5 lost its DK edge between 15:06 and 16:15 UTC (FD moved toward DK, `cg` +2.3 to +1.0). The P+R 9.5 kept +2.1 and took the slot.
+- **The questionable-starter veto cut the Kings cushions** (Murray and Hunter Q; +13.5..16.5 at up to 0.979 x). Track them.
+- **4b:** guard (Thompson). Week 11 still has no big; the best bigs (Gobert, Carter Jr.) were 0.97-0.98 x.
