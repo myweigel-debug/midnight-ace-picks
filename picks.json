@@ -1,6 +1,227 @@
 {
  "slates": [
   {
+   "id": "2026-12-29-thu",
+   "label": "Thursday picks",
+   "made": "2026-12-31T19:04:49Z",
+   "week": 17,
+   "note": "Week 17 Thursday: no pair clears the 0.97 profit floor (best clean pair 0.959), so this is the 2-parlay minimum at $50, all team legs, with the Packers +7.5 in both. Props and totals sit out per the Tue/Thu rules; Tuesday's legs (Bills, Vikings, Broncos) are unchanged.",
+   "parlays": [
+    {
+     "id": "2026-12-29-thu-1",
+     "stake": 50,
+     "prob": 0.598,
+     "ev": -0.041,
+     "why": "Steelers +3.5 (-254): Pinnacle no-vig 70.2%, fair 70.7%; the market has moved toward Pittsburgh all week (PX -230 to -272 at this rung, PIT -1.5 to -2.5), and the 3-12 Titans rank 27th in net EPA. Packers +7.5 (-660): consensus no-vig 84.0%, fair 84.6% (EPA model has GB by about 9), DK 2.6 pts cheaper than the median of 7 books. P(hit) 0.598, P x payout 0.959: below the 0.97 floor, so $50.",
+     "legs": [
+      {
+       "ev": "d0ffa5ed13cbd7610f9176041464404a",
+       "home": "Tennessee Titans",
+       "away": "Pittsburgh Steelers",
+       "t": "2027-01-03T18:01:00Z",
+       "mk": "alternate_spreads",
+       "n": "Pittsburgh Steelers",
+       "p": 3.5,
+       "o": -254,
+       "fair": 0.707,
+       "cg": 0.8
+      },
+      {
+       "ev": "37bc346543da471e067b695b862ccfe9",
+       "home": "Green Bay Packers",
+       "away": "Houston Texans",
+       "t": "2027-01-05T01:16:00Z",
+       "mk": "alternate_spreads",
+       "n": "Green Bay Packers",
+       "p": 7.5,
+       "o": -660,
+       "fair": 0.846,
+       "cg": 2.6
+      }
+     ]
+    },
+    {
+     "id": "2026-12-29-thu-2",
+     "stake": 50,
+     "prob": 0.699,
+     "ev": -0.057,
+     "why": "Packers +7.5 (-660): fair 84.6% vs 84.0% no-vig consensus, DK 2.6 pts cheaper than the other books. Bears +5.5 (-584): consensus no-vig 82.6%, fair 82.6%; the market has moved toward Chicago since Monday (CHI -4.5 to -5.5) with Detroit's three safeties and two tackles hurt and on a short week. P(hit) 0.699, P x payout 0.943: below the floor, so $50.",
+     "legs": [
+      {
+       "ev": "37bc346543da471e067b695b862ccfe9",
+       "home": "Green Bay Packers",
+       "away": "Houston Texans",
+       "t": "2027-01-05T01:16:00Z",
+       "mk": "alternate_spreads",
+       "n": "Green Bay Packers",
+       "p": 7.5,
+       "o": -660,
+       "fair": 0.846,
+       "cg": 2.6
+      },
+      {
+       "ev": "12089441cea51add4694cdde98b4a5b7",
+       "home": "Chicago Bears",
+       "away": "Detroit Lions",
+       "t": "2027-01-03T21:26:00Z",
+       "mk": "alternate_spreads",
+       "n": "Chicago Bears",
+       "p": 5.5,
+       "o": -584,
+       "fair": 0.826,
+       "cg": 2.6
+      }
+     ]
+    }
+   ],
+   "pickem": [
+    {
+     "ev": "be268ce293cf4fad1c0c867a3ca4c257",
+     "home": "Cincinnati Bengals",
+     "away": "Baltimore Ravens",
+     "t": "2027-01-01T01:16:00Z",
+     "w": "Cincinnati Bengals",
+     "conf": 0.81,
+     "why": "Pinnacle no-vig 81% for the Bengals; Baltimore starts Brissett and rules out Humphrey, Hamilton and Awuzie."
+    },
+    {
+     "ev": "c96a3e9e40569b4ed5a546dff131c61d",
+     "home": "Jacksonville Jaguars",
+     "away": "Washington Commanders",
+     "t": "2027-01-02T21:31:00Z",
+     "w": "Jacksonville Jaguars",
+     "conf": 0.73,
+     "why": "Pinnacle no-vig 73% for the Jaguars; the power model and this week's news don't move it."
+    },
+    {
+     "ev": "67d842cb73300ef923959105698b63bb",
+     "home": "Los Angeles Chargers",
+     "away": "Kansas City Chiefs",
+     "t": "2027-01-03T01:01:00Z",
+     "w": "Kansas City Chiefs",
+     "conf": 0.76,
+     "why": "Pinnacle no-vig 76% for the Chiefs; the power model and this week's news don't move it."
+    },
+    {
+     "ev": "e5dd9cc3fd5452d55c250949e946743d",
+     "home": "Atlanta Falcons",
+     "away": "New Orleans Saints",
+     "t": "2027-01-03T18:01:00Z",
+     "w": "New Orleans Saints",
+     "conf": 0.54,
+     "why": "Near coin flip: Pinnacle no-vig 54% for the Saints, the market favourite; no fresh news to flip it."
+    },
+    {
+     "ev": "d9a186d988a3ede2a33e504f4890fe52",
+     "home": "Miami Dolphins",
+     "away": "Buffalo Bills",
+     "t": "2027-01-03T18:01:00Z",
+     "w": "Buffalo Bills",
+     "conf": 0.91,
+     "why": "Pinnacle no-vig 91% for the Bills; the power model and this week's news don't move it."
+    },
+    {
+     "ev": "b009f04b4f61b264a5163157c3439dc1",
+     "home": "Carolina Panthers",
+     "away": "Seattle Seahawks",
+     "t": "2027-01-03T18:01:00Z",
+     "w": "Seattle Seahawks",
+     "conf": 0.65,
+     "why": "Pinnacle no-vig 65% for the Seahawks; the power model and this week's news don't move it."
+    },
+    {
+     "ev": "f2e03f9b857485bb13211ee0f5eb5935",
+     "home": "Cleveland Browns",
+     "away": "Indianapolis Colts",
+     "t": "2027-01-03T18:01:00Z",
+     "w": "Cleveland Browns",
+     "conf": 0.71,
+     "why": "Pinnacle no-vig 71% for the Browns; the power model and this week's news don't move it."
+    },
+    {
+     "ev": "c8945d476449633912cf51a346ac98ca",
+     "home": "Dallas Cowboys",
+     "away": "New York Giants",
+     "t": "2027-01-03T18:01:00Z",
+     "w": "Dallas Cowboys",
+     "conf": 0.59,
+     "why": "Pinnacle no-vig 59% for the Cowboys; the power model and this week's news don't move it."
+    },
+    {
+     "ev": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
+     "home": "Tampa Bay Buccaneers",
+     "away": "Los Angeles Rams",
+     "t": "2027-01-03T18:01:00Z",
+     "w": "Los Angeles Rams",
+     "conf": 0.64,
+     "why": "Pinnacle no-vig 64% for the Rams; the power model and this week's news don't move it."
+    },
+    {
+     "ev": "bfe51fa0034c9d22a69ffd80e2d717f5",
+     "home": "New York Jets",
+     "away": "Minnesota Vikings",
+     "t": "2027-01-03T18:01:00Z",
+     "w": "Minnesota Vikings",
+     "conf": 0.65,
+     "why": "Pinnacle no-vig 65% for the Vikings; Geno Smith (MCL) was limited Wednesday and may play, which keeps the Jets live."
+    },
+    {
+     "ev": "d0ffa5ed13cbd7610f9176041464404a",
+     "home": "Tennessee Titans",
+     "away": "Pittsburgh Steelers",
+     "t": "2027-01-03T18:01:00Z",
+     "w": "Pittsburgh Steelers",
+     "conf": 0.57,
+     "why": "Near coin flip: Pinnacle no-vig 57% for the Steelers (market moved PIT -1.5 to -2.5) despite rookie Drew Allar's first start."
+    },
+    {
+     "ev": "08abdb683fcb6d77f66baed136f47283",
+     "home": "Arizona Cardinals",
+     "away": "Las Vegas Raiders",
+     "t": "2027-01-03T21:06:00Z",
+     "w": "Las Vegas Raiders",
+     "conf": 0.69,
+     "why": "Pinnacle no-vig 69% for the Raiders; the power model and this week's news don't move it."
+    },
+    {
+     "ev": "12089441cea51add4694cdde98b4a5b7",
+     "home": "Chicago Bears",
+     "away": "Detroit Lions",
+     "t": "2027-01-03T21:26:00Z",
+     "w": "Chicago Bears",
+     "conf": 0.69,
+     "why": "Pinnacle no-vig 69% for the Bears; Detroit is on a short week with safeties Branch, Joseph and Harper and two tackles hurt."
+    },
+    {
+     "ev": "e7820b1226edbb1ef1fddce6b20f963d",
+     "home": "San Francisco 49ers",
+     "away": "Philadelphia Eagles",
+     "t": "2027-01-03T21:26:00Z",
+     "w": "San Francisco 49ers",
+     "conf": 0.91,
+     "why": "Pinnacle no-vig 91% for the 49ers; the power model and this week's news don't move it."
+    },
+    {
+     "ev": "f62dba1e231083f489c391271a1f171c",
+     "home": "New England Patriots",
+     "away": "Denver Broncos",
+     "t": "2027-01-04T01:21:00Z",
+     "w": "Denver Broncos",
+     "conf": 0.56,
+     "why": "Near coin flip: Pinnacle no-vig 56% for the Broncos, the market favourite; no fresh news to flip it."
+    },
+    {
+     "ev": "37bc346543da471e067b695b862ccfe9",
+     "home": "Green Bay Packers",
+     "away": "Houston Texans",
+     "t": "2027-01-05T01:16:00Z",
+     "w": "Green Bay Packers",
+     "conf": 0.63,
+     "why": "Pinnacle no-vig 63% for the Packers; the power model and this week's news don't move it."
+    }
+   ]
+  },
+  {
    "id": "2026-12-29-tue",
    "label": "Tuesday picks",
    "made": "2026-12-29T19:04:10Z",
