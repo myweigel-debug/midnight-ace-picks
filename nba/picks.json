@@ -1,6 +1,71 @@
 {
   "slates": [
     {
+      "id": "2027-01-01-nba",
+      "sport": "nba",
+      "label": "NBA picks: Fri Jan 1",
+      "made": "2027-01-01T18:05:59Z",
+      "week": 11,
+      "note": "Pick'ems only on a 6-game New Year's slate. The cheap DK cushions belonged to back-to-back teams (Clippers, Bucks, Magic) that filed late, filed with a new starter out (Garland at 1 PM) or lost their DK edge by noon; the one pair that cleared the 0.97 floor (Jazz +20.5 with LeBron 12+) would have broken the 60% team-leg rule.",
+      "parlays": [],
+      "pickem": [
+        {
+          "ev": "6aaf2faa33b42f9639075b084d480ddb",
+          "home": "Washington Wizards",
+          "away": "San Antonio Spurs",
+          "t": "2027-01-01T22:10:00Z",
+          "w": "San Antonio Spurs",
+          "conf": 0.81,
+          "why": "Pinnacle no-vig 81% even after the Spurs ruled out Castle and Champagnie for rest (line -13 to -11.5); Washington is without George and the traded trio, with Sarr questionable."
+        },
+        {
+          "ev": "fd7f1e2627194d4c3aac56e52b2313f2",
+          "home": "Detroit Pistons",
+          "away": "Orlando Magic",
+          "t": "2027-01-02T00:40:00Z",
+          "w": "Detroit Pistons",
+          "conf": 0.69,
+          "why": "Pinnacle no-vig 69%; Orlando is on the second night of a back-to-back without Banchero and Wagner, Detroit without Cunningham."
+        },
+        {
+          "ev": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
+          "home": "Toronto Raptors",
+          "away": "Los Angeles Clippers",
+          "t": "2027-01-02T00:40:00Z",
+          "w": "Toronto Raptors",
+          "conf": 0.78,
+          "why": "Pinnacle no-vig 76%, nudged up because the Clippers ruled out Garland at 1 PM after the last price; LAC is on a back-to-back."
+        },
+        {
+          "ev": "8e77ce35933c6111ecd32e5cfd7bf93f",
+          "home": "Milwaukee Bucks",
+          "away": "Philadelphia 76ers",
+          "t": "2027-01-02T01:10:00Z",
+          "w": "Philadelphia 76ers",
+          "conf": 0.84,
+          "why": "Pinnacle no-vig 84%; Milwaukee is 5-30, on a back-to-back and unfiled at 1 PM."
+        },
+        {
+          "ev": "73848306120bddb1683f27c1ce84357a",
+          "home": "Houston Rockets",
+          "away": "Dallas Mavericks",
+          "t": "2027-01-02T01:40:00Z",
+          "w": "Houston Rockets",
+          "conf": 0.84,
+          "why": "Pinnacle no-vig 84%; Dallas is without Irving, Washington and Lively, with Flagg, Gafford and Martin doubtful."
+        },
+        {
+          "ev": "1ab2241c43e97bc22420e000a1521e9e",
+          "home": "Utah Jazz",
+          "away": "Boston Celtics",
+          "t": "2027-01-02T02:40:00Z",
+          "w": "Boston Celtics",
+          "conf": 0.75,
+          "why": "Pinnacle no-vig 75% with Tatum questionable (rest); Utah is without Bailey, Nurkic, Hayes and Green."
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-nba",
       "sport": "nba",
       "label": "NBA picks: Thu Dec 31",

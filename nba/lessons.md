@@ -11,8 +11,8 @@ Claude's running notes on what works and what doesn't in the daily NBA slates. E
 | 8 (Dec 7-13) | 6-1 | +$129.63 | -$7.60 | 20-14 (exp 21.2) | -3.12 pts (2 of 14 positive; team legs -1.73) |
 | 9 (Dec 14-20) | 6-5 | -$139.88 | -$10.40 | 36-19 (exp 35.7) | -2.03 pts (3 of 19 legs positive; team legs -1.73) |
 | 10 (Dec 21-27) | 7-3 | -$44.69 | -$9.25 | 36-17 (exp 35.1) | -1.80 pts (8 of 21 legs positive) |
-| 11 (Dec 28-, in progress) | 5-1 | +$27.52 | -$6.30 | 15-4 (exp 12.9) | -0.87 pts (3 of 12 positive) |
-| **Season (through 12-30)** | **44-14** | **+$258.79** | **-$62.19** | **161-88 (exp 164.3)** | **-1.60 pts (26 of 112)** |
+| 11 (Dec 28-, in progress) | 7-1 | +$108.42 | -$8.05 | 22-6 (exp 18.8) | -0.67 pts (5 of 16 positive) |
+| **Season (through 12-31)** | **46-14** | **+$339.69** | **-$63.94** | **168-90 (exp 170.2)** | **-1.55 pts (28 of 116)** |
 
 ## Starting points (carried over from the NFL routine, 2026-11-17)
 - Hit rate first, but very short legs pay too little: the sweet spot is about -250 to -650.
@@ -875,3 +875,22 @@ Both groups now trail implied in every bucket (team by 1-5.6 points, props by 0.
 - **Edge decay on a prop:** Klay's P+A 9.5 lost its DK edge between 15:06 and 16:15 UTC (FD moved toward DK, `cg` +2.3 to +1.0). The P+R 9.5 kept +2.1 and took the slot.
 - **The questionable-starter veto cut the Kings cushions** (Murray and Hunter Q; +13.5..16.5 at up to 0.979 x). Track them.
 - **4b:** guard (Thompson). Week 11 still has no big; the best bigs (Gobert, Carter Jr.) were 0.97-0.98 x.
+
+## 2027-01-01 (Fri, week 11): grading 2026-12-31-nba
+**Record:** parlays **2-0, +$80.90** against an expected -$1.75. #1 ($100): Bucks +21.5 ✓ (lost 128-111, by 17) and Klay Thompson 10+ P+R ✓ (**exactly 10**): +$51.67. #2 ($50): Bucks +18.5 ✓ and Nuggets-Wolves Under 249.5 ✓ (237): +$29.23. Legs 4-0: team 3-0, props 1-0 (guard). The shared Bucks game covered both rungs by 1.5 and 4.5 points.
+- **Another half-point escape:** Klay needed 10 and got 10. That's the fifth result within a point in six days. It's variance, not a signal; expected profit on the day was -$1.75.
+- CLV (clp minus the no-vig market at publish): Bucks +18.5 **-0.6**, Bucks +21.5 **-0.4**, Under 249.5 **+0.7**, Klay **+0.1**. 2 of 4 positive, average -0.06. Week 11 **-0.67 over 16 legs** (5 positive). Season **-1.55 over 116 legs (28 positive)**.
+- **Vetoes tracked:** Towns 12+ (unfiled NYK B2B) hit (24), and the Lakers-Pelicans Under 246.5 (unfiled NOP B2B) hit (227), so the unfiled-B2B rule cost two winners. The Kings cushions +13.5..16.5 (questionable-starter veto) lost by 24, so that rule saved a loss. Over its recent record, the unfiled-B2B rule has cost covers more often than it saved them; the downside it guards against is still the 30-point loss.
+**Pick'ems 7-2** against 5.94 expected. Misses: IND 0.54 (Orlando won by 25 without Banchero and Wagner) and NYK 0.56 (Phoenix by 19, both teams on a B2B). Both were coin-flip-band market favorites. Coin-flip band 2-2 today (DEN and OKC won). Season **168-90** against 170.2 expected.
+**Line history:** +8,846 graded rows from the 12-31 snapshot went into `nba/history/legs-3.csv` (558 prop rungs void for DNPs, 0 ungradable). The grader was rebuilt and matched all 6,465 stored 12-30 rows. The only differences were 106 stat fields for White, Pritchard and Robinson in BOS-CHI, where ESPN has since corrected the box score. Stored rows weren't edited (the file is append-only). Buckets over every graded row (n / games / hit / implied): team 8527/257/63.4/65.7, 7229/256/74.4/75.8, 6096/255/81.5/83.1, 6676/255/88.8/91.1, all within about 1 SE by games, so there's no team shade. Props 16202/61.0/65.2, 9555/71.5/75.7, 7414/79.4/83.2, 15217/89.1/92.5. **Prop shades now x 61.0/65.2, 71.5/75.7, 79.4/83.2, 89.1/92.5.** Over -150..-1100: favorites' spread rungs 64.2% vs 70.2%, game Overs 74.2% vs 77.6%, Unders 75.8% vs 78.0%, dog spread rungs 79.5% vs 79.3%. The favorite-spread and Over shades are updated to these ratios. Picked legs with a stored fair: **104-15** (119 legs) against a summed fair of 98.0, so we're not overconfident.
+
+**What shaped the 01-01 slate: pick'ems only (6 games)**
+- **Four of the twelve teams were on the second night of a back-to-back** (SAS, ORL, LAC, MIL), and every cheap DK cushion on the 10 AM board was theirs: Magic +11.5..20.5 (`cg` +3.3..3.8, up to 1.013 x), Clippers +14.5..21.5 (+3.1..4.0, up to 1.014 x) and Bucks +21.5..25.5 (`cg` +3.7 at 16:27, +2.0 by 17:50). None had filed at 10 AM.
+- **Filing times:** San Antonio at 12:15 PM ET (Castle and Champagnie out, rest; the line moved -12.5 to -11 within minutes). Orlando at 12:45 (no change, no rest). The Clippers at 1:00, **with Garland (starting PG, 28 minutes on 12-31) out** and Baba Miller out. Milwaukee hadn't filed by 1:00.
+- **Edge decay, the seventh time:** by 11:30 AM the other books had moved to DK on Orlando (`cg` +3.5 -> +2.3..2.9) as Pinnacle went DET -7.5 -> -6.5. Once Orlando filed clean, its cushions were below the `cg` >= 3.5 needed for a filed B2B dog.
+- **The Clippers' edge was the Garland news the market hadn't priced yet.** At the 1 PM filing, Pinnacle (cached at 17:50 UTC) still had LAC +9.5. Pricing Garland out at 1.5 points takes the cushions from 1.00-1.01 x to 0.95-0.96, so they were passed as a stale price, not an edge. Track LAC +18.5/+19.5.
+- **Star-shift rule:** Tatum (questionable, rest) priced as playing (1 point) took the Jazz cushions (`cg` +3.3..5.0) from 0.99-1.00 x to 0.96-0.98. Eason (Q) at 0.5 points did the same to the Dallas cushions.
+- **The one pair that cleared 0.97 broke the 60% team-leg rule:** Jazz +20.5 (-418, 0.980 x) with LeBron 12+ points (-415, 10 of his last 10, 0.995 x) reached 0.975 x and 0.63 joint. As the only parlay, that's 50% team legs. The best two-team pair (Jazz +20.5 with a Magic-Pistons Under) was 0.953. Following 12-03/12-04/12-12, the floor and the team rule win: pick'ems only. Track the LeBron/Jazz pair.
+- **Suggs was passed on evidence, not rules:** his 10+ points ladder priced at 1.005 x on a 15-game sim, but he's scored 8, 9, 10 and 8 since Banchero and Wagner went out (he's facilitating: 13 assists on 12-31). The sim's 15-game window missed the role change. Lesson: **when a teammate absence is under 3 games old, check the prop against the games since the absence, not only the rolling window.**
+- **4b:** no player legs today. Week 11: guard x3 and wing x1. Still no big.
+
